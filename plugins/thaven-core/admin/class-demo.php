@@ -604,7 +604,7 @@ class Thaven_Demo {
 						'menu-item-object-id' => $t->term_id,
 					);
 				} else {
-					if ( ! $item[1] || $item[1] < 1 ) {
+					if ( ! $item[1] || $item[1] < 1 || ! get_post( (int) $item[1] ) || 'publish' !== get_post_status( (int) $item[1] ) ) {
 						continue;
 					}
 					$args += array(

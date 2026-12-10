@@ -6,6 +6,13 @@
  * @package THAVEN
  */
 
+if ( ! function_exists( 'thaven_wc_active' ) || ! class_exists( 'WooCommerce' ) ) {
+	echo "Activate WooCommerce and THAVEN Core first.\n";
+	exit( 1 );
+}
+if ( class_exists( 'WC_Install' ) ) {
+	WC_Install::install(); // Make sure WooCommerce tables and pages exist on a fresh site.
+}
 require_once WP_PLUGIN_DIR . '/thaven-core/admin/class-demo.php';
 require_once WP_PLUGIN_DIR . '/thaven-core/admin/class-setup.php';
 Thaven_Demo::import();

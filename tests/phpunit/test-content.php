@@ -72,6 +72,20 @@ class Test_Thaven_Content extends Thaven_TestCase {
 		$this->assertSame( 3, $s['low_stock'] );
 	}
 
+	public function test_demo_menus_skip_missing_pages() {
+		$pages = array(
+			'repairs'  => 999999,
+			'deals'    => 0,
+			'help'     => self::factory()->post->create( array( 'post_type' => 'page' ) ),
+			'compare'  => -1,
+			'wishlist' => 0,
+		);
+		update_option( 'woocommerce_myaccount_page_id', 888888 );
+		Thaven_Demo::menus( $pages );
+		$footer = wp_get_nav_menu_items( (int) get_option( 'thaven_demo_menus' )['footer'] );
+		$this->assertSame( array( 'Help $this->assertSame( array( 'Help & FAQ' ), wp_list_pluck( $footer, 'title' ) );amp; FAQ' ), wp_list_pluck( $footer, 'title' ) );
+	}
+
 	public function test_demo_import_and_remove() {
 		$this->assertSame( 57, Thaven_Demo::import() );
 		$this->assertCount( 57, thaven_demo_product_ids() );
