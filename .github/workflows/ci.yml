@@ -96,6 +96,12 @@ jobs:
           WP_BASE_URL: http://localhost:8888
           WP_ADMIN_USER: admin
           WP_ADMIN_PASS: password
+      - name: Page markup (on failure)
+        if: failure()
+        run: |
+          npx wp-env run cli wp theme list --status=active || true
+          curl -s http://localhost:8888/ | grep -o '<header[^>]*>\|<input type="search"[^>]*>\|th-search[^"]*' | head -20 || true
+          curl -s 'http://localhost:8888/product-category/laptops/?th_cond=new' | grep -o 'class="th-chip[^<]*<\|<title>[^<]*\|woocommerce-info[^<]*<' | head -20 || true
       - name: Debug log
         if: always()
         run: npx wp-env run cli cat wp-content/debug.log || true
