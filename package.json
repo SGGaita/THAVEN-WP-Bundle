@@ -5,7 +5,7 @@
 	"license": "GPL-2.0-or-later",
 	"scripts": {
 		"env:start": "wp-env start && npm run env:setup",
-		"env:setup": "wp-env run cli wp plugin activate woocommerce thaven-core && wp-env run cli wp theme activate thaven && wp-env run cli wp rewrite structure '/%postname%/' --hard && wp-env run cli wp eval-file wp-content/thaven-tests/e2e/setup.php",
+		"env:setup": "wp-env run cli wp plugin activate woocommerce && wp-env run cli wp plugin activate thaven-core && wp-env run cli wp theme activate thaven && wp-env run cli wp rewrite structure '/%postname%/' --hard && wp-env run cli wp eval-file wp-content/thaven-tests/e2e/setup.php",
 		"env:stop": "wp-env stop",
 		"lint:js": "node tests/bin/check-js.mjs",
 		"test:e2e": "playwright test --config tests/e2e/playwright.config.js",
