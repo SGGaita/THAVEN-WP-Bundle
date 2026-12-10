@@ -1,0 +1,353 @@
+# Copyright (C) 2026 Ascension Dynamics
+# This file is distributed under the GNU General Public License v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: THAVEN 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/thaven\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-10T15:51:29+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: thaven\n"
+
+#. Theme Name of the theme
+#: style.css
+msgid "THAVEN"
+msgstr ""
+
+#. Theme URI of the theme
+#. Author URI of the theme
+#: style.css
+msgid "https://ascensiondynamics.co/"
+msgstr ""
+
+#. Description of the theme
+#: style.css
+msgid "THAVEN is a WooCommerce theme for electronics stores: laptops (new and ex-UK), spare parts, accessories and repair services. A search-first header for model and part numbers, spec filters, condition badges, WhatsApp ordering and trust badges, re-brandable from the Customizer and fully compatible with Elementor and Elementor Pro Theme Builder. Pair it with the THAVEN Core plugin for specifications, compatibility, compare, wishlist, extended warranty, delivery countdown, order tracking, repair bookings, Elementor widgets, a store dashboard, setup wizard, demo content and a Help Center."
+msgstr ""
+
+#. Author of the theme
+#: style.css
+msgid "Ascension Dynamics"
+msgstr ""
+
+#: 404.php:14
+msgid "We couldn't find that page"
+msgstr ""
+
+#: 404.php:15
+msgid "Search for a laptop model, part number or keyword instead:"
+msgstr ""
+
+#: 404.php:17
+msgid "Back to the home page"
+msgstr ""
+
+#. translators: %d: number of comments
+#: comments.php:19
+#, php-format
+msgid "%d comment"
+msgid_plural "%d comments"
+msgstr[0] ""
+msgstr[1] ""
+
+#: footer.php:21
+msgid "M-Pesa & Card Accepted"
+msgstr ""
+
+#: footer.php:22
+msgid "Same-Day Nairobi Delivery"
+msgstr ""
+
+#: footer.php:23
+msgid "6-Month Warranty"
+msgstr ""
+
+#: footer.php:38
+#: inc/customizer.php:221
+msgid "Quality new and ex-UK laptops, genuine spare parts and fast, honest repairs."
+msgstr ""
+
+#: footer.php:45
+msgid "Shop & help"
+msgstr ""
+
+#: footer.php:64
+msgid "Visit or call"
+msgstr ""
+
+#: footer.php:66
+#: inc/customizer.php:222
+msgid "Moi Avenue, Nairobi CBD"
+msgstr ""
+
+#: footer.php:67
+#: inc/customizer.php:223
+msgid "Mon–Sat 8am–7pm"
+msgstr ""
+
+#. translators: %s: Ascension Dynamics link
+#: footer.php:80
+#, php-format
+msgid "THAVEN theme by %s"
+msgstr ""
+
+#: header.php:18
+msgid "Skip to content"
+msgstr ""
+
+#: header.php:42
+msgid "Menu"
+msgstr ""
+
+#: header.php:50
+msgid "Main menu"
+msgstr ""
+
+#: header.php:62
+msgid "Add a menu"
+msgstr ""
+
+#: inc/customizer.php:20
+msgid "TechHaven Light"
+msgstr ""
+
+#: inc/customizer.php:24
+msgid "Midnight Tech"
+msgstr ""
+
+#: inc/customizer.php:28
+msgid "Retail Red"
+msgstr ""
+
+#: inc/customizer.php:32
+msgid "Teal Market"
+msgstr ""
+
+#: inc/customizer.php:104
+msgid "THAVEN Theme Options"
+msgstr ""
+
+#: inc/customizer.php:105
+msgid "Colours, header, footer and layout. Store features (WhatsApp, delivery, warranty, repairs) are in THAVEN › Settings."
+msgstr ""
+
+#: inc/customizer.php:110
+msgid "Colours"
+msgstr ""
+
+#: inc/customizer.php:111
+msgid "Header"
+msgstr ""
+
+#: inc/customizer.php:112
+msgid "Footer"
+msgstr ""
+
+#: inc/customizer.php:113
+msgid "Layout & fonts"
+msgstr ""
+
+#: inc/customizer.php:140
+msgid "Style preset"
+msgstr ""
+
+#: inc/customizer.php:141
+msgid "Sets all colours at once. Colours you pick below override the preset; clear a colour to go back to the preset."
+msgstr ""
+
+#: inc/customizer.php:148
+msgid "Primary (buttons, links)"
+msgstr ""
+
+#: inc/customizer.php:149
+msgid "Header band (hero, filter bar, footer)"
+msgstr ""
+
+#: inc/customizer.php:150
+msgid "WhatsApp buttons"
+msgstr ""
+
+#: inc/customizer.php:151
+msgid "Accent (logo mark)"
+msgstr ""
+
+#: inc/customizer.php:178
+#: inc/template-tags.php:86
+msgid "Same-day delivery in Nairobi · M-Pesa & card accepted · 6-month warranty"
+msgstr ""
+
+#: inc/customizer.php:186
+msgid "Top bar message"
+msgstr ""
+
+#: inc/customizer.php:187
+msgid "Leave empty to hide the top bar."
+msgstr ""
+
+#: inc/customizer.php:193
+msgid "Show account icon"
+msgstr ""
+
+#: inc/customizer.php:194
+msgid "Show cart icon"
+msgstr ""
+
+#: inc/customizer.php:195
+msgid "Show WhatsApp icon"
+msgstr ""
+
+#: inc/customizer.php:196
+msgid "Sticky header"
+msgstr ""
+
+#: inc/customizer.php:197
+msgid "Show trust badges strip"
+msgstr ""
+
+#: inc/customizer.php:198
+msgid "Filters sidebar on shop pages"
+msgstr ""
+
+#: inc/customizer.php:199
+msgid "Load Inter and Roboto Condensed from Google Fonts"
+msgstr ""
+
+#: inc/customizer.php:221
+msgid "About text"
+msgstr ""
+
+#: inc/customizer.php:222
+msgid "Address"
+msgstr ""
+
+#: inc/customizer.php:223
+msgid "Opening hours"
+msgstr ""
+
+#: inc/customizer.php:224
+msgid "Copyright line"
+msgstr ""
+
+#: inc/customizer.php:224
+#: inc/template-tags.php:148
+msgid "© {year} {site}. All rights reserved."
+msgstr ""
+
+#: inc/customizer.php:241
+msgid "{year} and {site} are replaced automatically."
+msgstr ""
+
+#: inc/customizer.php:258
+msgid "Content width (px)"
+msgstr ""
+
+#: inc/customizer.php:278
+msgid "Products per row on shop pages"
+msgstr ""
+
+#: inc/setup.php:36
+msgid "Main menu (under the search bar)"
+msgstr ""
+
+#: inc/setup.php:37
+msgid "Footer menu"
+msgstr ""
+
+#: inc/setup.php:38
+msgid "Top bar links"
+msgstr ""
+
+#: inc/setup.php:66
+msgid "Shop sidebar"
+msgstr ""
+
+#: inc/setup.php:68
+msgid "Below the THAVEN filters on shop and category pages."
+msgstr ""
+
+#: inc/setup.php:76
+msgid "Blog sidebar"
+msgstr ""
+
+#: inc/setup.php:78
+msgid "Next to blog posts."
+msgstr ""
+
+#. translators: %d: column number
+#: inc/setup.php:88
+#, php-format
+msgid "Footer column %d"
+msgstr ""
+
+#: inc/setup.php:91
+msgid "Optional. Replaces the default footer column."
+msgstr ""
+
+#: inc/template-tags.php:99
+#: inc/template-tags.php:104
+msgid "Search"
+msgstr ""
+
+#: inc/template-tags.php:100
+msgid "Search by laptop model, part # or keyword..."
+msgstr ""
+
+#: inc/template-tags.php:124
+msgid "My account"
+msgstr ""
+
+#: inc/template-tags.php:124
+msgid "Sign in"
+msgstr ""
+
+#: inc/template-tags.php:130
+msgid "Cart"
+msgstr ""
+
+#: inc/template-tags.php:135
+msgid "I have a question."
+msgstr ""
+
+#: inc/template-tags.php:136
+msgid "Chat on WhatsApp"
+msgstr ""
+
+#: inc/woocommerce.php:75
+#: inc/woocommerce.php:100
+msgid "Filters"
+msgstr ""
+
+#: inc/woocommerce.php:76
+msgid "Close filters"
+msgstr ""
+
+#: inc/woocommerce.php:160
+msgid "Breadcrumb"
+msgstr ""
+
+#. translators: %s: search term
+#: index.php:23
+#, php-format
+msgid "Results for “%s”"
+msgstr ""
+
+#. Template Name of the theme
+msgid "THAVEN Full Width"
+msgstr ""
+
+#: sidebar.php:14
+msgid "Sidebar"
+msgstr ""
+
+#: template-parts/content-none.php:11
+msgid "Nothing found"
+msgstr ""
+
+#: template-parts/content-none.php:12
+msgid "Try another search, or ask us on WhatsApp and we will help."
+msgstr ""

@@ -1,0 +1,28 @@
+<?php
+/**
+ * One-time E2E setup: import the demo, set the WhatsApp number, launch the store.
+ * Run with: wp eval-file wp-content/thaven-tests/e2e/setup.php
+ *
+ * @package THAVEN
+ */
+
+require_once WP_PLUGIN_DIR . '/thaven-core/admin/class-demo.php';
+require_once WP_PLUGIN_DIR . '/thaven-core/admin/class-setup.php';
+Thaven_Demo::import();
+Thaven_Settings::update( array( 'whatsapp_number' => '+254 712 000 000' ) );
+update_option( 'woocommerce_coming_soon', 'no' );
+update_option( 'woocommerce_default_country', 'KE:KE30' );
+Thaven_Setup::ensure_zones(
+	array(
+		'area'    => 'Nairobi',
+		'state'   => '',
+		'same'    => 300,
+		'courier' => 500,
+		'pickup'  => true,
+	)
+);
+$cod            = (array) get_option( 'woocommerce_cod_settings', array() );
+$cod['enabled'] = 'yes';
+update_option( 'woocommerce_cod_settings', $cod );
+flush_rewrite_rules();
+echo "THAVEN E2E setup done\n";

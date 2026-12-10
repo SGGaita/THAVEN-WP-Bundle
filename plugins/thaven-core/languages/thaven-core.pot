@@ -1,0 +1,2981 @@
+# Copyright (C) 2026 Ascension Dynamics
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: THAVEN Core 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/thaven-core\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-10T15:51:23+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: thaven-core\n"
+
+#. Plugin Name of the plugin
+#: thaven-core.php
+msgid "THAVEN Core"
+msgstr ""
+
+#. Plugin URI of the plugin
+#. Author URI of the plugin
+#: thaven-core.php
+msgid "https://ascensiondynamics.co/"
+msgstr ""
+
+#. Description of the plugin
+#: thaven-core.php
+msgid "Store features for the THAVEN WooCommerce template: product specs and condition grades, part compatibility, model and part-number search, WhatsApp ordering, compare, wishlist, extended warranty, delivery estimates, order tracking, repair bookings, Elementor widgets, a store dashboard, setup wizard, demo content and a Help Center."
+msgstr ""
+
+#. Author of the plugin
+#: thaven-core.php
+msgid "Ascension Dynamics"
+msgstr ""
+
+#: admin/class-admin.php:32
+#: includes/class-help.php:310
+#: includes/class-product-data.php:38
+#: includes/elementor/class-elementor.php:37
+msgid "THAVEN"
+msgstr ""
+
+#: admin/class-admin.php:33
+#: admin/class-dashboard.php:171
+msgid "THAVEN Dashboard"
+msgstr ""
+
+#: admin/class-admin.php:33
+#: admin/class-dashboard.php:221
+msgid "Dashboard"
+msgstr ""
+
+#: admin/class-admin.php:40
+#: admin/class-repair-board.php:88
+msgid "Repair board"
+msgstr ""
+
+#: admin/class-admin.php:41
+#: includes/class-settings.php:227
+msgid "THAVEN Settings"
+msgstr ""
+
+#: admin/class-admin.php:41
+#: admin/class-admin.php:97
+msgid "Settings"
+msgstr ""
+
+#: admin/class-admin.php:42
+#: admin/class-setup.php:219
+#: includes/help/admin-articles.php:49
+msgid "Setup wizard"
+msgstr ""
+
+#: admin/class-admin.php:43
+#: admin/class-demo.php:75
+#: admin/class-setup.php:35
+#: admin/class-setup.php:336
+msgid "Demo content"
+msgstr ""
+
+#: admin/class-admin.php:44
+#: includes/class-help.php:305
+msgid "THAVEN Help"
+msgstr ""
+
+#: admin/class-admin.php:44
+#: admin/class-admin.php:98
+msgid "Help"
+msgstr ""
+
+#: admin/class-admin.php:96
+msgid "Setup"
+msgstr ""
+
+#. translators: 1: Ascension Dynamics link, 2: Help Center link
+#: admin/class-admin.php:114
+#, php-format
+msgid "THAVEN by %1$s · <a href=\"%2$s\">Help Center</a>"
+msgstr ""
+
+#: admin/class-dashboard.php:120
+#: includes/class-help.php:53
+#: includes/class-repairs.php:124
+#: templates/repair-form.php:62
+msgid "Other"
+msgstr ""
+
+#. translators: 1: number of days, 2: total today
+#: admin/class-dashboard.php:151
+#, php-format
+msgid "Sales for the last %1$d days. Today: %2$s"
+msgstr ""
+
+#: admin/class-dashboard.php:158
+msgid "Today"
+msgstr ""
+
+#: admin/class-dashboard.php:171
+msgid "Activate WooCommerce to see your store dashboard."
+msgstr ""
+
+#: admin/class-dashboard.php:224
+msgid "Finish setting up your store"
+msgstr ""
+
+#: admin/class-dashboard.php:224
+msgid "The setup wizard configures currency, payments, delivery zones and (optionally) the demo catalogue in a few minutes."
+msgstr ""
+
+#: admin/class-dashboard.php:225
+msgid "Open the setup wizard"
+msgstr ""
+
+#: admin/class-dashboard.php:229
+msgid "Sales today"
+msgstr ""
+
+#: admin/class-dashboard.php:233
+msgid "No sales yesterday"
+msgstr ""
+
+#. translators: 1: arrow, 2: percent
+#: admin/class-dashboard.php:236
+#, php-format
+msgid "%1$s %2$d%% vs yesterday"
+msgstr ""
+
+#: admin/class-dashboard.php:241
+msgid "Orders to fulfil"
+msgstr ""
+
+#: admin/class-dashboard.php:241
+msgid "Processing and packed"
+msgstr ""
+
+#: admin/class-dashboard.php:242
+msgid "Low stock"
+msgstr ""
+
+#. translators: %d: units
+#: admin/class-dashboard.php:245
+#, php-format
+msgid "%d units or fewer"
+msgstr ""
+
+#: admin/class-dashboard.php:248
+msgid "Open repairs"
+msgstr ""
+
+#. translators: %d: count
+#: admin/class-dashboard.php:251
+#, php-format
+msgid "%d ready for collection"
+msgstr ""
+
+#: admin/class-dashboard.php:256
+msgid "Sales, last 14 days"
+msgstr ""
+
+#: admin/class-dashboard.php:257
+msgid "Payment methods this month"
+msgstr ""
+
+#: admin/class-dashboard.php:259
+msgid "No paid orders this month yet."
+msgstr ""
+
+#. translators: %d: orders
+#: admin/class-dashboard.php:274
+#, php-format
+msgid "%d paid order"
+msgid_plural "%d paid orders"
+msgstr[0] ""
+msgstr[1] ""
+
+#: admin/class-dashboard.php:280
+msgid "Recent orders"
+msgstr ""
+
+#: admin/class-dashboard.php:282
+msgid "Order"
+msgstr ""
+
+#: admin/class-dashboard.php:282
+#: includes/class-repairs.php:721
+msgid "Customer"
+msgstr ""
+
+#: admin/class-dashboard.php:282
+#: includes/class-repairs.php:640
+#: includes/class-repairs.php:723
+msgid "Status"
+msgstr ""
+
+#: admin/class-dashboard.php:282
+msgid "Total"
+msgstr ""
+
+#: admin/class-dashboard.php:285
+msgid "No orders yet."
+msgstr ""
+
+#: admin/class-dashboard.php:298
+msgid "WhatsApp enquiries"
+msgstr ""
+
+#: admin/class-dashboard.php:300
+msgid "Clicks on WhatsApp buttons, last 30 days"
+msgstr ""
+
+#: admin/class-dashboard.php:311
+msgid "Add a product"
+msgstr ""
+
+#: admin/class-dashboard.php:312
+msgid "Add a repair job"
+msgstr ""
+
+#: admin/class-dashboard.php:313
+msgid "Customise the look"
+msgstr ""
+
+#: admin/class-dashboard.php:314
+#: includes/class-help.php:311
+msgid "Help Center"
+msgstr ""
+
+#: admin/class-demo.php:32
+msgid "Laptops"
+msgstr ""
+
+#: admin/class-demo.php:33
+msgid "Ex-UK Laptops"
+msgstr ""
+
+#: admin/class-demo.php:34
+msgid "Brand New Laptops"
+msgstr ""
+
+#: admin/class-demo.php:35
+#: admin/class-demo.php:563
+msgid "Spare Parts"
+msgstr ""
+
+#: admin/class-demo.php:36
+msgid "Batteries"
+msgstr ""
+
+#: admin/class-demo.php:37
+msgid "Screens"
+msgstr ""
+
+#: admin/class-demo.php:38
+msgid "Keyboards"
+msgstr ""
+
+#: admin/class-demo.php:39
+msgid "Storage (SSD)"
+msgstr ""
+
+#: admin/class-demo.php:40
+msgid "Memory (RAM)"
+msgstr ""
+
+#: admin/class-demo.php:41
+msgid "Cooling Fans"
+msgstr ""
+
+#: admin/class-demo.php:42
+#: admin/class-demo.php:564
+msgid "Accessories"
+msgstr ""
+
+#: admin/class-demo.php:43
+msgid "Chargers"
+msgstr ""
+
+#: admin/class-demo.php:44
+msgid "Docks & Hubs"
+msgstr ""
+
+#: admin/class-demo.php:45
+msgid "Bags & Sleeves"
+msgstr ""
+
+#: admin/class-demo.php:46
+msgid "Headsets & Audio"
+msgstr ""
+
+#: admin/class-demo.php:47
+msgid "Mice & Keyboards"
+msgstr ""
+
+#: admin/class-demo.php:48
+msgid "Cooling Pads"
+msgstr ""
+
+#: admin/class-demo.php:59
+#: includes/class-catalog.php:42
+#: includes/class-repairs.php:611
+#: templates/repair-form.php:60
+msgid "Brand"
+msgstr ""
+
+#: admin/class-demo.php:60
+#: includes/class-catalog.php:46
+msgid "Processor"
+msgstr ""
+
+#: admin/class-demo.php:61
+#: includes/class-catalog.php:50
+msgid "RAM"
+msgstr ""
+
+#: admin/class-demo.php:62
+#: includes/class-catalog.php:54
+msgid "Storage"
+msgstr ""
+
+#: admin/class-demo.php:82
+msgid "TechHaven: laptops, parts & repairs"
+msgstr ""
+
+#: admin/class-demo.php:83
+msgid "57 products (26 laptops, 20 spare parts, 11 accessories) with pictures, specifications, condition grades and compatible models; categories and filters; Home, Repair Services, Deals, Compare, Wishlist and Help & FAQ pages; menus; three sample repair jobs."
+msgstr ""
+
+#: admin/class-demo.php:85
+msgid "Elementor is active: the Home page will be built with THAVEN Elementor widgets."
+msgstr ""
+
+#: admin/class-demo.php:87
+msgid "Demo prices are in Kenyan shillings. If your shop currency is still the WooCommerce default, it is switched to KES."
+msgstr ""
+
+#. translators: %d: number of products
+#: admin/class-demo.php:95
+#, php-format
+msgid "Imported: %d demo products."
+msgstr ""
+
+#: admin/class-demo.php:98
+msgid "Re-import (fills in anything missing)"
+msgstr ""
+
+#: admin/class-demo.php:99
+msgid "Remove all demo products, demo pages and demo repair jobs?"
+msgstr ""
+
+#: admin/class-demo.php:99
+msgid "Remove demo content"
+msgstr ""
+
+#: admin/class-demo.php:101
+msgid "Import demo content"
+msgstr ""
+
+#: admin/class-demo.php:106
+msgid "What removal does"
+msgstr ""
+
+#: admin/class-demo.php:107
+msgid "Deletes only the demo products (and their pictures), demo pages, demo menus and demo repair jobs. Your own products, orders, customers and pages are never touched. Empty demo categories are removed too."
+msgstr ""
+
+#: admin/class-demo.php:108
+msgid "Help: demo content"
+msgstr ""
+
+#: admin/class-demo.php:121
+#: admin/class-repair-board.php:39
+#: admin/class-repair-board.php:54
+#: admin/class-setup.php:65
+msgid "You are not allowed to do that."
+msgstr ""
+
+#. translators: %d: items removed
+#: admin/class-demo.php:127
+#, php-format
+msgid "Demo content removed (%d items)."
+msgstr ""
+
+#. translators: %d: products
+#: admin/class-demo.php:130
+#, php-format
+msgid "Demo imported: %d products, pages and menus. Visit your store to see it."
+msgstr ""
+
+#: admin/class-demo.php:143
+msgid "WooCommerce is not active."
+msgstr ""
+
+#: admin/class-demo.php:148
+msgid "The demo data file is missing."
+msgstr ""
+
+#: admin/class-demo.php:403
+#: admin/class-demo.php:431
+#: includes/elementor/widgets.php:95
+msgid "Featured Deals"
+msgstr ""
+
+#: admin/class-demo.php:403
+#: admin/class-demo.php:432
+msgid "See all deals"
+msgstr ""
+
+#: admin/class-demo.php:404
+#: admin/class-demo.php:442
+msgid "Popular spare parts"
+msgstr ""
+
+#: admin/class-demo.php:404
+#: admin/class-demo.php:443
+msgid "All spare parts"
+msgstr ""
+
+#: admin/class-demo.php:405
+#: admin/class-demo.php:447
+#: includes/elementor/widgets.php:155
+msgid "Shop by brand"
+msgstr ""
+
+#: admin/class-demo.php:407
+msgid "New arrivals"
+msgstr ""
+
+#: admin/class-demo.php:407
+msgid "All laptops"
+msgstr ""
+
+#: admin/class-demo.php:519
+msgid "Home"
+msgstr ""
+
+#: admin/class-demo.php:520
+#: admin/class-demo.php:565
+msgid "Repair Services"
+msgstr ""
+
+#: admin/class-demo.php:520
+msgid "Genuine parts, a 6-month warranty on repairs, and updates by email and in your account. Book below and pay a small diagnosis deposit; we send a quote before any work starts."
+msgstr ""
+
+#: admin/class-demo.php:521
+#: admin/class-demo.php:566
+msgid "Deals"
+msgstr ""
+
+#: admin/class-demo.php:522
+#: admin/class-demo.php:574
+#: includes/class-assets.php:54
+#: includes/class-shortlist.php:174
+#: includes/class-shortlist.php:176
+msgid "Compare"
+msgstr ""
+
+#: admin/class-demo.php:523
+#: includes/class-account.php:61
+#: includes/class-account.php:66
+#: includes/class-account.php:77
+#: includes/class-account.php:133
+msgid "Wishlist"
+msgstr ""
+
+#: admin/class-demo.php:524
+#: admin/class-demo.php:572
+msgid "Help & FAQ"
+msgstr ""
+
+#: admin/class-demo.php:560
+msgid "Main menu"
+msgstr ""
+
+#: admin/class-demo.php:562
+msgid "Laptops (New/Ex-UK)"
+msgstr ""
+
+#: admin/class-demo.php:570
+msgid "Footer menu"
+msgstr ""
+
+#: admin/class-demo.php:573
+#: includes/class-shortcodes.php:390
+#: includes/elementor/widgets.php:182
+#: templates/account-repairs.php:20
+msgid "Book a repair"
+msgstr ""
+
+#: admin/class-demo.php:575
+msgid "My account"
+msgstr ""
+
+#: admin/class-demo.php:576
+msgid "Shop"
+msgstr ""
+
+#: admin/class-demo.php:669
+#: templates/repair-form.php:55
+msgid "Laptop"
+msgstr ""
+
+#: admin/class-demo.php:674
+#: templates/repair-form.php:90
+#: templates/repair-form.php:93
+msgid "Drop-off"
+msgstr ""
+
+#: admin/class-repair-board.php:89
+#: includes/class-repairs.php:59
+#: includes/class-repairs.php:60
+msgid "Add repair job"
+msgstr ""
+
+#. translators: 1: reference, 2: status
+#: admin/class-repair-board.php:96
+#, php-format
+msgid "%1$s moved to %2$s."
+msgstr ""
+
+#: admin/class-repair-board.php:98
+msgid "The customer was emailed."
+msgstr ""
+
+#: admin/class-repair-board.php:109
+msgid "No jobs"
+msgstr ""
+
+#: admin/class-repair-board.php:113
+#: includes/class-repairs.php:750
+msgid "Deposit unpaid"
+msgstr ""
+
+#: admin/class-repair-board.php:119
+#: includes/class-repairs.php:644
+#: includes/class-repairs.php:724
+msgid "Quote"
+msgstr ""
+
+#: admin/class-repair-board.php:120
+msgid "Send quote"
+msgstr ""
+
+#: admin/class-repair-board.php:123
+#: includes/class-repairs.php:646
+msgid "Quote approved"
+msgstr ""
+
+#: admin/class-repair-board.php:123
+#: includes/class-repairs.php:646
+msgid "Waiting for approval"
+msgstr ""
+
+#. translators: %s: status
+#: admin/class-repair-board.php:130
+#, php-format
+msgid "Move back to %s"
+msgstr ""
+
+#: admin/class-setup.php:31
+#: admin/class-setup.php:263
+msgid "Store details"
+msgstr ""
+
+#: admin/class-setup.php:32
+#: admin/class-setup.php:276
+msgid "Currency & tax"
+msgstr ""
+
+#: admin/class-setup.php:33
+#: admin/class-setup.php:287
+msgid "Payments"
+msgstr ""
+
+#: admin/class-setup.php:34
+#: admin/class-setup.php:316
+msgid "Delivery zones"
+msgstr ""
+
+#: admin/class-setup.php:36
+msgid "Done"
+msgstr ""
+
+#: admin/class-setup.php:93
+msgid "Cash on pickup"
+msgstr ""
+
+#: admin/class-setup.php:99
+#: includes/class-settings.php:49
+msgid "Nairobi"
+msgstr ""
+
+#: admin/class-setup.php:119
+msgid "Demo content imported."
+msgstr ""
+
+#. translators: %s: area
+#: admin/class-setup.php:155
+#, php-format
+msgid "%s (same-day)"
+msgstr ""
+
+#. translators: %s: area
+#: admin/class-setup.php:159
+#, php-format
+msgid "Same-day %s"
+msgstr ""
+
+#: admin/class-setup.php:164
+msgid "Countrywide"
+msgstr ""
+
+#: admin/class-setup.php:166
+msgid "Countrywide courier"
+msgstr ""
+
+#: admin/class-setup.php:170
+msgid "Pickup in store"
+msgstr ""
+
+#: admin/class-setup.php:219
+msgid "Install and activate WooCommerce first."
+msgstr ""
+
+#: admin/class-setup.php:227
+msgid "THAVEN setup wizard"
+msgstr ""
+
+#: admin/class-setup.php:242
+msgid "Back"
+msgstr ""
+
+#: admin/class-setup.php:245
+msgid "Skip this step"
+msgstr ""
+
+#: admin/class-setup.php:247
+msgid "Finish and view store"
+msgstr ""
+
+#: admin/class-setup.php:247
+msgid "Save and continue"
+msgstr ""
+
+#: admin/class-setup.php:264
+msgid "Store name"
+msgstr ""
+
+#: admin/class-setup.php:265
+#: includes/class-settings.php:133
+msgid "WhatsApp number"
+msgstr ""
+
+#: admin/class-setup.php:266
+msgid "Street address"
+msgstr ""
+
+#: admin/class-setup.php:267
+msgid "City"
+msgstr ""
+
+#: admin/class-setup.php:268
+msgid "Country"
+msgstr ""
+
+#: admin/class-setup.php:276
+msgid "Currency"
+msgstr ""
+
+#: admin/class-setup.php:281
+msgid "Charge tax (VAT)"
+msgstr ""
+
+#: admin/class-setup.php:282
+msgid "My prices already include tax"
+msgstr ""
+
+#: admin/class-setup.php:283
+msgid "Tax rates themselves are set in WooCommerce › Settings › Tax."
+msgstr ""
+
+#: admin/class-setup.php:287
+msgid "Payment methods enabled now:"
+msgstr ""
+
+#: admin/class-setup.php:296
+msgid "None yet"
+msgstr ""
+
+#: admin/class-setup.php:298
+msgid "Quick options"
+msgstr ""
+
+#: admin/class-setup.php:301
+msgid "Cash on pickup / delivery"
+msgstr ""
+
+#: admin/class-setup.php:302
+msgid "Bank transfer"
+msgstr ""
+
+#: admin/class-setup.php:303
+msgid "Recommended payment plugins"
+msgstr ""
+
+#: admin/class-setup.php:305
+msgid "M-Pesa (STK Push)"
+msgstr ""
+
+#: admin/class-setup.php:305
+msgid "A Safaricom Daraja STK Push gateway. Test in sandbox, then apply for go-live."
+msgstr ""
+
+#: admin/class-setup.php:306
+msgid "Card payments"
+msgstr ""
+
+#: admin/class-setup.php:306
+msgid "WooPayments or Stripe. Hosted card fields and 3-D Secure."
+msgstr ""
+
+#: admin/class-setup.php:307
+msgid "PayPal"
+msgstr ""
+
+#: admin/class-setup.php:307
+msgid "PayPal Payments for international buyers."
+msgstr ""
+
+#: admin/class-setup.php:310
+msgid "Find plugins"
+msgstr ""
+
+#: admin/class-setup.php:312
+msgid "All payment settings"
+msgstr ""
+
+#: admin/class-setup.php:312
+msgid "Help: payments"
+msgstr ""
+
+#: admin/class-setup.php:316
+msgid "Creates WooCommerce shipping zones for same-day delivery in your city, countrywide courier and store pickup."
+msgstr ""
+
+#: admin/class-setup.php:317
+msgid "Same-day city"
+msgstr ""
+
+#: admin/class-setup.php:320
+msgid "Same-day region"
+msgstr ""
+
+#: admin/class-setup.php:326
+msgid "Same-day fee"
+msgstr ""
+
+#: admin/class-setup.php:327
+msgid "Countrywide courier fee"
+msgstr ""
+
+#: admin/class-setup.php:328
+msgid "Same-day cut-off"
+msgstr ""
+
+#: admin/class-setup.php:329
+msgid "Offer free pickup in store"
+msgstr ""
+
+#: admin/class-setup.php:331
+msgid "Your THAVEN zones already exist; saving updates them."
+msgstr ""
+
+#: admin/class-setup.php:336
+msgid "Start from the TechHaven sample store: 57 products with pictures and specs, categories, filters, Home, Repair Services, Compare, Wishlist, Deals and Help pages, and menus."
+msgstr ""
+
+#: admin/class-setup.php:338
+msgid "The demo is already imported."
+msgstr ""
+
+#: admin/class-setup.php:340
+msgid "Import the TechHaven demo (takes about a minute)"
+msgstr ""
+
+#: admin/class-setup.php:342
+msgid "You can remove it later from THAVEN › Demo content without touching your own products."
+msgstr ""
+
+#: admin/class-setup.php:345
+msgid "All set"
+msgstr ""
+
+#: admin/class-setup.php:345
+msgid "Your store is configured. Next steps:"
+msgstr ""
+
+#: admin/class-setup.php:346
+msgid "Add your logo and colours"
+msgstr ""
+
+#: admin/class-setup.php:347
+msgid "Add your first product"
+msgstr ""
+
+#: admin/class-setup.php:348
+msgid "Connect live payment keys"
+msgstr ""
+
+#: admin/class-setup.php:349
+msgid "Read the Help Center"
+msgstr ""
+
+#: admin/class-setup.php:351
+msgid "Launch the store now (turn off WooCommerce \"Coming soon\" so visitors can shop)"
+msgstr ""
+
+#: includes/class-account.php:60
+#: includes/class-account.php:65
+#: includes/class-settings.php:168
+#: includes/help/admin-articles.php:21
+#: includes/help/faq-articles.php:17
+msgid "Repairs"
+msgstr ""
+
+#: includes/class-account.php:86
+msgid "My repairs"
+msgstr ""
+
+#: includes/class-account.php:131
+msgid "Orders"
+msgstr ""
+
+#: includes/class-account.php:132
+msgid "Active repairs"
+msgstr ""
+
+#: includes/class-assets.php:48
+msgid "Added"
+msgstr ""
+
+#: includes/class-assets.php:49
+#: includes/class-shortlist.php:160
+msgid "Save"
+msgstr ""
+
+#: includes/class-assets.php:50
+#: includes/class-shortlist.php:160
+msgid "Saved"
+msgstr ""
+
+#: includes/class-assets.php:51
+msgid "Saved to wishlist"
+msgstr ""
+
+#: includes/class-assets.php:52
+msgid "Removed from wishlist"
+msgstr ""
+
+#: includes/class-assets.php:53
+#, php-format
+msgid "You can compare up to %d products."
+msgstr ""
+
+#: includes/class-assets.php:55
+#: includes/class-shortlist.php:250
+msgid "Compare now"
+msgstr ""
+
+#: includes/class-assets.php:56
+#: includes/class-shortlist.php:248
+msgid "Clear"
+msgstr ""
+
+#: includes/class-assets.php:57
+msgid "No matches. Press Enter to search, or ask us on WhatsApp."
+msgstr ""
+
+#: includes/class-assets.php:58
+msgid "fits"
+msgstr ""
+
+#: includes/class-assets.php:59
+msgid "Something went wrong. Please try again."
+msgstr ""
+
+#: includes/class-catalog.php:58
+#: includes/class-catalog.php:274
+#: includes/class-shortlist.php:274
+#: includes/class-shortlist.php:292
+msgid "Condition"
+msgstr ""
+
+#: includes/class-catalog.php:140
+msgid "Sale"
+msgstr ""
+
+#. translators: %d: stock
+#: includes/class-catalog.php:161
+#: includes/class-shortlist.php:296
+msgid "Out of stock"
+msgstr ""
+
+#. translators: %d: units left
+#: includes/class-catalog.php:167
+#, php-format
+msgid "Only %d left"
+msgid_plural "Only %d left"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of models
+#: includes/class-catalog.php:205
+#, php-format
+msgid "Fits %d model"
+msgid_plural "Fits %d models"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-catalog.php:220
+msgid "SKU"
+msgstr ""
+
+#: includes/class-catalog.php:241
+#: includes/class-product-data.php:90
+msgid "Specifications"
+msgstr ""
+
+#: includes/class-catalog.php:248
+#: includes/class-product-data.php:102
+msgid "Compatible with"
+msgstr ""
+
+#: includes/class-catalog.php:292
+msgid "Not sure it fits? Send us your model or part number on WhatsApp before you buy."
+msgstr ""
+
+#: includes/class-catalog.php:340
+msgid "Spare parts for this laptop"
+msgstr ""
+
+#. translators: %d: units left
+#: includes/class-catalog.php:357
+#, php-format
+msgid "Only %d left in stock"
+msgid_plural "Only %d left in stock"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-catalog.php:394
+msgid "Max price"
+msgstr ""
+
+#. translators: %s: price
+#: includes/class-catalog.php:396
+#: includes/class-catalog.php:534
+#, php-format
+msgid "Under %s"
+msgstr ""
+
+#. translators: %s: price
+#: includes/class-catalog.php:396
+msgid "Any price"
+msgstr ""
+
+#: includes/class-catalog.php:399
+msgid "Apply filters"
+msgstr ""
+
+#: includes/class-catalog.php:400
+msgid "Clear all"
+msgstr ""
+
+#. translators: 1: hours, 2: minutes
+#: includes/class-delivery.php:46
+#, php-format
+msgid "%1$dh %2$dm"
+msgstr ""
+
+#. translators: %d: minutes
+#: includes/class-delivery.php:46
+#, php-format
+msgid "%dm"
+msgstr ""
+
+#. translators: 1: time left, 2: area, 3: countrywide delivery time
+#: includes/class-delivery.php:50
+#, php-format
+msgid "Order within <b>%1$s</b> for <b>same-day delivery in %2$s</b>. Countrywide in %3$s."
+msgstr ""
+
+#. translators: 1: area, 2: countrywide delivery time
+#: includes/class-delivery.php:57
+#, php-format
+msgid "Order now for <b>next-day delivery in %1$s</b>. Countrywide in %2$s."
+msgstr ""
+
+#: includes/class-help.php:166
+msgid "THAVEN Help Center"
+msgstr ""
+
+#: includes/class-help.php:167
+msgid "Step-by-step guides for running your store: products and specs, orders and delivery, repairs, WhatsApp, the home page, Elementor and set-up."
+msgstr ""
+
+#: includes/class-help.php:170
+#: includes/class-help.php:334
+msgid "Search help"
+msgstr ""
+
+#: includes/class-help.php:172
+msgid "Search help, e.g. M-Pesa, warranty, repair"
+msgstr ""
+
+#: includes/class-help.php:176
+msgid "Help articles"
+msgstr ""
+
+#: includes/class-help.php:189
+msgid "No guides match. Try another word."
+msgstr ""
+
+#: includes/class-help.php:204
+#: includes/class-help.php:312
+msgid "Documentation"
+msgstr ""
+
+#: includes/class-help.php:205
+msgid "The full THAVEN guide in one page: installation, every setting, shortcodes, Elementor widgets, template overrides and hooks."
+msgstr ""
+
+#: includes/class-help.php:206
+msgid "Open documentation"
+msgstr ""
+
+#: includes/class-help.php:209
+msgid "System status"
+msgstr ""
+
+#: includes/class-help.php:213
+#: includes/class-help.php:313
+msgid "Support"
+msgstr ""
+
+#: includes/class-help.php:214
+msgid "Stuck, or need a custom feature? The THAVEN team at Ascension Dynamics can help."
+msgstr ""
+
+#: includes/class-help.php:215
+msgid "Contact Ascension Dynamics"
+msgstr ""
+
+#. translators: %s: Ascension Dynamics link
+#: includes/class-help.php:223
+#, php-format
+msgid "THAVEN is made by %s."
+msgstr ""
+
+#: includes/class-help.php:238
+msgid "WooCommerce active"
+msgstr ""
+
+#: includes/class-help.php:239
+msgid "THAVEN theme active"
+msgstr ""
+
+#: includes/class-help.php:240
+msgid "Elementor active (optional)"
+msgstr ""
+
+#: includes/class-help.php:240
+msgid "Not installed"
+msgstr ""
+
+#: includes/class-help.php:241
+msgid "WhatsApp number set"
+msgstr ""
+
+#: includes/class-help.php:242
+msgid "Pretty permalinks"
+msgstr ""
+
+#: includes/class-help.php:242
+msgid "Plain"
+msgstr ""
+
+#: includes/class-help.php:243
+msgid "PHP 7.4 or newer"
+msgstr ""
+
+#: includes/class-help.php:244
+msgid "Repair booking page set"
+msgstr ""
+
+#: includes/class-help.php:245
+msgid "Payment method enabled"
+msgstr ""
+
+#: includes/class-help.php:246
+msgid "Store visible to visitors (not \"Coming soon\")"
+msgstr ""
+
+#: includes/class-help.php:306
+msgid "Step-by-step guides for every part of THAVEN are in the Help Center."
+msgstr ""
+
+#: includes/class-help.php:306
+msgid "Open the Help Center"
+msgstr ""
+
+#: includes/class-help.php:334
+msgid "Search, e.g. M-Pesa, delivery, warranty"
+msgstr ""
+
+#: includes/class-help.php:336
+msgid "Help topics"
+msgstr ""
+
+#: includes/class-help.php:348
+msgid "No answers match. Ask us on WhatsApp and we will help."
+msgstr ""
+
+#: includes/class-help.php:350
+msgid "Still need help?"
+msgstr ""
+
+#: includes/class-help.php:350
+msgid "Our team usually replies within minutes during opening hours."
+msgstr ""
+
+#: includes/class-help.php:350
+msgid "I need some help."
+msgstr ""
+
+#: includes/class-help.php:350
+#: includes/class-shortcodes.php:475
+#: includes/elementor/widgets.php:284
+msgid "Chat on WhatsApp"
+msgstr ""
+
+#: includes/class-orders.php:41
+msgctxt "Order status"
+msgid "Packed"
+msgstr ""
+
+#: includes/class-orders.php:42
+msgctxt "Order status"
+msgid "Out for delivery"
+msgstr ""
+
+#. translators: %s: number of orders
+#: includes/class-orders.php:52
+#, php-format
+msgid "Packed <span class=\"count\">(%s)</span>"
+msgid_plural "Packed <span class=\"count\">(%s)</span>"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of orders
+#: includes/class-orders.php:54
+#, php-format
+msgid "Out for delivery <span class=\"count\">(%s)</span>"
+msgid_plural "Out for delivery <span class=\"count\">(%s)</span>"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: status
+#: includes/class-orders.php:109
+#, php-format
+msgid "Change status to %s"
+msgstr ""
+
+#: includes/class-orders.php:127
+msgid "Good news: your order is packed and ready for pickup at our store."
+msgstr ""
+
+#: includes/class-orders.php:128
+msgid "Your order is packed and will be handed to our delivery partner shortly."
+msgstr ""
+
+#. translators: %s: rider name and phone
+#: includes/class-orders.php:131
+#, php-format
+msgid "Your order is out for delivery with %s."
+msgstr ""
+
+#. translators: %s: rider name and phone
+#: includes/class-orders.php:131
+msgid "Your order is out for delivery."
+msgstr ""
+
+#: includes/class-orders.php:158
+msgid "Delivery rider"
+msgstr ""
+
+#: includes/class-orders.php:170
+msgid "Rider name and phone"
+msgstr ""
+
+#: includes/class-orders.php:171
+msgid "Shown to the customer when you set the order to \"Out for delivery\"."
+msgstr ""
+
+#: includes/class-orders.php:197
+msgid "Placed"
+msgstr ""
+
+#: includes/class-orders.php:198
+msgid "Paid"
+msgstr ""
+
+#: includes/class-orders.php:199
+msgid "Packed"
+msgstr ""
+
+#: includes/class-orders.php:200
+msgid "Out for delivery"
+msgstr ""
+
+#: includes/class-orders.php:201
+msgid "Delivered"
+msgstr ""
+
+#: includes/class-product-data.php:52
+msgid "— Not set —"
+msgstr ""
+
+#: includes/class-product-data.php:61
+msgid "Condition grade"
+msgstr ""
+
+#: includes/class-product-data.php:65
+msgid "Shown as a badge on cards and explained on the product page. Also used by the Condition filter."
+msgstr ""
+
+#: includes/class-product-data.php:71
+#: includes/class-repairs.php:612
+#: templates/repair-form.php:67
+msgid "Model"
+msgstr ""
+
+#: includes/class-product-data.php:75
+msgid "For laptops and devices: the model name. The product page then lists spare parts whose \"Compatible with\" includes this model."
+msgstr ""
+
+#: includes/class-product-data.php:81
+#: includes/class-settings.php:151
+msgid "Offer extended warranty"
+msgstr ""
+
+#: includes/class-product-data.php:82
+msgid "Show +6 and +12 month warranty options (prices set in THAVEN › Settings)."
+msgstr ""
+
+#: includes/class-product-data.php:96
+msgid "One per line as \"Label: value\". Shown in the Specifications tab and on the Compare page."
+msgstr ""
+
+#: includes/class-product-data.php:108
+msgid "For spare parts and accessories: one model per line. Searching a model (e.g. \"5490\") finds parts that fit it."
+msgstr ""
+
+#. translators: %s: Help Center link
+#: includes/class-product-data.php:112
+#, php-format
+msgid "How these fields are used: <a href=\"%s\">Help › Product details</a>."
+msgstr ""
+
+#: includes/class-repairs.php:57
+#: includes/class-repairs.php:64
+#: includes/class-repairs.php:65
+msgid "Repair jobs"
+msgstr ""
+
+#: includes/class-repairs.php:58
+msgid "Repair job"
+msgstr ""
+
+#: includes/class-repairs.php:61
+msgid "Edit repair job"
+msgstr ""
+
+#: includes/class-repairs.php:62
+msgid "Search repair jobs"
+msgstr ""
+
+#: includes/class-repairs.php:63
+msgid "No repair jobs yet."
+msgstr ""
+
+#: includes/class-repairs.php:66
+msgid "No repair jobs in the bin."
+msgstr ""
+
+#: includes/class-repairs.php:99
+msgid "Received"
+msgstr ""
+
+#: includes/class-repairs.php:100
+msgid "Diagnosing"
+msgstr ""
+
+#: includes/class-repairs.php:101
+msgid "Repairing"
+msgstr ""
+
+#: includes/class-repairs.php:102
+msgid "Ready for collection"
+msgstr ""
+
+#: includes/class-repairs.php:103
+msgid "Collected"
+msgstr ""
+
+#: includes/class-repairs.php:104
+msgid "Cancelled"
+msgstr ""
+
+#: includes/class-repairs.php:117
+msgid "Cracked or broken screen"
+msgstr ""
+
+#: includes/class-repairs.php:118
+msgid "Won't charge / battery"
+msgstr ""
+
+#: includes/class-repairs.php:119
+msgid "Keyboard or touchpad not working"
+msgstr ""
+
+#: includes/class-repairs.php:120
+msgid "Slow / needs an upgrade"
+msgstr ""
+
+#: includes/class-repairs.php:121
+msgid "Won't turn on"
+msgstr ""
+
+#: includes/class-repairs.php:122
+msgid "Water damage"
+msgstr ""
+
+#: includes/class-repairs.php:123
+msgid "Overheating / noisy fan"
+msgstr ""
+
+#: includes/class-repairs.php:198
+msgid "Booking received."
+msgstr ""
+
+#. translators: %s: status
+#: includes/class-repairs.php:239
+#, php-format
+msgid "Status changed to %s."
+msgstr ""
+
+#. translators: %s: reference
+#: includes/class-repairs.php:244
+#, php-format
+msgid "Your device is ready for collection (%s)"
+msgstr ""
+
+#. translators: 1: brand and model, 2: store name
+#: includes/class-repairs.php:246
+#, php-format
+msgid ""
+"Good news! Your %1$s is repaired and ready for collection.\n"
+"\n"
+"Bring your booking reference when you come.\n"
+"\n"
+"%2$s"
+msgstr ""
+
+#. translators: %s: amount
+#: includes/class-repairs.php:268
+#, php-format
+msgid "Quote of %s sent to the customer."
+msgstr ""
+
+#. translators: %s: reference
+#: includes/class-repairs.php:272
+#, php-format
+msgid "Your repair quote (%s)"
+msgstr ""
+
+#. translators: 1: device, 2: amount, 3: account link
+#: includes/class-repairs.php:274
+#, php-format
+msgid ""
+"We've checked your %1$s. The repair will cost %2$s.\n"
+"\n"
+"Approve the quote here: %3$s"
+msgstr ""
+
+#: includes/class-repairs.php:377
+msgid "Repair diagnosis deposit"
+msgstr ""
+
+#: includes/class-repairs.php:383
+msgid "Deducted from your final repair bill."
+msgstr ""
+
+#: includes/class-repairs.php:397
+msgid "Your session expired. Please submit the form again."
+msgstr ""
+
+#: includes/class-repairs.php:440
+msgid "Please enter your name."
+msgstr ""
+
+#: includes/class-repairs.php:443
+msgid "Tell us the model, e.g. Latitude 5490."
+msgstr ""
+
+#: includes/class-repairs.php:446
+msgid "Enter a mobile number we can call or text, e.g. 0712 345 678."
+msgstr ""
+
+#: includes/class-repairs.php:449
+msgid "Check the email address."
+msgstr ""
+
+#. translators: 1: reference, 2: device
+#: includes/class-repairs.php:464
+#, php-format
+msgid "New repair booking %1$s: %2$s"
+msgstr ""
+
+#: includes/class-repairs.php:465
+#: includes/class-repairs.php:613
+#: includes/class-repairs.php:722
+#: templates/repair-form.php:71
+msgid "Fault"
+msgstr ""
+
+#: includes/class-repairs.php:465
+msgid "Details"
+msgstr ""
+
+#: includes/class-repairs.php:485
+msgid "Customer approved the quote."
+msgstr ""
+
+#: includes/class-repairs.php:490
+msgid "Thanks! Your quote is approved and the technician has been notified."
+msgstr ""
+
+#: includes/class-repairs.php:522
+#: includes/class-repairs.php:553
+msgid "Repair booking"
+msgstr ""
+
+#. translators: %s: order number
+#: includes/class-repairs.php:579
+#, php-format
+msgid "Deposit paid (order #%s)."
+msgstr ""
+
+#: includes/class-repairs.php:592
+msgid "Repair details"
+msgstr ""
+
+#: includes/class-repairs.php:593
+msgid "Status & quote"
+msgstr ""
+
+#: includes/class-repairs.php:594
+msgid "History"
+msgstr ""
+
+#: includes/class-repairs.php:607
+msgid "Customer name"
+msgstr ""
+
+#: includes/class-repairs.php:608
+#: templates/repair-form.php:55
+msgid "Phone"
+msgstr ""
+
+#: includes/class-repairs.php:609
+msgid "Email"
+msgstr ""
+
+#: includes/class-repairs.php:610
+#: templates/repair-form.php:53
+msgid "Device"
+msgstr ""
+
+#: includes/class-repairs.php:614
+#: templates/repair-form.php:85
+msgid "Drop-off or pickup"
+msgstr ""
+
+#: includes/class-repairs.php:615
+#: templates/repair-form.php:98
+msgid "Preferred date"
+msgstr ""
+
+#: includes/class-repairs.php:621
+msgid "Problem description"
+msgstr ""
+
+#: includes/class-repairs.php:622
+msgid "Note to customer"
+msgstr ""
+
+#: includes/class-repairs.php:622
+msgid "e.g. Replacing the 14\" FHD panel. Ready by Thursday."
+msgstr ""
+
+#: includes/class-repairs.php:622
+msgid "Shown in the customer's My account › Repairs."
+msgstr ""
+
+#. translators: %s: order link
+#: includes/class-repairs.php:627
+#, php-format
+msgid "Deposit paid in order %s."
+msgstr ""
+
+#: includes/class-repairs.php:650
+msgid "Deposit paid"
+msgstr ""
+
+#: includes/class-repairs.php:651
+#: templates/account-repairs.php:67
+msgid "Deposit not paid yet"
+msgstr ""
+
+#: includes/class-repairs.php:652
+msgid "No deposit"
+msgstr ""
+
+#: includes/class-repairs.php:655
+msgid "Setting \"Ready for collection\" emails the customer. Setting a quote asks them to approve it."
+msgstr ""
+
+#: includes/class-repairs.php:666
+msgid "Nothing yet."
+msgstr ""
+
+#: includes/class-repairs.php:720
+msgid "Job"
+msgstr ""
+
+#: includes/class-repairs.php:725
+msgid "Booked"
+msgstr ""
+
+#: includes/class-rest.php:115
+#: includes/class-rest.php:138
+msgid "Unknown product."
+msgstr ""
+
+#: includes/class-settings.php:46
+msgid "Hi {store}, "
+msgstr ""
+
+#: includes/class-settings.php:50
+msgid "1–2 working days"
+msgstr ""
+
+#: includes/class-settings.php:131
+#: includes/class-whatsapp.php:74
+#: includes/class-whatsapp.php:86
+msgid "WhatsApp"
+msgstr ""
+
+#: includes/class-settings.php:133
+msgid "International format, e.g. +254 712 000 000. Used by every WhatsApp button."
+msgstr ""
+
+#: includes/class-settings.php:134
+msgid "Show WhatsApp buttons on products"
+msgstr ""
+
+#: includes/class-settings.php:134
+msgid "Adds \"WhatsApp\" next to Add to Cart on product cards and pages."
+msgstr ""
+
+#: includes/class-settings.php:135
+msgid "Floating chat button"
+msgstr ""
+
+#: includes/class-settings.php:135
+msgid "A round WhatsApp button in the bottom corner of every page."
+msgstr ""
+
+#: includes/class-settings.php:136
+msgid "Message greeting"
+msgstr ""
+
+#: includes/class-settings.php:136
+msgid "Start of every pre-filled message. {store} becomes your store name."
+msgstr ""
+
+#: includes/class-settings.php:140
+msgid "Delivery estimate"
+msgstr ""
+
+#: includes/class-settings.php:142
+msgid "Show same-day countdown"
+msgstr ""
+
+#: includes/class-settings.php:142
+msgid "Shows \"Order within 2h 10m for same-day delivery\" on product pages."
+msgstr ""
+
+#: includes/class-settings.php:143
+msgid "Same-day cut-off time"
+msgstr ""
+
+#: includes/class-settings.php:143
+msgid "Uses the site time zone (Settings › General)."
+msgstr ""
+
+#: includes/class-settings.php:144
+msgid "Same-day area"
+msgstr ""
+
+#: includes/class-settings.php:145
+msgid "Countrywide delivery time"
+msgstr ""
+
+#: includes/class-settings.php:149
+#: includes/class-warranty.php:83
+msgid "Warranty"
+msgstr ""
+
+#: includes/class-settings.php:151
+msgid "Products marked \"Offer extended warranty\" show +6 and +12 month options."
+msgstr ""
+
+#: includes/class-settings.php:152
+msgid "Standard warranty (months)"
+msgstr ""
+
+#: includes/class-settings.php:153
+msgid "+6 months price (% of item price)"
+msgstr ""
+
+#: includes/class-settings.php:154
+msgid "+12 months price (% of item price)"
+msgstr ""
+
+#: includes/class-settings.php:158
+msgid "Catalogue, compare & wishlist"
+msgstr ""
+
+#: includes/class-settings.php:160
+msgid "\"Only X left\" from"
+msgstr ""
+
+#: includes/class-settings.php:160
+msgid "Show a low-stock badge when stock is at or below this number."
+msgstr ""
+
+#: includes/class-settings.php:161
+msgid "Products in compare"
+msgstr ""
+
+#: includes/class-settings.php:162
+msgid "Compare page"
+msgstr ""
+
+#: includes/class-settings.php:162
+msgid "A page containing [thaven_compare]."
+msgstr ""
+
+#: includes/class-settings.php:163
+msgid "Wishlist page (guests)"
+msgstr ""
+
+#: includes/class-settings.php:163
+msgid "Signed-in customers use My account › Wishlist. Guests use a page containing [thaven_wishlist]."
+msgstr ""
+
+#: includes/class-settings.php:164
+msgid "Help & FAQ page"
+msgstr ""
+
+#: includes/class-settings.php:164
+msgid "A page containing [thaven_help]."
+msgstr ""
+
+#: includes/class-settings.php:170
+msgid "Repair booking page"
+msgstr ""
+
+#: includes/class-settings.php:170
+msgid "A page containing [thaven_repair_form]."
+msgstr ""
+
+#: includes/class-settings.php:171
+#: templates/repair-form.php:122
+msgid "Diagnosis deposit"
+msgstr ""
+
+#: includes/class-settings.php:171
+msgid "Paid at checkout when booking. 0 books without payment."
+msgstr ""
+
+#: includes/class-settings.php:172
+msgid "Pickup fee"
+msgstr ""
+
+#: includes/class-settings.php:172
+msgid "Shown when the customer asks you to collect the device."
+msgstr ""
+
+#: includes/class-settings.php:173
+msgid "Notify email"
+msgstr ""
+
+#: includes/class-settings.php:173
+msgid "New bookings are emailed here. Empty uses the site admin email."
+msgstr ""
+
+#: includes/class-settings.php:177
+msgid "Data"
+msgstr ""
+
+#: includes/class-settings.php:179
+msgid "Delete THAVEN data when the plugin is deleted"
+msgstr ""
+
+#: includes/class-settings.php:179
+msgid "Removes settings, repair jobs and statistics. Products and orders are never deleted."
+msgstr ""
+
+#. translators: 1: Customizer link, 2: WooCommerce settings link
+#: includes/class-settings.php:232
+#, php-format
+msgid "Store features. Colours, logo, header and footer are in <a href=\"%1$s\">Appearance › Customize › THAVEN Theme Options</a>; currency, shipping and payments are in <a href=\"%2$s\">WooCommerce › Settings</a>."
+msgstr ""
+
+#: includes/class-settings.php:266
+msgid "— Select a page —"
+msgstr ""
+
+#: includes/class-shortcodes.php:58
+#: includes/elementor/widgets.php:25
+msgid "Quality Laptops, Genuine Spare Parts & Fast Repairs in Nairobi"
+msgstr ""
+
+#: includes/class-shortcodes.php:60
+#: includes/elementor/widgets.php:27
+msgid "Shop Laptops"
+msgstr ""
+
+#: includes/class-shortcodes.php:62
+#: includes/elementor/widgets.php:29
+msgid "Find a Spare Part"
+msgstr ""
+
+#: includes/class-shortcodes.php:64
+#: includes/elementor/widgets.php:31
+msgid "WhatsApp a Technician"
+msgstr ""
+
+#: includes/class-shortcodes.php:78
+msgid "I'd like to talk to a technician."
+msgstr ""
+
+#: includes/class-shortcodes.php:190
+msgid "Shop by category"
+msgstr ""
+
+#: includes/class-shortcodes.php:207
+#: includes/elementor/widgets.php:75
+msgid "Filter Results"
+msgstr ""
+
+#: includes/class-shortcodes.php:313
+#: includes/elementor/widgets.php:135
+msgid "M-Pesa & Card Accepted"
+msgstr ""
+
+#: includes/class-shortcodes.php:313
+#: includes/elementor/widgets.php:135
+msgid "Same-Day Nairobi Delivery"
+msgstr ""
+
+#: includes/class-shortcodes.php:313
+#: includes/elementor/widgets.php:135
+msgid "6-Month Warranty"
+msgstr ""
+
+#: includes/class-shortcodes.php:388
+#: includes/elementor/widgets.php:180
+msgid "Laptop repairs, done properly"
+msgstr ""
+
+#: includes/class-shortcodes.php:389
+msgid "Screen replacement"
+msgstr ""
+
+#: includes/class-shortcodes.php:389
+msgid "Same day for most models"
+msgstr ""
+
+#: includes/class-shortcodes.php:389
+msgid "Battery & charging"
+msgstr ""
+
+#: includes/class-shortcodes.php:389
+msgid "Genuine batteries, 6-month warranty"
+msgstr ""
+
+#: includes/class-shortcodes.php:389
+msgid "Keyboard & hinges"
+msgstr ""
+
+#: includes/class-shortcodes.php:389
+msgid "Parts in stock for HP, Dell, Lenovo"
+msgstr ""
+
+#: includes/class-shortcodes.php:403
+msgid "Book a repair in 2 minutes"
+msgstr ""
+
+#: includes/class-shortcodes.php:443
+msgid "Your wishlist is empty. Tap the heart on any product to save it here."
+msgstr ""
+
+#: includes/class-shortcodes.php:443
+#: includes/class-shortlist.php:272
+msgid "Browse products"
+msgstr ""
+
+#: includes/class-shortcodes.php:476
+#: includes/class-whatsapp.php:108
+#: includes/elementor/widgets.php:285
+msgid "I have a question."
+msgstr ""
+
+#: includes/class-shortcodes.php:502
+#: includes/elementor/widgets.php:308
+msgid "Search by laptop model, part # or keyword..."
+msgstr ""
+
+#: includes/class-shortcodes.php:509
+msgid "Search products"
+msgstr ""
+
+#: includes/class-shortcodes.php:509
+msgid "Search"
+msgstr ""
+
+#: includes/class-shortlist.php:161
+msgid "Remove from wishlist"
+msgstr ""
+
+#: includes/class-shortlist.php:161
+msgid "Add to wishlist"
+msgstr ""
+
+#. translators: 1: count, 2: max
+#: includes/class-shortlist.php:246
+#, php-format
+msgid "Compare (%1$d/%2$d)"
+msgstr ""
+
+#: includes/class-shortlist.php:272
+msgid "Pick at least two products to compare"
+msgstr ""
+
+#: includes/class-shortlist.php:272
+msgid "Tick \"Compare\" on product cards, or press Compare on a product page."
+msgstr ""
+
+#: includes/class-shortlist.php:274
+#: includes/class-shortlist.php:290
+msgid "Price"
+msgstr ""
+
+#: includes/class-shortlist.php:278
+#: includes/class-shortlist.php:295
+msgid "Availability"
+msgstr ""
+
+#: includes/class-shortlist.php:280
+msgid "Specification"
+msgstr ""
+
+#: includes/class-shortlist.php:282
+msgid "Remove"
+msgstr ""
+
+#. translators: %d: stock
+#: includes/class-shortlist.php:296
+#, php-format
+msgid "%d in stock"
+msgstr ""
+
+#. translators: %d: stock
+#: includes/class-shortlist.php:296
+msgid "In stock"
+msgstr ""
+
+#: includes/class-shortlist.php:312
+msgid "Add to Cart"
+msgstr ""
+
+#: includes/class-shortlist.php:314
+msgid "Highlighted rows are where the products differ."
+msgstr ""
+
+#. translators: %d: months
+#: includes/class-warranty.php:79
+#, php-format
+msgid "Standard %d months"
+msgstr ""
+
+#. translators: %d: months
+#: includes/class-warranty.php:79
+msgid "Included"
+msgstr ""
+
+#. translators: %d: total months
+#: includes/class-warranty.php:80
+#, php-format
+msgid "+6 months (%d total)"
+msgstr ""
+
+#. translators: %d: total months
+#: includes/class-warranty.php:81
+#, php-format
+msgid "+12 months (%d total)"
+msgstr ""
+
+#: includes/class-warranty.php:139
+#: includes/class-warranty.php:158
+#: includes/help/admin-articles.php:204
+msgid "Extended warranty"
+msgstr ""
+
+#. translators: 1: months, 2: price
+#: includes/class-warranty.php:140
+#, php-format
+msgid "+%1$d months (%2$s)"
+msgstr ""
+
+#. translators: 1: extra months, 2: total months
+#: includes/class-warranty.php:158
+#, php-format
+msgid "+%1$d months (%2$d months total)"
+msgstr ""
+
+#. translators: 1: product name, 2: price
+#: includes/class-whatsapp.php:47
+#, php-format
+msgid ""
+"I'm interested in the %1$s – %2$s.\n"
+"Is it available?"
+msgstr ""
+
+#: includes/class-whatsapp.php:98
+msgid "Ask on WhatsApp"
+msgstr ""
+
+#: includes/class-whatsapp.php:112
+msgid "Chat with us on WhatsApp"
+msgstr ""
+
+#. translators: %s: Help Center link
+#: includes/elementor/class-widget.php:178
+#, php-format
+msgid "Same as the <code>[%1$s]</code> shortcode. <a href=\"%2$s\" target=\"_blank\">Help</a>"
+msgstr ""
+
+#. translators: %s: widget
+#: includes/elementor/class-widget.php:214
+#, php-format
+msgid "%s: nothing to show yet (no matching products?)."
+msgstr ""
+
+#: includes/elementor/widgets.php:18
+msgid "THAVEN Hero"
+msgstr ""
+
+#: includes/elementor/widgets.php:25
+msgid "Title"
+msgstr ""
+
+#: includes/elementor/widgets.php:26
+msgid "Subtitle"
+msgstr ""
+
+#: includes/elementor/widgets.php:27
+msgid "Button 1 text"
+msgstr ""
+
+#: includes/elementor/widgets.php:28
+msgid "Button 1 link"
+msgstr ""
+
+#: includes/elementor/widgets.php:29
+msgid "Button 2 text"
+msgstr ""
+
+#: includes/elementor/widgets.php:30
+msgid "Button 2 link"
+msgstr ""
+
+#: includes/elementor/widgets.php:31
+msgid "WhatsApp button text"
+msgstr ""
+
+#: includes/elementor/widgets.php:31
+msgid "Leave empty to hide."
+msgstr ""
+
+#: includes/elementor/widgets.php:32
+msgid "Image URL"
+msgstr ""
+
+#: includes/elementor/widgets.php:32
+msgid "Leave empty for the built-in illustration."
+msgstr ""
+
+#: includes/elementor/widgets.php:45
+msgid "THAVEN Category Tiles"
+msgstr ""
+
+#: includes/elementor/widgets.php:52
+msgid "Category slugs (comma separated)"
+msgstr ""
+
+#: includes/elementor/widgets.php:52
+msgid "Empty shows the top-level categories."
+msgstr ""
+
+#: includes/elementor/widgets.php:53
+#: includes/elementor/widgets.php:113
+msgid "Columns"
+msgstr ""
+
+#: includes/elementor/widgets.php:66
+msgid "THAVEN Spec Filter Bar"
+msgstr ""
+
+#: includes/elementor/widgets.php:73
+msgid "Category slug to filter"
+msgstr ""
+
+#: includes/elementor/widgets.php:74
+msgid "Filters"
+msgstr ""
+
+#: includes/elementor/widgets.php:74
+msgid "Any of th_brand, th_cpu, th_ram, th_storage, th_cond."
+msgstr ""
+
+#: includes/elementor/widgets.php:75
+#: includes/elementor/widgets.php:182
+#: includes/elementor/widgets.php:284
+msgid "Button text"
+msgstr ""
+
+#: includes/elementor/widgets.php:88
+msgid "THAVEN Products"
+msgstr ""
+
+#: includes/elementor/widgets.php:95
+#: includes/elementor/widgets.php:155
+#: includes/elementor/widgets.php:180
+#: includes/elementor/widgets.php:260
+msgid "Heading"
+msgstr ""
+
+#: includes/elementor/widgets.php:98
+msgid "Show"
+msgstr ""
+
+#: includes/elementor/widgets.php:101
+msgid "Featured"
+msgstr ""
+
+#: includes/elementor/widgets.php:102
+msgid "On sale"
+msgstr ""
+
+#: includes/elementor/widgets.php:103
+msgid "Best selling"
+msgstr ""
+
+#: includes/elementor/widgets.php:104
+msgid "Top rated"
+msgstr ""
+
+#: includes/elementor/widgets.php:105
+msgid "Newest"
+msgstr ""
+
+#: includes/elementor/widgets.php:106
+msgid "A category"
+msgstr ""
+
+#: includes/elementor/widgets.php:107
+msgid "Chosen products"
+msgstr ""
+
+#: includes/elementor/widgets.php:110
+msgid "Category slug(s)"
+msgstr ""
+
+#: includes/elementor/widgets.php:111
+msgid "Product IDs (comma separated)"
+msgstr ""
+
+#: includes/elementor/widgets.php:112
+msgid "Number of products"
+msgstr ""
+
+#: includes/elementor/widgets.php:114
+msgid "Link text"
+msgstr ""
+
+#: includes/elementor/widgets.php:114
+msgid "See all"
+msgstr ""
+
+#: includes/elementor/widgets.php:115
+msgid "Link URL"
+msgstr ""
+
+#: includes/elementor/widgets.php:128
+msgid "THAVEN Trust Badges"
+msgstr ""
+
+#: includes/elementor/widgets.php:135
+msgid "Badges"
+msgstr ""
+
+#: includes/elementor/widgets.php:135
+msgid "Text|icon separated by semicolons. Icons: phone, truck, shield, check, wrench, card, clock, pin."
+msgstr ""
+
+#: includes/elementor/widgets.php:148
+msgid "THAVEN Brands"
+msgstr ""
+
+#: includes/elementor/widgets.php:156
+msgid "Link to category"
+msgstr ""
+
+#: includes/elementor/widgets.php:157
+msgid "Brands"
+msgstr ""
+
+#: includes/elementor/widgets.php:170
+msgid "THAVEN Repair Services"
+msgstr ""
+
+#: includes/elementor/widgets.php:181
+msgid "Services"
+msgstr ""
+
+#: includes/elementor/widgets.php:181
+msgid "Title|description separated by semicolons. Empty uses the defaults."
+msgstr ""
+
+#: includes/elementor/widgets.php:183
+msgid "Button link"
+msgstr ""
+
+#: includes/elementor/widgets.php:183
+msgid "Empty uses the repair page from THAVEN settings."
+msgstr ""
+
+#: includes/elementor/widgets.php:196
+msgid "THAVEN Repair Booking Form"
+msgstr ""
+
+#: includes/elementor/widgets.php:214
+msgid "THAVEN Compare"
+msgstr ""
+
+#: includes/elementor/widgets.php:232
+msgid "THAVEN Wishlist"
+msgstr ""
+
+#: includes/elementor/widgets.php:250
+msgid "THAVEN Help & FAQ"
+msgstr ""
+
+#: includes/elementor/widgets.php:261
+msgid "Search box"
+msgstr ""
+
+#: includes/elementor/widgets.php:274
+msgid "THAVEN WhatsApp Button"
+msgstr ""
+
+#: includes/elementor/widgets.php:285
+msgid "Message"
+msgstr ""
+
+#: includes/elementor/widgets.php:298
+msgid "THAVEN Product Search"
+msgstr ""
+
+#: includes/elementor/widgets.php:308
+msgid "Placeholder"
+msgstr ""
+
+#: includes/functions.php:38
+#: includes/functions.php:39
+msgid "New"
+msgstr ""
+
+#: includes/functions.php:41
+msgid "Brand new, sealed in the box with the full manufacturer warranty."
+msgstr ""
+
+#: includes/functions.php:44
+#: includes/functions.php:45
+msgid "Ex-UK Grade A"
+msgstr ""
+
+#: includes/functions.php:47
+msgid "Imported from the UK with minimal signs of use and battery health of 80% or more. Fully tested by our technicians."
+msgstr ""
+
+#: includes/functions.php:50
+#: includes/functions.php:51
+msgid "Ex-UK Grade B"
+msgstr ""
+
+#: includes/functions.php:53
+msgid "Visible cosmetic marks such as scratches or scuffs that do not affect performance. Fully tested."
+msgstr ""
+
+#: includes/functions.php:56
+#: includes/functions.php:57
+msgid "Refurbished"
+msgstr ""
+
+#: includes/functions.php:59
+msgid "Restored by our technicians with replaced parts where needed, then tested and graded."
+msgstr ""
+
+#: includes/help/admin-articles.php:18
+msgid "Getting started"
+msgstr ""
+
+#: includes/help/admin-articles.php:19
+msgid "Products & catalogue"
+msgstr ""
+
+#: includes/help/admin-articles.php:20
+msgid "Selling & delivery"
+msgstr ""
+
+#: includes/help/admin-articles.php:22
+msgid "Design & pages"
+msgstr ""
+
+#: includes/help/admin-articles.php:23
+#: includes/help/admin-articles.php:352
+msgid "Troubleshooting"
+msgstr ""
+
+#: includes/help/admin-articles.php:30
+msgid "Welcome to THAVEN"
+msgstr ""
+
+#: includes/help/admin-articles.php:31
+msgid "What the theme and plugin do, and where everything lives."
+msgstr ""
+
+#: includes/help/admin-articles.php:34
+msgid ""
+"<p>THAVEN is a WooCommerce template for electronics stores (laptops, spare parts, accessories and repairs) by <a href=\"https://ascensiondynamics.co/\" target=\"_blank\" rel=\"noopener\">Ascension Dynamics</a>. It has two parts:</p>\n"
+"<ul>\n"
+"<li><strong>THAVEN theme</strong>: the look of the site. Header with model and part-number search, footer, shop and product layouts, colours and logo (in the Customizer).</li>\n"
+"<li><strong>THAVEN Core plugin</strong>: the store features. Condition grades, specifications, compatible models, WhatsApp ordering, compare, wishlist, extended warranty, delivery countdown, order tracking, repair bookings, Elementor widgets, this dashboard, the setup wizard and demo content.</li>\n"
+"</ul>\n"
+"<p>Everything THAVEN adds is under the <strong>THAVEN</strong> menu on the left: <a href=\"{url:dashboard}\">Dashboard</a>, <a href=\"{url:repairs}\">Repair jobs</a>, <a href=\"{url:board}\">Repair board</a>, <a href=\"{url:settings}\">Settings</a>, <a href=\"{url:setup}\">Setup wizard</a>, <a href=\"{url:demo}\">Demo content</a> and this Help Center. Products and orders stay in the normal WooCommerce menus.</p>\n"
+"<p>New site? Run the {help:setup}, then {help:demo}.</p>\n"
+"<p class=\"th-help__tip\">Look for the <strong>Help</strong> button at the top right of THAVEN screens, the product editor and the orders screen. It shows tips for that screen.</p>"
+msgstr ""
+
+#: includes/help/admin-articles.php:50
+msgid "Store details, currency, payments, delivery zones and demo content in six steps."
+msgstr ""
+
+#: includes/help/admin-articles.php:53
+msgid ""
+"<p>The <a href=\"{url:setup}\">Setup wizard</a> is the fastest way to configure THAVEN for a new store or client.</p>\n"
+"<ol>\n"
+"<li><strong>Store details</strong>: name, address, country and WhatsApp number.</li>\n"
+"<li><strong>Currency & tax</strong>: shop currency (KES by default), and whether prices include VAT.</li>\n"
+"<li><strong>Payments</strong>: which payment methods are on, with links to set them up. See {help:payments}.</li>\n"
+"<li><strong>Delivery zones</strong>: creates WooCommerce shipping zones for same-day delivery, countrywide courier and store pickup, with your fees.</li>\n"
+"<li><strong>Demo content</strong>: imports the TechHaven sample catalogue and pages (optional).</li>\n"
+"<li><strong>Done</strong>: links to your store and next steps.</li>\n"
+"</ol>\n"
+"<p>You can run the wizard again at any time; it updates what it created instead of making duplicates.</p>"
+msgstr ""
+
+#: includes/help/admin-articles.php:70
+msgid "Import or remove the demo content"
+msgstr ""
+
+#: includes/help/admin-articles.php:71
+msgid "A working store in one click: 57 products, categories, pages and menus."
+msgstr ""
+
+#: includes/help/admin-articles.php:74
+msgid ""
+"<p>Go to <a href=\"{url:demo}\">THAVEN › Demo content</a> and click <strong>Import demo content</strong>. It adds:</p>\n"
+"<ul>\n"
+"<li>57 sample products: 26 laptops (new and ex-UK), 20 spare parts and 11 accessories, each with pictures, specifications, condition grades and compatible models.</li>\n"
+"<li>Categories (Laptops, Spare Parts, Accessories and their sub-categories) and the Brand, Processor, RAM and Storage attributes used by the filters.</li>\n"
+"<li>Pages: Home, Repair Services, Compare, Wishlist, Help & FAQ and Deals, plus the main and footer menus. Home becomes your front page.</li>\n"
+"<li>If Elementor is active, the Home page is built with THAVEN Elementor widgets so you can edit it visually.</li>\n"
+"</ul>\n"
+"<p><strong>Remove demo content</strong> deletes only the demo products and the demo pages. Your own products, orders and pages are never touched.</p>"
+msgstr ""
+
+#: includes/help/admin-articles.php:90
+msgid "Product details: condition, specs and compatibility"
+msgstr ""
+
+#: includes/help/admin-articles.php:91
+msgid "The THAVEN tab in the product editor and where each field shows."
+msgstr ""
+
+#: includes/help/admin-articles.php:94
+msgid ""
+"<p>Open any product and choose the <strong>THAVEN</strong> tab in the Product data box.</p>\n"
+"<ul>\n"
+"<li><strong>Condition grade</strong>: New, Ex-UK Grade A, Ex-UK Grade B or Refurbished. Shows as a badge on product cards, is explained on the product page, and powers the Condition filter.</li>\n"
+"<li><strong>Model</strong> (laptops): e.g. <code>Latitude 5490</code>. The product page then lists <em>Spare parts for this laptop</em>: every part whose \"Compatible with\" list contains that model.</li>\n"
+"<li><strong>Offer extended warranty</strong>: shows +6 and +12 month options above Add to Cart. Prices are set in {help:warranty}.</li>\n"
+"<li><strong>Specifications</strong>: one per line, as <code>Label: value</code> (e.g. <code>RAM: 16GB DDR4</code>). Shown in the Specifications tab and on the Compare page.</li>\n"
+"<li><strong>Compatible with</strong> (parts and accessories): one model per line. Searching a model finds the parts that fit it.</li>\n"
+"</ul>\n"
+"<p>Also set a <strong>SKU</strong> (part number) in the Inventory tab: customers can search by it. Turn on <strong>Manage stock</strong> so \"Only 2 left\" and \"Out of stock\" badges show.</p>"
+msgstr ""
+
+#: includes/help/admin-articles.php:110
+msgid "Categories, attributes and shop filters"
+msgstr ""
+
+#: includes/help/admin-articles.php:111
+msgid "How Brand, Processor, RAM, Storage and Condition filters work."
+msgstr ""
+
+#: includes/help/admin-articles.php:114
+msgid ""
+"<p>The shop sidebar and the home page filter bar use WooCommerce <a href=\"{url:attributes}\">product attributes</a>:</p>\n"
+"<ul>\n"
+"<li><strong>Brand</strong> (<code>pa_brand</code>), <strong>Processor</strong> (<code>pa_processor</code>), <strong>RAM</strong> (<code>pa_ram</code>) and <strong>Storage</strong> (<code>pa_storage</code>). The demo creates them; you can also add them yourself under Products › Attributes using exactly these names.</li>\n"
+"<li>On each product, add the attribute in the <strong>Attributes</strong> tab and pick its value.</li>\n"
+"<li><strong>Condition</strong> comes from the THAVEN tab ({help:products}).</li>\n"
+"</ul>\n"
+"<p>Only values used by at least one product appear in the filters. Filters show as removable chips above the results, and the filtered address can be shared.</p>\n"
+"<p>Use <a href=\"{url:categories}\">categories</a> for what a product is (Laptops › Ex-UK, Spare Parts › Batteries) and attributes for its specs.</p>"
+msgstr ""
+
+#: includes/help/admin-articles.php:129
+msgid "Model and part-number search"
+msgstr ""
+
+#: includes/help/admin-articles.php:130
+msgid "What the header search looks in, and how live suggestions work."
+msgstr ""
+
+#: includes/help/admin-articles.php:133
+msgid ""
+"<p>The search box in the header looks in product names and descriptions as usual, and also in:</p>\n"
+"<ul><li>SKUs (part numbers), e.g. <code>GJKNX</code></li><li>Compatible models, e.g. <code>5490</code> finds batteries, screens and keyboards that fit a Latitude 5490</li><li>Specification values, e.g. <code>i7</code></li></ul>\n"
+"<p>After two letters, up to six suggestions appear with picture and price. If nothing matches, shoppers are offered a WhatsApp chat so you can source the part for them.</p>"
+msgstr ""
+
+#: includes/help/admin-articles.php:143
+msgid "Compare and wishlist"
+msgstr ""
+
+#: includes/help/admin-articles.php:144
+msgid "How shoppers compare laptops and save products."
+msgstr ""
+
+#: includes/help/admin-articles.php:147
+msgid ""
+"<p><strong>Compare</strong>: products with at least three specifications get a Compare tick box. A bar appears at the bottom of the page; <em>Compare now</em> opens the Compare page (a page containing <code>[thaven_compare]</code>, set in <a href=\"{url:settings:catalog}\">Settings</a>). Up to 4 products by default; rows that differ are highlighted.</p>\n"
+"<p><strong>Wishlist</strong>: the heart on cards and product pages. Signed-in customers find it in My account › Wishlist; guests can use a page containing <code>[thaven_wishlist]</code>. A guest's wishlist moves into their account when they sign in.</p>"
+msgstr ""
+
+#: includes/help/admin-articles.php:157
+msgid "WhatsApp ordering"
+msgstr ""
+
+#: includes/help/admin-articles.php:158
+msgid "Buttons with ready-made messages, the floating chat button and click counts."
+msgstr ""
+
+#: includes/help/admin-articles.php:161
+msgid ""
+"<ol><li>Enter your number in <a href=\"{url:settings:whatsapp}\">THAVEN › Settings › WhatsApp</a> in international format, e.g. <code>+254 712 000 000</code>.</li>\n"
+"<li>Product cards and pages get a green <strong>WhatsApp</strong> button. It opens WhatsApp with a message naming the product, its price and its link.</li>\n"
+"<li>The floating button appears in the corner of every page (you can turn it off).</li></ol>\n"
+"<p>Every click is counted. The <a href=\"{url:dashboard}\">Dashboard</a> shows clicks for the last 30 days and the most-asked-about products, so you can see what people are interested in even when they order by chat.</p>"
+msgstr ""
+
+#: includes/help/admin-articles.php:172
+msgid "Payments: M-Pesa, card and PayPal"
+msgstr ""
+
+#: includes/help/admin-articles.php:173
+msgid "Which payment plugins to use and how they appear at checkout."
+msgstr ""
+
+#: includes/help/admin-articles.php:176
+msgid ""
+"<p>THAVEN works with any WooCommerce payment plugin and styles them to match. Turn methods on in <a href=\"{url:payments}\">WooCommerce › Settings › Payments</a>.</p>\n"
+"<ul>\n"
+"<li><strong>M-Pesa (STK Push)</strong>: install an M-Pesa gateway plugin that uses Safaricom Daraja STK Push, and enter your Paybill or Till, consumer key and secret. Test in sandbox first. Apply for Daraja go-live early; approval can take a while.</li>\n"
+"<li><strong>Card</strong>: WooPayments or Stripe. Card details are entered in fields hosted by the payment provider, so they never touch your server.</li>\n"
+"<li><strong>PayPal</strong>: the official PayPal Payments plugin, useful for international buyers.</li>\n"
+"<li><strong>Cash on pickup</strong>: WooCommerce's \"Cash on delivery\" method, renamed.</li>\n"
+"</ul>\n"
+"<p>A diagnosis deposit for repairs is paid the same way, through normal checkout.</p>"
+msgstr ""
+
+#: includes/help/admin-articles.php:191
+msgid "Delivery zones and the same-day countdown"
+msgstr ""
+
+#: includes/help/admin-articles.php:192
+msgid "Same-day, courier and pickup options, and the countdown on product pages."
+msgstr ""
+
+#: includes/help/admin-articles.php:195
+msgid ""
+"<p><strong>Delivery options at checkout</strong> are WooCommerce shipping zones. The {help:setup} creates three: Same-day (your city), Countrywide courier and Pickup in store. Change fees in <a href=\"{url:shipping}\">WooCommerce › Settings › Shipping</a> or in the wizard.</p>\n"
+"<p><strong>The countdown</strong> on product pages (\"Order within 2h 10m for same-day delivery in Nairobi\") uses the cut-off time in <a href=\"{url:settings:delivery}\">Settings › Delivery estimate</a> and your site time zone. After the cut-off, and on Sundays, it says next-day delivery instead.</p>"
+msgstr ""
+
+#: includes/help/admin-articles.php:205
+msgid "Offer +6 and +12 months at checkout and see it on orders."
+msgstr ""
+
+#: includes/help/admin-articles.php:208
+msgid ""
+"<p>Set the standard warranty and the extension prices (as a percentage of the item price) in <a href=\"{url:settings:warranty}\">Settings › Warranty</a>. Then tick <strong>Offer extended warranty</strong> on each product ({help:products}).</p>\n"
+"<p>The choice is added to the item price, shown in the cart and saved on the order line (e.g. \"Extended warranty: +6 months (12 months total)\"), so your team can see it on the order and on invoices.</p>"
+msgstr ""
+
+#: includes/help/admin-articles.php:217
+msgid "Order tracking for customers"
+msgstr ""
+
+#: includes/help/admin-articles.php:218
+msgid "Packed and Out for delivery statuses, the rider field, and what customers see."
+msgstr ""
+
+#: includes/help/admin-articles.php:221
+msgid ""
+"<p>THAVEN adds two order statuses between Processing and Completed: <strong>Packed</strong> and <strong>Out for delivery</strong>. Customers see a timeline (Placed → Paid → Packed → Out for delivery → Delivered) on the thank-you page and in My account › Orders.</p>\n"
+"<ol><li>Open an order in <a href=\"{url:orders}\">WooCommerce › Orders</a>.</li>\n"
+"<li>Optional: enter the rider's name and phone in the <strong>Delivery rider</strong> box.</li>\n"
+"<li>Change the status and click <strong>Update</strong>. Packed and Out for delivery send the customer a short note by email. Completed sends WooCommerce's normal \"order complete\" email.</li></ol>\n"
+"<p>You can also change many orders at once with the bulk actions on the orders list.</p>"
+msgstr ""
+
+#: includes/help/admin-articles.php:233
+msgid "The THAVEN dashboard"
+msgstr ""
+
+#: includes/help/admin-articles.php:234
+msgid "What each number on the dashboard means."
+msgstr ""
+
+#: includes/help/admin-articles.php:237
+msgid ""
+"<ul><li><strong>Sales today</strong>: paid orders created today, compared with yesterday.</li>\n"
+"<li><strong>Orders to fulfil</strong>: Processing and Packed orders.</li>\n"
+"<li><strong>Low stock</strong>: products at or below the low-stock level in Settings.</li>\n"
+"<li><strong>Open repairs</strong>: repair jobs that are not collected or cancelled.</li>\n"
+"<li><strong>Sales, last 14 days</strong> and <strong>Payment methods</strong> (this month).</li>\n"
+"<li><strong>WhatsApp enquiries</strong>: clicks on WhatsApp buttons in the last 30 days.</li></ul>\n"
+"<p>Click a number to open the matching list.</p>"
+msgstr ""
+
+#: includes/help/admin-articles.php:252
+msgid "Repair bookings"
+msgstr ""
+
+#: includes/help/admin-articles.php:253
+msgid "The booking form, the deposit, quotes and customer updates."
+msgstr ""
+
+#: includes/help/admin-articles.php:256
+msgid ""
+"<p>Customers book on your Repair Services page (any page with <code>[thaven_repair_form]</code>, set in <a href=\"{url:settings:repairs}\">Settings › Repairs</a>):</p>\n"
+"<ol><li>They enter the device, model, fault, drop-off or pickup, and their contact details.</li>\n"
+"<li>If a <strong>diagnosis deposit</strong> is set, it is added to the cart and paid at checkout like any order. The job shows \"Deposit paid\" once the order is paid.</li>\n"
+"<li>You get an email, and the job appears in <a href=\"{url:repairs}\">Repair jobs</a> and on the <a href=\"{url:board}\">Repair board</a>.</li></ol>\n"
+"<p>On the job: set a <strong>Quote</strong> (the customer gets an email and an Approve button in My account › Repairs), add a <strong>Note to customer</strong>, and change the <strong>Status</strong>. \"Ready for collection\" emails the customer.</p>"
+msgstr ""
+
+#: includes/help/admin-articles.php:268
+msgid "The repair board"
+msgstr ""
+
+#: includes/help/admin-articles.php:269
+msgid "Move jobs through Received, Diagnosing, Repairing, Ready and Collected."
+msgstr ""
+
+#: includes/help/admin-articles.php:272
+msgid "<p>The <a href=\"{url:board}\">Repair board</a> shows every open job in a column per status. Use the arrow buttons to move a job forward or back, or open it to edit details and the quote. Moving a job to <strong>Ready</strong> emails the customer.</p>"
+msgstr ""
+
+#: includes/help/admin-articles.php:281
+msgid "Logo, colours, header and footer"
+msgstr ""
+
+#: includes/help/admin-articles.php:282
+msgid "Re-brand the store in the Customizer with a live preview."
+msgstr ""
+
+#: includes/help/admin-articles.php:285
+msgid ""
+"<p>Go to <a href=\"{url:customize}\">Appearance › Customize › THAVEN Theme Options</a>. Changes preview live; click <strong>Publish</strong> to save.</p>\n"
+"<ul><li><strong>Style preset</strong>: TechHaven Light, Midnight Tech, Retail Red or Teal Market sets all colours at once.</li>\n"
+"<li><strong>Colours</strong>: primary (buttons and links), header band (hero and filter bar), WhatsApp green, and accent.</li>\n"
+"<li><strong>Header</strong>: top bar message, show or hide the account, WhatsApp and cart icons.</li>\n"
+"<li><strong>Footer</strong>: trust badges, about text, opening hours and copyright line.</li>\n"
+"<li>Your logo is in <em>Site Identity</em>.</li></ul>"
+msgstr ""
+
+#: includes/help/admin-articles.php:298
+msgid "Building the home page with shortcodes"
+msgstr ""
+
+#: includes/help/admin-articles.php:299
+msgid "Every home page section is a shortcode you can place on any page."
+msgstr ""
+
+#: includes/help/admin-articles.php:302
+msgid ""
+"<p>Add these in a <em>Shortcode</em> block (or the Elementor widgets of the same name, see {help:elementor}):</p>\n"
+"<ul>\n"
+"<li><code>[thaven_hero title=\"…\" button_text=\"…\" button_url=\"…\"]</code>: the dark banner.</li>\n"
+"<li><code>[thaven_category_tiles categories=\"ex-uk-laptops,new-laptops,batteries,screens,keyboards\"]</code></li>\n"
+"<li><code>[thaven_filter_bar category=\"laptops\"]</code>: Brand, Processor, RAM and Condition.</li>\n"
+"<li><code>[thaven_products type=\"sale\" limit=\"4\" title=\"Featured Deals\" link_text=\"See all\"]</code>. Types: featured, sale, best_selling, top_rated, recent, category (with <code>category=\"slug\"</code>), ids.</li>\n"
+"<li><code>[thaven_trust]</code>, <code>[thaven_brands]</code>, <code>[thaven_repair_cta]</code></li>\n"
+"<li><code>[thaven_repair_form]</code>, <code>[thaven_compare]</code>, <code>[thaven_wishlist]</code>, <code>[thaven_help]</code>, <code>[thaven_whatsapp]</code>, <code>[thaven_search]</code>, <code>[thaven_shop_filters]</code></li>\n"
+"</ul>\n"
+"<p>The <a href=\"{url:docs}\" target=\"_blank\" rel=\"noopener\">documentation</a> lists every option.</p>"
+msgstr ""
+
+#: includes/help/admin-articles.php:319
+msgid "Using Elementor"
+msgstr ""
+
+#: includes/help/admin-articles.php:320
+msgid "THAVEN widgets, full-width pages and Theme Builder headers."
+msgstr ""
+
+#: includes/help/admin-articles.php:323
+msgid ""
+"<p>THAVEN works with Elementor (free or Pro). Install it from <a href=\"{url:plugins}\">Plugins › Add New</a>.</p>\n"
+"<ul>\n"
+"<li>In the Elementor panel, the <strong>THAVEN</strong> category has a widget for each section: Hero, Category Tiles, Spec Filter Bar, Products, Trust Badges, Brands, Repair Services, Repair Booking Form, Compare, Wishlist, Help & FAQ, WhatsApp Button and Product Search.</li>\n"
+"<li>For edge-to-edge designs, set the page template to <strong>THAVEN Full Width</strong> (keeps the header and footer) or <strong>Elementor Canvas</strong> (blank).</li>\n"
+"<li>With Elementor Pro, Theme Builder headers, footers, product and archive templates replace THAVEN's automatically.</li>\n"
+"<li>Colours from the Customizer apply inside widgets too, so the store stays consistent.</li>\n"
+"</ul>\n"
+"<p>Widget output is the same as the matching shortcode, so you can switch between them freely.</p>"
+msgstr ""
+
+#: includes/help/admin-articles.php:338
+msgid "Customer Help & FAQ page"
+msgstr ""
+
+#: includes/help/admin-articles.php:339
+msgid "Answers for shoppers about M-Pesa, delivery, warranty and repairs."
+msgstr ""
+
+#: includes/help/admin-articles.php:342
+msgid ""
+"<p>The <code>[thaven_help]</code> shortcode (and the Help & FAQ Elementor widget) shows searchable answers about ordering, M-Pesa and card payments, delivery, warranty, returns, repairs and accounts. The demo adds it to a <em>Help & FAQ</em> page linked from the footer.</p>\n"
+"<p>To change the questions, use the <code>thaven_help_articles</code> filter with context <code>faq</code> (see the documentation), or replace the page content with your own.</p>"
+msgstr ""
+
+#: includes/help/admin-articles.php:353
+msgid "Fixes for the most common problems."
+msgstr ""
+
+#: includes/help/admin-articles.php:356
+msgid ""
+"<ul>\n"
+"<li><strong>My account › Repairs or Wishlist shows \"Page not found\"</strong>: go to Settings › Permalinks and click Save to refresh the links.</li>\n"
+"<li><strong>Filters show no options</strong>: products need the Brand/Processor/RAM/Storage attributes ({help:filters}).</li>\n"
+"<li><strong>WhatsApp buttons are missing</strong>: check the number in {help:whatsapp}.</li>\n"
+"<li><strong>Changes do not show</strong>: clear any caching plugin and your browser cache.</li>\n"
+"<li><strong>Compare or wishlist does not stick</strong>: a caching plugin may be caching pages for everyone; exclude the <code>thaven_compare</code> and <code>thaven_wishlist</code> cookies.</li>\n"
+"</ul>\n"
+"<p>The System status box on the right of this Help Center checks the most important settings.</p>"
+msgstr ""
+
+#: includes/help/faq-articles.php:13
+msgid "Ordering"
+msgstr ""
+
+#: includes/help/faq-articles.php:14
+msgid "Payment"
+msgstr ""
+
+#: includes/help/faq-articles.php:15
+msgid "Delivery & pickup"
+msgstr ""
+
+#: includes/help/faq-articles.php:16
+msgid "Warranty & returns"
+msgstr ""
+
+#: includes/help/faq-articles.php:18
+msgid "Your account"
+msgstr ""
+
+#: includes/help/faq-articles.php:24
+msgid "How do I place an order?"
+msgstr ""
+
+#: includes/help/faq-articles.php:26
+msgid "<p>Find the product (search by model or part number in the header), choose any extended warranty, and press <strong>Add to Cart</strong>. Open the cart, then <strong>Proceed to checkout</strong>. Enter your contact details, choose delivery or pickup and a payment method, and place the order. You get a confirmation by email straight away.</p>"
+msgstr ""
+
+#: includes/help/faq-articles.php:31
+msgid "Can I order or ask questions on WhatsApp?"
+msgstr ""
+
+#: includes/help/faq-articles.php:33
+msgid "<p>Yes. Every product has a green <strong>WhatsApp</strong> button that opens a chat with the product name, price and link already written. You can also use the round chat button in the corner of every page. We usually reply within minutes during opening hours.</p>"
+msgstr ""
+
+#: includes/help/faq-articles.php:38
+msgid "What do New, Ex-UK Grade A and Grade B mean?"
+msgstr ""
+
+#: includes/help/faq-articles.php:40
+msgid "<ul><li><strong>New</strong>: brand new and sealed, with the full manufacturer warranty.</li><li><strong>Ex-UK Grade A</strong>: imported from the UK with minimal signs of use and battery health of 80% or more.</li><li><strong>Ex-UK Grade B</strong>: visible cosmetic marks such as scratches or scuffs that do not affect performance.</li><li><strong>Refurbished</strong>: restored by our technicians with parts replaced where needed.</li></ul><p>Every used laptop is fully tested before sale and comes with our warranty ({help:warranty}).</p>"
+msgstr ""
+
+#: includes/help/faq-articles.php:45
+msgid "How do I know a part fits my laptop?"
+msgstr ""
+
+#: includes/help/faq-articles.php:47
+msgid "<p>Search for your laptop model (e.g. <em>5490</em> or <em>T480</em>) or the part number printed on the old part. Results show the parts that fit that model, and each part page has a <strong>Compatible with</strong> list. Not sure? Send us a photo of the label on WhatsApp before you buy and we will confirm.</p>"
+msgstr ""
+
+#: includes/help/faq-articles.php:52
+msgid "How do I pay with M-Pesa?"
+msgstr ""
+
+#: includes/help/faq-articles.php:54
+msgid "<p>Choose <strong>M-Pesa</strong> at checkout and enter your M-Pesa phone number. When you place the order, a payment request pops up on your phone: enter your M-Pesa PIN to pay. Keep your phone unlocked and nearby. Your order is confirmed as soon as the payment arrives, and the M-Pesa receipt number is saved on your order.</p>"
+msgstr ""
+
+#: includes/help/faq-articles.php:59
+msgid "Can I pay by card or PayPal?"
+msgstr ""
+
+#: includes/help/faq-articles.php:61
+msgid "<p>Yes. Visa and Mastercard are accepted through a secure payment provider; your card details never touch our website. International customers can also pay with PayPal where it is shown at checkout.</p>"
+msgstr ""
+
+#: includes/help/faq-articles.php:66
+msgid "My payment didn't go through. What now?"
+msgstr ""
+
+#: includes/help/faq-articles.php:68
+msgid "<p>Your order is saved. Open the order from the confirmation email or My account › Orders and press <strong>Pay</strong> to try again, or choose another payment method. If money left your account but the order still shows unpaid, send us the M-Pesa or card receipt on WhatsApp and we will match it.</p>"
+msgstr ""
+
+#: includes/help/faq-articles.php:73
+msgid "How long does delivery take?"
+msgstr ""
+
+#: includes/help/faq-articles.php:75
+msgid "<p>Same-day delivery is available in our city for orders placed before the daily cut-off; the product page shows a countdown. Countrywide courier usually takes 1–2 working days. Delivery fees are shown at checkout before you pay.</p>"
+msgstr ""
+
+#: includes/help/faq-articles.php:80
+msgid "Can I pick up my order from the shop?"
+msgstr ""
+
+#: includes/help/faq-articles.php:82
+msgid "<p>Yes. Choose <strong>Pickup in store</strong> at checkout. It is free, and we email you when your order is packed and ready. Bring your order number.</p>"
+msgstr ""
+
+#: includes/help/faq-articles.php:87
+msgid "How do I track my order?"
+msgstr ""
+
+#: includes/help/faq-articles.php:89
+msgid "<p>Open My account › Orders and choose the order. The progress bar shows Placed, Paid, Packed, Out for delivery and Delivered, with the rider's name when it is on its way. We also email you at each step.</p>"
+msgstr ""
+
+#: includes/help/faq-articles.php:94
+msgid "What warranty do I get?"
+msgstr ""
+
+#: includes/help/faq-articles.php:96
+msgid "<p>Laptops and parts come with a standard warranty against faults (6 months unless the product page says otherwise), starting from delivery. It covers hardware faults, not accidental damage, liquid damage or software. Your warranty documents are in My account.</p>"
+msgstr ""
+
+#: includes/help/faq-articles.php:101
+msgid "Can I extend the warranty?"
+msgstr ""
+
+#: includes/help/faq-articles.php:103
+msgid "<p>On products that show <strong>Warranty</strong> options, choose +6 or +12 months before adding to cart. The price is shown next to each option and is added to the item.</p>"
+msgstr ""
+
+#: includes/help/faq-articles.php:108
+msgid "Can I return an item?"
+msgstr ""
+
+#: includes/help/faq-articles.php:110
+msgid "<p>If an item arrives faulty or is not what you ordered, contact us within 7 days and we will repair, replace or refund it. Parts must be unused and in their original packaging. Ask us on WhatsApp before buying if you are unsure a part fits.</p>"
+msgstr ""
+
+#: includes/help/faq-articles.php:115
+msgid "How do I book a repair?"
+msgstr ""
+
+#: includes/help/faq-articles.php:117
+msgid "<p>Use the <strong>Repair Services</strong> page: tell us the device, model and fault, choose drop-off or pickup and a date, and pay the small diagnosis deposit. We check the device and send you a quote before any work starts.</p>"
+msgstr ""
+
+#: includes/help/faq-articles.php:122
+msgid "What is the diagnosis deposit?"
+msgstr ""
+
+#: includes/help/faq-articles.php:124
+msgid "<p>A small amount paid when you book, so we can reserve a technician. It is deducted from your final repair bill. If you decide not to go ahead after seeing the quote, it covers the diagnosis.</p>"
+msgstr ""
+
+#: includes/help/faq-articles.php:129
+msgid "How do I follow my repair?"
+msgstr ""
+
+#: includes/help/faq-articles.php:131
+msgid "<p>Open My account › Repairs. You will see Received, Diagnosing, Repairing and Ready for collection, the technician's notes, and an <strong>Approve quote</strong> button when we send a price. We email you when your device is ready.</p>"
+msgstr ""
+
+#: includes/help/faq-articles.php:136
+msgid "Do I need an account?"
+msgstr ""
+
+#: includes/help/faq-articles.php:138
+msgid "<p>No, you can check out as a guest. With an account you can track orders and repairs, keep a wishlist, save addresses and find warranty documents in one place.</p>"
+msgstr ""
+
+#: includes/help/faq-articles.php:143
+msgid "How do the wishlist and compare work?"
+msgstr ""
+
+#: includes/help/faq-articles.php:145
+msgid "<p>Tap the heart on any product to save it to your wishlist. Tick <strong>Compare</strong> on up to four laptops, then press <strong>Compare now</strong> to see their specs side by side, with the differences highlighted.</p>"
+msgstr ""
+
+#: templates/account-repairs.php:23
+msgid "You have no repairs with us yet."
+msgstr ""
+
+#. translators: %s: amount
+#: templates/account-repairs.php:35
+#, php-format
+msgid "Quote %s"
+msgstr ""
+
+#: templates/account-repairs.php:37
+msgid "Quote pending"
+msgstr ""
+
+#: templates/account-repairs.php:43
+msgid "This repair was cancelled."
+msgstr ""
+
+#: templates/account-repairs.php:48
+msgid "Technician:"
+msgstr ""
+
+#: templates/account-repairs.php:51
+msgid "Ready for collection."
+msgstr ""
+
+#: templates/account-repairs.php:51
+msgid "Bring your booking reference."
+msgstr ""
+
+#. translators: %s: amount
+#: templates/account-repairs.php:61
+#, php-format
+msgid "Approve quote %s"
+msgstr ""
+
+#. translators: %s: reference
+#: templates/account-repairs.php:69
+#, php-format
+msgid "I'd like an update on repair %s."
+msgstr ""
+
+#. translators: %s: reference
+#: templates/account-repairs.php:69
+msgid "WhatsApp technician"
+msgstr ""
+
+#: templates/order-tracking.php:18
+msgid "Order progress"
+msgstr ""
+
+#. translators: %s: order status
+#: templates/order-tracking.php:23
+#, php-format
+msgid "This order is %s."
+msgstr ""
+
+#: templates/order-tracking.php:34
+msgid "Ready for pickup at our store."
+msgstr ""
+
+#. translators: %s: rider
+#: templates/order-tracking.php:37
+#, php-format
+msgid "Out for delivery with %s."
+msgstr ""
+
+#: templates/order-tracking.php:39
+msgid "Out for delivery today."
+msgstr ""
+
+#: templates/order-tracking.php:45
+msgid "Delivered. Your warranty starts from the delivery date."
+msgstr ""
+
+#. translators: %s: order number
+#: templates/order-tracking.php:49
+#, php-format
+msgid "I have a question about order #%s."
+msgstr ""
+
+#. translators: %s: order number
+#: templates/order-tracking.php:49
+msgid "Ask about this order"
+msgstr ""
+
+#. translators: %s: reference
+#: templates/repair-form.php:32
+#, php-format
+msgid "Repair %s is booked"
+msgstr ""
+
+#: templates/repair-form.php:35
+msgid "We'll call you to confirm. You can follow progress in My account › Repairs."
+msgstr ""
+
+#: templates/repair-form.php:47
+msgid "Please check the highlighted fields."
+msgstr ""
+
+#: templates/repair-form.php:51
+msgid "Your device"
+msgstr ""
+
+#: templates/repair-form.php:55
+msgid "Desktop"
+msgstr ""
+
+#: templates/repair-form.php:55
+msgid "Tablet"
+msgstr ""
+
+#: templates/repair-form.php:68
+msgid "e.g. Latitude 5490"
+msgstr ""
+
+#: templates/repair-form.php:79
+msgid "Describe the problem"
+msgstr ""
+
+#: templates/repair-form.php:81
+msgid "What happened, and when did it start?"
+msgstr ""
+
+#: templates/repair-form.php:90
+msgid "I'll bring it to the shop"
+msgstr ""
+
+#: templates/repair-form.php:90
+#: templates/repair-form.php:91
+msgid "Free"
+msgstr ""
+
+#: templates/repair-form.php:91
+msgid "Pickup"
+msgstr ""
+
+#: templates/repair-form.php:91
+msgid "Collect it from me"
+msgstr ""
+
+#: templates/repair-form.php:104
+msgid "Your details"
+msgstr ""
+
+#: templates/repair-form.php:106
+msgid "Full name"
+msgstr ""
+
+#: templates/repair-form.php:110
+msgid "Mobile number"
+msgstr ""
+
+#: templates/repair-form.php:114
+msgid "Email (for updates)"
+msgstr ""
+
+#: templates/repair-form.php:124
+msgid "Pay now"
+msgstr ""
+
+#: templates/repair-form.php:125
+msgid "Deducted from your final repair bill. We'll send a quote before any work starts."
+msgstr ""
+
+#: templates/repair-form.php:126
+msgid "Book & pay deposit"
+msgstr ""
+
+#: templates/repair-form.php:128
+msgid "No deposit needed. We'll send a quote before any work starts."
+msgstr ""
+
+#: templates/repair-form.php:129
+msgid "Book repair"
+msgstr ""
+
+#: templates/repair-form.php:131
+msgid "I'd like to talk to a technician first."
+msgstr ""
+
+#: templates/repair-form.php:131
+msgid "Ask a technician first"
+msgstr ""
+
+#: thaven-core.php:102
+msgid "THAVEN Core needs WooCommerce. Install and activate WooCommerce to use the THAVEN store features."
+msgstr ""
