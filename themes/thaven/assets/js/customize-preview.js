@@ -17,7 +17,7 @@
 	} );
 	api( 'thaven_container', function ( value ) {
 		value.bind( function ( to ) {
-			document.documentElement.style.setProperty( '--th-wrap', Math.max( 960, parseInt( to, 10 ) || 1180 ) + 'px' );
+			document.documentElement.style.setProperty( '--th-wrap', Math.max( 960, parseInt( to, 10 ) || 1440 ) + 'px' );
 		} );
 	} );
 	[ [ 'thaven_footer_about', '.th-footer__about' ], [ 'thaven_footer_address', '.th-footer__address' ], [ 'thaven_footer_hours', '.th-footer__hours' ] ].forEach( function ( p ) {

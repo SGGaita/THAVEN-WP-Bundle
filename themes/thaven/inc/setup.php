@@ -45,7 +45,7 @@ add_action( 'after_setup_theme', 'thaven_setup' );
  * Content width.
  */
 function thaven_content_width() {
-	$GLOBALS['content_width'] = (int) apply_filters( 'thaven_content_width', 1180 ); // phpcs:ignore WordPress.WP.GlobalVariablesOverride.Prohibited
+	$GLOBALS['content_width'] = (int) apply_filters( 'thaven_content_width', 1440 ); // phpcs:ignore WordPress.WP.GlobalVariablesOverride.Prohibited
 }
 add_action( 'after_setup_theme', 'thaven_content_width', 0 );
 

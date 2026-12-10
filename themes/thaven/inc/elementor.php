@@ -51,7 +51,7 @@ function thaven_elementor_container_width() {
 	if ( ! did_action( 'elementor/loaded' ) ) {
 		return;
 	}
-	$w = (int) get_theme_mod( 'thaven_container', 1180 );
+	$w = (int) get_theme_mod( 'thaven_container', 1440 );
 	wp_add_inline_style( 'thaven', '.elementor-section.elementor-section-boxed>.elementor-container{max-width:' . $w . 'px}.e-con{--container-max-width:' . $w . 'px}' );
 }
 add_action( 'wp_enqueue_scripts', 'thaven_elementor_container_width', 20 );

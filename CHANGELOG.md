@@ -3,6 +3,9 @@
 ## Unreleased
 
 - My account: fixed the two-column layout (WooCommerce's clearfix took a grid cell), added a profile card, menu icons and a new dashboard with welcome actions, totals, latest order tracking, repairs progress, recent orders and a help strip.
+- Wider layout: the default content width is now 1440px (Customizer › THAVEN › Layout, up to 1920px); Elementor containers follow it.
+- Addresses page: fixed the two-column layout and styled each address as a card.
+- Home: the filter bar now lines up with the tiles and products.
 - Demo menus skip pages that no longer exist.
 
 ## 1.0.0 — 2026-12-10
