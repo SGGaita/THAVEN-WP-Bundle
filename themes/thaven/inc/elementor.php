@@ -54,7 +54,8 @@ function thaven_elementor_container_width() {
 	$w = max( 960, min( 1920, (int) get_theme_mod( 'thaven_container', 1600 ) ) );
 	// "body" outranks the Elementor Site Settings rule (.e-con{--container-max-width:1140px}), which loads later.
 	// Each container still shrinks to the screen because Elementor uses min(100%, width).
-	$css = 'body .elementor-section.elementor-section-boxed>.elementor-container{max-width:' . $w . 'px}body .e-con{--container-max-width:' . $w . 'px}';
+	// Minus the theme gutters, so Elementor content lines up with the header and footer.
+	$css = 'body .elementor-section.elementor-section-boxed>.elementor-container{max-width:calc(' . $w . 'px - 2 * var(--th-gutter, 28px))}body .e-con{--container-max-width:calc(' . $w . 'px - 2 * var(--th-gutter, 28px))}';
 	wp_register_style( 'thaven-elementor-width', false, array(), THAVEN_THEME_VERSION );
 	wp_enqueue_style( 'thaven-elementor-width' );
 	wp_add_inline_style( 'thaven-elementor-width', $css );
