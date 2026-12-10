@@ -26,11 +26,13 @@ abstract class Thaven_Elementor_Widget extends Widget_Base {
 	abstract protected function tag();
 
 	/**
-	 * Title.
+	 * Title (each widget overrides it; Elementor's own get_title() is not abstract).
 	 *
 	 * @return string
 	 */
-	abstract public function get_title();
+	public function get_title() {
+		return __( 'THAVEN widget', 'thaven-core' );
+	}
 
 	/**
 	 * Fields.

@@ -20,6 +20,7 @@
 	<config name="minimum_wp_version" value="6.6"/>
 	<exclude-pattern>*/demo/*</exclude-pattern>
 	<exclude-pattern>*/docs/*</exclude-pattern>
+	<exclude-pattern>*/tests/phpunit/stubs/*</exclude-pattern>
 
 	<rule ref="PHPCompatibilityWP">
 		<exclude name="PHPCompatibility.Extensions.RemovedExtensions"/>
