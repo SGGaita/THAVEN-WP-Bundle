@@ -1,0 +1,8 @@
+{
+	"core": null,
+	"phpVersion": "8.2",
+	"plugins": [ "https://downloads.wordpress.org/plugin/woocommerce.latest-stable.zip", "./plugins/thaven-core" ],
+	"themes": [ "./themes/thaven" ],
+	"mappings": { "wp-content/thaven-tests": "./tests" },
+	"config": { "WP_DEBUG": true, "WP_DEBUG_LOG": true, "WP_DEBUG_DISPLAY": false }
+}

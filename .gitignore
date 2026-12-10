@@ -1,0 +1,27 @@
+# This repository lives in wp-content/. Only the THAVEN theme and plugin are tracked.
+/*
+!/.gitignore
+!/README.md
+!/CHANGELOG.md
+!/docs/
+!/tests/
+!/.github/
+!/composer.json
+!/package.json
+!/phpunit.xml.dist
+!/.phpcs.xml.dist
+!/.wp-env.json
+!/themes/
+/themes/*
+!/themes/thaven/
+!/plugins/
+/plugins/*
+!/plugins/thaven-core/
+.DS_Store
+Thumbs.db
+/vendor/
+/node_modules/
+/dist/
+tests/e2e/test-results/
+tests/e2e/playwright-report/
+test-results/

@@ -1,0 +1,36 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"settings": {
+		"appearanceTools": true,
+		"layout": {
+			"contentSize": "860px",
+			"wideSize": "1180px"
+		},
+		"color": {
+			"palette": [
+				{ "slug": "primary", "name": "Primary", "color": "#1E6FE0" },
+				{ "slug": "band", "name": "Header band", "color": "#1F2A3A" },
+				{ "slug": "whatsapp", "name": "WhatsApp", "color": "#25D366" },
+				{ "slug": "accent", "name": "Accent", "color": "#13A89E" },
+				{ "slug": "ink", "name": "Text", "color": "#1a2230" },
+				{ "slug": "muted", "name": "Muted text", "color": "#5d6878" },
+				{ "slug": "soft", "name": "Soft background", "color": "#f5f7fa" },
+				{ "slug": "white", "name": "White", "color": "#ffffff" }
+			]
+		},
+		"typography": {
+			"fontFamilies": [
+				{ "slug": "body", "name": "Inter", "fontFamily": "Inter, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif" },
+				{ "slug": "heading", "name": "Roboto Condensed", "fontFamily": "\"Roboto Condensed\", Inter, system-ui, sans-serif" }
+			],
+			"fontSizes": [
+				{ "slug": "small", "name": "Small", "size": "14px" },
+				{ "slug": "medium", "name": "Medium", "size": "16px" },
+				{ "slug": "large", "name": "Large", "size": "22px" },
+				{ "slug": "x-large", "name": "Extra large", "size": "32px" }
+			]
+		},
+		"spacing": { "units": [ "px", "em", "rem", "%", "vw" ] }
+	}
+}

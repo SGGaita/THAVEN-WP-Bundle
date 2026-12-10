@@ -1,0 +1,1852 @@
+[
+ {
+  "key": "p1",
+  "name": "HP EliteBook 840 G6 Core i7 / 16GB / 512GB SSD",
+  "sku": "TH-HP840G6-I7",
+  "type": "laptop",
+  "cats": [
+   "ex-uk-laptops"
+  ],
+  "brand": "HP",
+  "cpu": "Core i7",
+  "ram": "16GB",
+  "storage": "512GB",
+  "cond": "ex-uk-a",
+  "regular": 42000,
+  "sale": 38500,
+  "stock": 4,
+  "sold": 31,
+  "specs": {
+   "Processor": "Intel Core i7-8665U (8th gen)",
+   "RAM": "16GB DDR4",
+   "Storage": "512GB NVMe SSD",
+   "Display": "14\" FHD IPS",
+   "Battery health": "88%",
+   "OS": "Windows 11 Pro"
+  },
+  "fits": [],
+  "warranty": true,
+  "model": "EliteBook 840 G6",
+  "featured": true,
+  "description": "The HP EliteBook 840 G6 with Intel Core i7-8665U (8th gen), 16GB DDR4 and 512GB NVMe SSD. Imported from the UK, fully tested by our technicians and graded A (minimal signs of use). Comes with a charger and our standard warranty.",
+  "image": "p1.jpg"
+ },
+ {
+  "key": "p2",
+  "name": "Dell Latitude 5490 Core i5 / 8GB / 256GB SSD",
+  "sku": "TH-DL5490-I5",
+  "type": "laptop",
+  "cats": [
+   "ex-uk-laptops"
+  ],
+  "brand": "Dell",
+  "cpu": "Core i5",
+  "ram": "8GB",
+  "storage": "256GB",
+  "cond": "ex-uk-a",
+  "regular": 29500,
+  "sale": 0,
+  "stock": 6,
+  "sold": 44,
+  "specs": {
+   "Processor": "Intel Core i5-8350U (8th gen)",
+   "RAM": "8GB DDR4",
+   "Storage": "256GB SSD",
+   "Display": "14\" HD",
+   "Battery health": "84%",
+   "OS": "Windows 11 Pro"
+  },
+  "fits": [],
+  "warranty": true,
+  "model": "Latitude 5490",
+  "featured": false,
+  "description": "The Dell Latitude 5490 with Intel Core i5-8350U (8th gen), 8GB DDR4 and 256GB SSD. Imported from the UK, fully tested by our technicians and graded A (minimal signs of use). Comes with a charger and our standard warranty.",
+  "image": "p2.jpg"
+ },
+ {
+  "key": "p3",
+  "name": "Lenovo ThinkPad T480 Core i5 / 16GB / 512GB SSD",
+  "sku": "TH-LT480-I5",
+  "type": "laptop",
+  "cats": [
+   "ex-uk-laptops"
+  ],
+  "brand": "Lenovo",
+  "cpu": "Core i5",
+  "ram": "16GB",
+  "storage": "512GB",
+  "cond": "ex-uk-b",
+  "regular": 31000,
+  "sale": 0,
+  "stock": 3,
+  "sold": 22,
+  "specs": {
+   "Processor": "Intel Core i5-8250U (8th gen)",
+   "RAM": "16GB DDR4",
+   "Storage": "512GB SSD",
+   "Display": "14\" FHD IPS",
+   "Battery health": "79%",
+   "OS": "Windows 11 Pro"
+  },
+  "fits": [],
+  "warranty": true,
+  "model": "ThinkPad T480",
+  "featured": false,
+  "description": "The Lenovo ThinkPad T480 with Intel Core i5-8250U (8th gen), 16GB DDR4 and 512GB SSD. Imported from the UK, fully tested by our technicians and graded B (visible cosmetic marks, works perfectly). Comes with a charger and our standard warranty.",
+  "image": "p3.jpg"
+ },
+ {
+  "key": "p4",
+  "name": "HP ProBook 450 G10 Core i7 / 16GB / 512GB SSD",
+  "sku": "TH-HP450G10-I7",
+  "type": "laptop",
+  "cats": [
+   "new-laptops"
+  ],
+  "brand": "HP",
+  "cpu": "Core i7",
+  "ram": "16GB",
+  "storage": "512GB",
+  "cond": "new",
+  "regular": 98500,
+  "sale": 0,
+  "stock": 2,
+  "sold": 9,
+  "specs": {
+   "Processor": "Intel Core i7-1355U (13th gen)",
+   "RAM": "16GB DDR4",
+   "Storage": "512GB NVMe SSD",
+   "Display": "15.6\" FHD IPS",
+   "Battery health": "New (100%)",
+   "OS": "Windows 11 Pro"
+  },
+  "fits": [],
+  "warranty": true,
+  "model": "ProBook 450 G10",
+  "featured": false,
+  "description": "The HP ProBook 450 G10 with Intel Core i7-1355U (13th gen), 16GB DDR4 and 512GB NVMe SSD. Brand new and sealed with the full manufacturer warranty. Comes with a charger and our standard warranty.",
+  "image": "p4.jpg"
+ },
+ {
+  "key": "p5",
+  "name": "Dell Latitude 7420 Core i7 / 16GB / 512GB SSD",
+  "sku": "TH-DL7420-I7",
+  "type": "laptop",
+  "cats": [
+   "ex-uk-laptops"
+  ],
+  "brand": "Dell",
+  "cpu": "Core i7",
+  "ram": "16GB",
+  "storage": "512GB",
+  "cond": "ex-uk-a",
+  "regular": 56000,
+  "sale": 0,
+  "stock": 0,
+  "sold": 17,
+  "specs": {
+   "Processor": "Intel Core i7-1185G7 (11th gen)",
+   "RAM": "16GB LPDDR4x",
+   "Storage": "512GB NVMe SSD",
+   "Display": "14\" FHD touch",
+   "Battery health": "90%",
+   "OS": "Windows 11 Pro"
+  },
+  "fits": [],
+  "warranty": true,
+  "model": "Latitude 7420",
+  "featured": false,
+  "description": "The Dell Latitude 7420 with Intel Core i7-1185G7 (11th gen), 16GB LPDDR4x and 512GB NVMe SSD. Imported from the UK, fully tested by our technicians and graded A (minimal signs of use). Comes with a charger and our standard warranty.",
+  "image": "p5.jpg"
+ },
+ {
+  "key": "p6",
+  "name": "Lenovo IdeaPad Slim 3 Ryzen 5 / 8GB / 512GB SSD",
+  "sku": "TH-LIP3-R5",
+  "type": "laptop",
+  "cats": [
+   "new-laptops"
+  ],
+  "brand": "Lenovo",
+  "cpu": "Ryzen 5",
+  "ram": "8GB",
+  "storage": "512GB",
+  "cond": "new",
+  "regular": 64500,
+  "sale": 0,
+  "stock": 5,
+  "sold": 12,
+  "specs": {
+   "Processor": "AMD Ryzen 5 7520U",
+   "RAM": "8GB LPDDR5",
+   "Storage": "512GB NVMe SSD",
+   "Display": "15.6\" FHD",
+   "Battery health": "New (100%)",
+   "OS": "Windows 11 Home"
+  },
+  "fits": [],
+  "warranty": true,
+  "model": "IdeaPad Slim 3",
+  "featured": false,
+  "description": "The Lenovo IdeaPad Slim 3 with AMD Ryzen 5 7520U, 8GB LPDDR5 and 512GB NVMe SSD. Brand new and sealed with the full manufacturer warranty. Comes with a charger and our standard warranty.",
+  "image": "p6.jpg"
+ },
+ {
+  "key": "p7",
+  "name": "Apple MacBook Air M1 / 8GB / 256GB SSD",
+  "sku": "TH-MBA-M1",
+  "type": "laptop",
+  "cats": [
+   "ex-uk-laptops"
+  ],
+  "brand": "Apple",
+  "cpu": "Apple M1",
+  "ram": "8GB",
+  "storage": "256GB",
+  "cond": "ex-uk-a",
+  "regular": 72000,
+  "sale": 0,
+  "stock": 1,
+  "sold": 14,
+  "specs": {
+   "Processor": "Apple M1 (8-core)",
+   "RAM": "8GB unified",
+   "Storage": "256GB SSD",
+   "Display": "13.3\" Retina",
+   "Battery health": "91%",
+   "OS": "macOS Sonoma"
+  },
+  "fits": [],
+  "warranty": true,
+  "model": "MacBook Air M1",
+  "featured": false,
+  "description": "The MacBook Air M1 with Apple M1 (8-core), 8GB unified and 256GB SSD. Imported from the UK, fully tested by our technicians and graded A (minimal signs of use). Comes with a charger and our standard warranty.",
+  "image": "p7.jpg"
+ },
+ {
+  "key": "p8",
+  "name": "Dell Latitude 60Wh Battery (GJKNX)",
+  "sku": "GJKNX",
+  "type": "part",
+  "cats": [
+   "batteries"
+  ],
+  "brand": "Dell",
+  "cpu": "",
+  "ram": "",
+  "storage": "",
+  "cond": "new",
+  "regular": 5500,
+  "sale": 0,
+  "stock": 9,
+  "sold": 58,
+  "specs": {
+   "Capacity": "60Wh / 7.6V",
+   "Cells": "4-cell Li-ion",
+   "Part number": "GJKNX / 93FTF",
+   "Warranty": "6 months"
+  },
+  "fits": [
+   "Latitude 5480",
+   "Latitude 5490",
+   "Latitude 5580",
+   "Latitude 5590"
+  ],
+  "warranty": false,
+  "model": "",
+  "featured": true,
+  "description": "Genuine-quality batterie replacement for Latitude 5480, Latitude 5490, Latitude 5580. Check the Compatible with list, or send us your model or part number on WhatsApp before you buy. Free fitting when you book a repair with us.",
+  "image": "p8.jpg"
+ },
+ {
+  "key": "p9",
+  "name": "15.6\" FHD IPS 30-Pin Laptop Screen",
+  "sku": "NV156FHM-N61",
+  "type": "part",
+  "cats": [
+   "screens"
+  ],
+  "brand": "BOE",
+  "cpu": "",
+  "ram": "",
+  "storage": "",
+  "cond": "new",
+  "regular": 8500,
+  "sale": 0,
+  "stock": 7,
+  "sold": 36,
+  "specs": {
+   "Size": "15.6\"",
+   "Resolution": "1920\u00d71080",
+   "Panel": "IPS, matte",
+   "Connector": "30-pin eDP",
+   "Part number": "NV156FHM-N61"
+  },
+  "fits": [
+   "HP ProBook 450 G5",
+   "HP ProBook 450 G6",
+   "Dell Latitude 5590",
+   "Lenovo ThinkPad E580",
+   "Lenovo IdeaPad 330"
+  ],
+  "warranty": false,
+  "model": "",
+  "featured": true,
+  "description": "Genuine-quality screen replacement for HP ProBook 450 G5, HP ProBook 450 G6, Dell Latitude 5590. Check the Compatible with list, or send us your model or part number on WhatsApp before you buy. Free fitting when you book a repair with us.",
+  "image": "p9.jpg"
+ },
+ {
+  "key": "p10",
+  "name": "14\" FHD IPS 30-Pin Laptop Screen",
+  "sku": "B140HAN04.0",
+  "type": "part",
+  "cats": [
+   "screens"
+  ],
+  "brand": "AUO",
+  "cpu": "",
+  "ram": "",
+  "storage": "",
+  "cond": "new",
+  "regular": 7800,
+  "sale": 0,
+  "stock": 5,
+  "sold": 29,
+  "specs": {
+   "Size": "14\"",
+   "Resolution": "1920\u00d71080",
+   "Panel": "IPS, matte",
+   "Connector": "30-pin eDP",
+   "Part number": "B140HAN04.0"
+  },
+  "fits": [
+   "Dell Latitude 5490",
+   "Dell Latitude 7490",
+   "HP EliteBook 840 G5",
+   "Lenovo ThinkPad T480"
+  ],
+  "warranty": false,
+  "model": "",
+  "featured": false,
+  "description": "Genuine-quality screen replacement for Dell Latitude 5490, Dell Latitude 7490, HP EliteBook 840 G5. Check the Compatible with list, or send us your model or part number on WhatsApp before you buy. Free fitting when you book a repair with us.",
+  "image": "p10.jpg"
+ },
+ {
+  "key": "p11",
+  "name": "Dell Latitude 5490 Backlit Keyboard (US)",
+  "sku": "KB-DL5490-US",
+  "type": "part",
+  "cats": [
+   "keyboards"
+  ],
+  "brand": "Dell",
+  "cpu": "",
+  "ram": "",
+  "storage": "",
+  "cond": "new",
+  "regular": 3500,
+  "sale": 0,
+  "stock": 2,
+  "sold": 19,
+  "specs": {
+   "Layout": "US English",
+   "Backlight": "Yes",
+   "Part number": "0X1K2V"
+  },
+  "fits": [
+   "Latitude 5480",
+   "Latitude 5490",
+   "Latitude 5491",
+   "Latitude 7480"
+  ],
+  "warranty": false,
+  "model": "",
+  "featured": false,
+  "description": "Genuine-quality keyboard replacement for Latitude 5480, Latitude 5490, Latitude 5491. Check the Compatible with list, or send us your model or part number on WhatsApp before you buy. Free fitting when you book a repair with us.",
+  "image": "p11.jpg"
+ },
+ {
+  "key": "p12",
+  "name": "HP EliteBook 840 G6 Battery 50Wh (SS03XL)",
+  "sku": "SS03XL",
+  "type": "part",
+  "cats": [
+   "batteries"
+  ],
+  "brand": "HP",
+  "cpu": "",
+  "ram": "",
+  "storage": "",
+  "cond": "new",
+  "regular": 6200,
+  "sale": 0,
+  "stock": 6,
+  "sold": 24,
+  "specs": {
+   "Capacity": "50Wh / 11.55V",
+   "Cells": "3-cell Li-ion",
+   "Part number": "SS03XL",
+   "Warranty": "6 months"
+  },
+  "fits": [
+   "EliteBook 830 G5",
+   "EliteBook 840 G5",
+   "EliteBook 840 G6",
+   "ZBook 14u G5"
+  ],
+  "warranty": false,
+  "model": "",
+  "featured": false,
+  "description": "Genuine-quality batterie replacement for EliteBook 830 G5, EliteBook 840 G5, EliteBook 840 G6. Check the Compatible with list, or send us your model or part number on WhatsApp before you buy. Free fitting when you book a repair with us.",
+  "image": "p12.jpg"
+ },
+ {
+  "key": "p13",
+  "name": "65W USB-C Original Charger",
+  "sku": "CH-65W-USBC",
+  "type": "acc",
+  "cats": [
+   "chargers"
+  ],
+  "brand": "Dell",
+  "cpu": "",
+  "ram": "",
+  "storage": "",
+  "cond": "new",
+  "regular": 3800,
+  "sale": 3200,
+  "stock": 14,
+  "sold": 71,
+  "specs": {
+   "Output": "65W USB-C PD",
+   "Cable": "1.8 m",
+   "Warranty": "6 months"
+  },
+  "fits": [
+   "Any USB-C PD laptop",
+   "Latitude 7420",
+   "EliteBook 840 G6",
+   "MacBook Air"
+  ],
+  "warranty": false,
+  "model": "",
+  "featured": true,
+  "description": "65W USB-C Original Charger. Output: 65W USB-C PD. Cable: 1.8 m. Warranty: 6 months.",
+  "image": "p13.jpg"
+ },
+ {
+  "key": "p14",
+  "name": "Samsung 980 1TB NVMe M.2 SSD",
+  "sku": "MZ-V8V1T0",
+  "type": "part",
+  "cats": [
+   "storage"
+  ],
+  "brand": "Samsung",
+  "cpu": "",
+  "ram": "",
+  "storage": "",
+  "cond": "new",
+  "regular": 11500,
+  "sale": 0,
+  "stock": 8,
+  "sold": 27,
+  "specs": {
+   "Capacity": "1TB",
+   "Interface": "PCIe 3.0 x4 NVMe",
+   "Read speed": "Up to 3,500 MB/s",
+   "Warranty": "12 months"
+  },
+  "fits": [
+   "Any M.2 2280 NVMe slot"
+  ],
+  "warranty": false,
+  "model": "",
+  "featured": false,
+  "description": "Genuine-quality storage replacement for Any M.2 2280 NVMe slot. Check the Compatible with list, or send us your model or part number on WhatsApp before you buy. Free fitting when you book a repair with us.",
+  "image": "p14.jpg"
+ },
+ {
+  "key": "p15",
+  "name": "8GB DDR4 3200MHz Laptop RAM (SODIMM)",
+  "sku": "RAM-8-D4-3200",
+  "type": "part",
+  "cats": [
+   "memory"
+  ],
+  "brand": "Kingston",
+  "cpu": "",
+  "ram": "",
+  "storage": "",
+  "cond": "new",
+  "regular": 3800,
+  "sale": 0,
+  "stock": 12,
+  "sold": 40,
+  "specs": {
+   "Capacity": "8GB",
+   "Speed": "3200MHz",
+   "Type": "DDR4 SODIMM",
+   "Warranty": "12 months"
+  },
+  "fits": [
+   "DDR4 SODIMM laptops"
+  ],
+  "warranty": false,
+  "model": "",
+  "featured": false,
+  "description": "Genuine-quality memory replacement for DDR4 SODIMM laptops. Check the Compatible with list, or send us your model or part number on WhatsApp before you buy. Free fitting when you book a repair with us.",
+  "image": "p15.jpg"
+ },
+ {
+  "key": "p16",
+  "name": "Logitech M185 Wireless Mouse",
+  "sku": "LG-M185",
+  "type": "acc",
+  "cats": [
+   "mice"
+  ],
+  "brand": "Logitech",
+  "cpu": "",
+  "ram": "",
+  "storage": "",
+  "cond": "new",
+  "regular": 1800,
+  "sale": 0,
+  "stock": 20,
+  "sold": 33,
+  "specs": {
+   "Connection": "2.4GHz USB receiver",
+   "Battery": "1\u00d7AA, 12 months"
+  },
+  "fits": [],
+  "warranty": false,
+  "model": "",
+  "featured": false,
+  "description": "Logitech M185 Wireless Mouse. Connection: 2.4GHz USB receiver. Battery: 1\u00d7AA, 12 months.",
+  "image": "p16.jpg"
+ },
+ {
+  "key": "p17",
+  "name": "HP EliteBook 830 G7 Core i5 / 8GB / 256GB",
+  "sku": "TH-HPELITEBOOK8",
+  "type": "laptop",
+  "cats": [
+   "ex-uk-laptops"
+  ],
+  "brand": "HP",
+  "cpu": "Core i5",
+  "ram": "8GB",
+  "storage": "256GB",
+  "cond": "ex-uk-a",
+  "regular": 34500,
+  "sale": 0,
+  "stock": 5,
+  "sold": 27,
+  "specs": {
+   "Processor": "Intel Core i5-10310U (10th gen)",
+   "RAM": "8GB DDR4",
+   "Storage": "256GB SSD",
+   "Display": "13.3\" FHD IPS",
+   "Battery health": "86%",
+   "OS": "Windows 11 Pro"
+  },
+  "fits": [],
+  "warranty": true,
+  "model": "EliteBook 830 G7",
+  "featured": false,
+  "description": "The HP EliteBook 830 G7 with Intel Core i5-10310U (10th gen), 8GB DDR4 and 256GB SSD. Imported from the UK, fully tested by our technicians and graded A (minimal signs of use). Comes with a charger and our standard warranty.",
+  "image": "p17.jpg"
+ },
+ {
+  "key": "p18",
+  "name": "HP EliteBook x360 1030 G3 Core i7 / 16GB / 512GB",
+  "sku": "TH-HPELITEBOOKX",
+  "type": "laptop",
+  "cats": [
+   "ex-uk-laptops"
+  ],
+  "brand": "HP",
+  "cpu": "Core i7",
+  "ram": "16GB",
+  "storage": "512GB",
+  "cond": "ex-uk-a",
+  "regular": 52000,
+  "sale": 46000,
+  "stock": 3,
+  "sold": 18,
+  "specs": {
+   "Processor": "Intel Core i7-8650U (8th gen)",
+   "RAM": "16GB DDR4",
+   "Storage": "512GB SSD",
+   "Display": "13.3\" FHD touch, 360\u00b0",
+   "Battery health": "82%",
+   "OS": "Windows 11 Pro"
+  },
+  "fits": [],
+  "warranty": true,
+  "model": "EliteBook x360 1030 G3",
+  "featured": false,
+  "description": "The HP EliteBook x360 1030 G3 with Intel Core i7-8650U (8th gen), 16GB DDR4 and 512GB SSD. Imported from the UK, fully tested by our technicians and graded A (minimal signs of use). Comes with a charger and our standard warranty.",
+  "image": "p18.jpg"
+ },
+ {
+  "key": "p19",
+  "name": "HP 250 G9 Core i3 / 8GB / 256GB",
+  "sku": "TH-HP250G9",
+  "type": "laptop",
+  "cats": [
+   "new-laptops"
+  ],
+  "brand": "HP",
+  "cpu": "Core i3",
+  "ram": "8GB",
+  "storage": "256GB",
+  "cond": "new",
+  "regular": 48500,
+  "sale": 0,
+  "stock": 8,
+  "sold": 21,
+  "specs": {
+   "Processor": "Intel Core i3-1215U (12th gen)",
+   "RAM": "8GB DDR4",
+   "Storage": "256GB SSD",
+   "Display": "15.6\" HD",
+   "Battery health": "New (100%)",
+   "OS": "FreeDOS"
+  },
+  "fits": [],
+  "warranty": true,
+  "model": "250 G9",
+  "featured": false,
+  "description": "The HP 250 G9 with Intel Core i3-1215U (12th gen), 8GB DDR4 and 256GB SSD. Brand new and sealed with the full manufacturer warranty. Comes with a charger and our standard warranty.",
+  "image": "p19.jpg"
+ },
+ {
+  "key": "p20",
+  "name": "HP ZBook Firefly 14 G7 Core i7 / 16GB / 512GB",
+  "sku": "TH-HPZBOOKFIREF",
+  "type": "laptop",
+  "cats": [
+   "ex-uk-laptops"
+  ],
+  "brand": "HP",
+  "cpu": "Core i7",
+  "ram": "16GB",
+  "storage": "512GB",
+  "cond": "ex-uk-b",
+  "regular": 49500,
+  "sale": 0,
+  "stock": 2,
+  "sold": 9,
+  "specs": {
+   "Processor": "Intel Core i7-10610U (10th gen)",
+   "RAM": "16GB DDR4",
+   "Storage": "512GB SSD",
+   "Display": "14\" FHD IPS",
+   "Battery health": "85%",
+   "OS": "Windows 11 Pro"
+  },
+  "fits": [],
+  "warranty": true,
+  "model": "ZBook Firefly 14 G7",
+  "featured": false,
+  "description": "The HP ZBook Firefly 14 G7 with Intel Core i7-10610U (10th gen), 16GB DDR4 and 512GB SSD. Imported from the UK, fully tested by our technicians and graded B (visible cosmetic marks, works perfectly). Comes with a charger and our standard warranty.",
+  "image": "p20.jpg"
+ },
+ {
+  "key": "p21",
+  "name": "Dell Latitude 7490 Core i7 / 16GB / 512GB",
+  "sku": "TH-DELATITUDE74",
+  "type": "laptop",
+  "cats": [
+   "ex-uk-laptops"
+  ],
+  "brand": "Dell",
+  "cpu": "Core i7",
+  "ram": "16GB",
+  "storage": "512GB",
+  "cond": "ex-uk-a",
+  "regular": 39500,
+  "sale": 0,
+  "stock": 6,
+  "sold": 33,
+  "specs": {
+   "Processor": "Intel Core i7-8650U (8th gen)",
+   "RAM": "16GB DDR4",
+   "Storage": "512GB SSD",
+   "Display": "14\" FHD IPS",
+   "Battery health": "83%",
+   "OS": "Windows 11 Pro"
+  },
+  "fits": [],
+  "warranty": true,
+  "model": "Latitude 7490",
+  "featured": false,
+  "description": "The Dell Latitude 7490 with Intel Core i7-8650U (8th gen), 16GB DDR4 and 512GB SSD. Imported from the UK, fully tested by our technicians and graded A (minimal signs of use). Comes with a charger and our standard warranty.",
+  "image": "p21.jpg"
+ },
+ {
+  "key": "p22",
+  "name": "Dell Latitude 5420 Core i5 / 16GB / 256GB",
+  "sku": "TH-DELATITUDE54",
+  "type": "laptop",
+  "cats": [
+   "ex-uk-laptops"
+  ],
+  "brand": "Dell",
+  "cpu": "Core i5",
+  "ram": "16GB",
+  "storage": "256GB",
+  "cond": "ex-uk-a",
+  "regular": 47500,
+  "sale": 0,
+  "stock": 4,
+  "sold": 15,
+  "specs": {
+   "Processor": "Intel Core i5-1145G7 (11th gen)",
+   "RAM": "16GB DDR4",
+   "Storage": "256GB SSD",
+   "Display": "14\" FHD",
+   "Battery health": "88%",
+   "OS": "Windows 11 Pro"
+  },
+  "fits": [],
+  "warranty": true,
+  "model": "Latitude 5420",
+  "featured": false,
+  "description": "The Dell Latitude 5420 with Intel Core i5-1145G7 (11th gen), 16GB DDR4 and 256GB SSD. Imported from the UK, fully tested by our technicians and graded A (minimal signs of use). Comes with a charger and our standard warranty.",
+  "image": "p22.jpg"
+ },
+ {
+  "key": "p23",
+  "name": "Dell Vostro 3520 Core i5 / 8GB / 512GB",
+  "sku": "TH-DEVOSTRO3520",
+  "type": "laptop",
+  "cats": [
+   "new-laptops"
+  ],
+  "brand": "Dell",
+  "cpu": "Core i5",
+  "ram": "8GB",
+  "storage": "512GB",
+  "cond": "new",
+  "regular": 76000,
+  "sale": 72500,
+  "stock": 4,
+  "sold": 11,
+  "specs": {
+   "Processor": "Intel Core i5-1235U (12th gen)",
+   "RAM": "8GB DDR4",
+   "Storage": "512GB SSD",
+   "Display": "15.6\" FHD",
+   "Battery health": "New (100%)",
+   "OS": "Windows 11 Home"
+  },
+  "fits": [],
+  "warranty": true,
+  "model": "Vostro 3520",
+  "featured": false,
+  "description": "The Dell Vostro 3520 with Intel Core i5-1235U (12th gen), 8GB DDR4 and 512GB SSD. Brand new and sealed with the full manufacturer warranty. Comes with a charger and our standard warranty.",
+  "image": "p23.jpg"
+ },
+ {
+  "key": "p24",
+  "name": "Dell XPS 13 9310 Core i7 / 16GB / 512GB",
+  "sku": "TH-DEXPS139310",
+  "type": "laptop",
+  "cats": [
+   "ex-uk-laptops"
+  ],
+  "brand": "Dell",
+  "cpu": "Core i7",
+  "ram": "16GB",
+  "storage": "512GB",
+  "cond": "ex-uk-a",
+  "regular": 78000,
+  "sale": 0,
+  "stock": 1,
+  "sold": 7,
+  "specs": {
+   "Processor": "Intel Core i7-1185G7 (11th gen)",
+   "RAM": "16GB DDR4",
+   "Storage": "512GB SSD",
+   "Display": "13.4\" FHD+ InfinityEdge",
+   "Battery health": "89%",
+   "OS": "Windows 11 Pro"
+  },
+  "fits": [],
+  "warranty": true,
+  "model": "XPS 13 9310",
+  "featured": false,
+  "description": "The Dell XPS 13 9310 with Intel Core i7-1185G7 (11th gen), 16GB DDR4 and 512GB SSD. Imported from the UK, fully tested by our technicians and graded A (minimal signs of use). Comes with a charger and our standard warranty.",
+  "image": "p24.jpg"
+ },
+ {
+  "key": "p25",
+  "name": "Lenovo ThinkPad X1 Carbon Gen 7 Core i7 / 16GB / 512GB",
+  "sku": "TH-LETHINKPADX1",
+  "type": "laptop",
+  "cats": [
+   "ex-uk-laptops"
+  ],
+  "brand": "Lenovo",
+  "cpu": "Core i7",
+  "ram": "16GB",
+  "storage": "512GB",
+  "cond": "ex-uk-a",
+  "regular": 58000,
+  "sale": 52000,
+  "stock": 3,
+  "sold": 20,
+  "specs": {
+   "Processor": "Intel Core i7-8665U (8th gen)",
+   "RAM": "16GB DDR4",
+   "Storage": "512GB SSD",
+   "Display": "14\" FHD IPS",
+   "Battery health": "84%",
+   "OS": "Windows 11 Pro"
+  },
+  "fits": [],
+  "warranty": true,
+  "model": "ThinkPad X1 Carbon Gen 7",
+  "featured": false,
+  "description": "The Lenovo ThinkPad X1 Carbon Gen 7 with Intel Core i7-8665U (8th gen), 16GB DDR4 and 512GB SSD. Imported from the UK, fully tested by our technicians and graded A (minimal signs of use). Comes with a charger and our standard warranty.",
+  "image": "p25.jpg"
+ },
+ {
+  "key": "p26",
+  "name": "Lenovo ThinkPad T14 Gen 2 Core i5 / 16GB / 512GB",
+  "sku": "TH-LETHINKPADT1",
+  "type": "laptop",
+  "cats": [
+   "ex-uk-laptops"
+  ],
+  "brand": "Lenovo",
+  "cpu": "Core i5",
+  "ram": "16GB",
+  "storage": "512GB",
+  "cond": "ex-uk-a",
+  "regular": 54000,
+  "sale": 0,
+  "stock": 5,
+  "sold": 16,
+  "specs": {
+   "Processor": "Intel Core i5-1135G7 (11th gen)",
+   "RAM": "16GB DDR4",
+   "Storage": "512GB SSD",
+   "Display": "14\" FHD IPS",
+   "Battery health": "87%",
+   "OS": "Windows 11 Pro"
+  },
+  "fits": [],
+  "warranty": true,
+  "model": "ThinkPad T14 Gen 2",
+  "featured": false,
+  "description": "The Lenovo ThinkPad T14 Gen 2 with Intel Core i5-1135G7 (11th gen), 16GB DDR4 and 512GB SSD. Imported from the UK, fully tested by our technicians and graded A (minimal signs of use). Comes with a charger and our standard warranty.",
+  "image": "p26.jpg"
+ },
+ {
+  "key": "p27",
+  "name": "Lenovo ThinkPad L480 Core i5 / 8GB / 256GB",
+  "sku": "TH-LETHINKPADL4",
+  "type": "laptop",
+  "cats": [
+   "ex-uk-laptops"
+  ],
+  "brand": "Lenovo",
+  "cpu": "Core i5",
+  "ram": "8GB",
+  "storage": "256GB",
+  "cond": "ex-uk-b",
+  "regular": 27000,
+  "sale": 24500,
+  "stock": 7,
+  "sold": 38,
+  "specs": {
+   "Processor": "Intel Core i5-8250U (8th gen)",
+   "RAM": "8GB DDR4",
+   "Storage": "256GB SSD",
+   "Display": "14\" HD",
+   "Battery health": "76%",
+   "OS": "Windows 11 Pro"
+  },
+  "fits": [],
+  "warranty": true,
+  "model": "ThinkPad L480",
+  "featured": false,
+  "description": "The Lenovo ThinkPad L480 with Intel Core i5-8250U (8th gen), 8GB DDR4 and 256GB SSD. Imported from the UK, fully tested by our technicians and graded B (visible cosmetic marks, works perfectly). Comes with a charger and our standard warranty.",
+  "image": "p27.jpg"
+ },
+ {
+  "key": "p28",
+  "name": "Lenovo V15 G4 Ryzen 5 / 8GB / 512GB",
+  "sku": "TH-LEV15G4",
+  "type": "laptop",
+  "cats": [
+   "new-laptops"
+  ],
+  "brand": "Lenovo",
+  "cpu": "Ryzen 5",
+  "ram": "8GB",
+  "storage": "512GB",
+  "cond": "new",
+  "regular": 58500,
+  "sale": 0,
+  "stock": 6,
+  "sold": 10,
+  "specs": {
+   "Processor": "AMD Ryzen 5 7520U",
+   "RAM": "8GB DDR4",
+   "Storage": "512GB SSD",
+   "Display": "15.6\" FHD",
+   "Battery health": "New (100%)",
+   "OS": "Windows 11 Home"
+  },
+  "fits": [],
+  "warranty": true,
+  "model": "V15 G4",
+  "featured": false,
+  "description": "The Lenovo V15 G4 with AMD Ryzen 5 7520U, 8GB DDR4 and 512GB SSD. Brand new and sealed with the full manufacturer warranty. Comes with a charger and our standard warranty.",
+  "image": "p28.jpg"
+ },
+ {
+  "key": "p29",
+  "name": "Apple MacBook Pro 13\" 2020 Core i5 / 16GB / 512GB",
+  "sku": "TH-APMACBOOKPRO",
+  "type": "laptop",
+  "cats": [
+   "ex-uk-laptops"
+  ],
+  "brand": "Apple",
+  "cpu": "Core i5",
+  "ram": "16GB",
+  "storage": "512GB",
+  "cond": "ex-uk-a",
+  "regular": 79000,
+  "sale": 0,
+  "stock": 2,
+  "sold": 8,
+  "specs": {
+   "Processor": "Intel Core i5 quad-core (10th gen)",
+   "RAM": "16GB DDR4",
+   "Storage": "512GB SSD",
+   "Display": "13.3\" Retina",
+   "Battery health": "87%",
+   "OS": "macOS Sonoma"
+  },
+  "fits": [],
+  "warranty": true,
+  "model": "MacBook Pro 13\" 2020",
+  "featured": false,
+  "description": "The Apple MacBook Pro 13\" 2020 with Intel Core i5 quad-core (10th gen), 16GB DDR4 and 512GB SSD. Imported from the UK, fully tested by our technicians and graded A (minimal signs of use). Comes with a charger and our standard warranty.",
+  "image": "p29.jpg"
+ },
+ {
+  "key": "p30",
+  "name": "Apple MacBook Air M2 / 8GB / 256GB SSD",
+  "sku": "TH-APMACBOOKAIR",
+  "type": "laptop",
+  "cats": [
+   "ex-uk-laptops"
+  ],
+  "brand": "Apple",
+  "cpu": "Apple M2",
+  "ram": "8GB",
+  "storage": "256GB",
+  "cond": "ex-uk-a",
+  "regular": 118000,
+  "sale": 112000,
+  "stock": 2,
+  "sold": 6,
+  "specs": {
+   "Processor": "Apple M2 (8-core)",
+   "RAM": "8GB DDR4",
+   "Storage": "256GB SSD",
+   "Display": "13.6\" Liquid Retina",
+   "Battery health": "96%",
+   "OS": "macOS Sonoma"
+  },
+  "fits": [],
+  "warranty": true,
+  "model": "MacBook Air M2",
+  "featured": false,
+  "description": "The Apple MacBook Air M2 with Apple M2 (8-core), 8GB DDR4 and 256GB SSD. Imported from the UK, fully tested by our technicians and graded A (minimal signs of use). Comes with a charger and our standard warranty.",
+  "image": "p30.jpg"
+ },
+ {
+  "key": "p31",
+  "name": "Asus VivoBook 15 X1504 Core i5 / 8GB / 512GB",
+  "sku": "TH-ASVIVOBOOK15",
+  "type": "laptop",
+  "cats": [
+   "new-laptops"
+  ],
+  "brand": "Asus",
+  "cpu": "Core i5",
+  "ram": "8GB",
+  "storage": "512GB",
+  "cond": "new",
+  "regular": 62000,
+  "sale": 0,
+  "stock": 5,
+  "sold": 12,
+  "specs": {
+   "Processor": "Intel Core i5-1235U (12th gen)",
+   "RAM": "8GB DDR4",
+   "Storage": "512GB SSD",
+   "Display": "15.6\" FHD",
+   "Battery health": "New (100%)",
+   "OS": "Windows 11 Home"
+  },
+  "fits": [],
+  "warranty": true,
+  "model": "VivoBook 15 X1504",
+  "featured": false,
+  "description": "The Asus VivoBook 15 X1504 with Intel Core i5-1235U (12th gen), 8GB DDR4 and 512GB SSD. Brand new and sealed with the full manufacturer warranty. Comes with a charger and our standard warranty.",
+  "image": "p31.jpg"
+ },
+ {
+  "key": "p32",
+  "name": "Asus ExpertBook B1402 Core i7 / 16GB / 512GB",
+  "sku": "TH-ASEXPERTBOOK",
+  "type": "laptop",
+  "cats": [
+   "new-laptops"
+  ],
+  "brand": "Asus",
+  "cpu": "Core i7",
+  "ram": "16GB",
+  "storage": "512GB",
+  "cond": "new",
+  "regular": 89500,
+  "sale": 0,
+  "stock": 3,
+  "sold": 5,
+  "specs": {
+   "Processor": "Intel Core i7-1255U (12th gen)",
+   "RAM": "16GB DDR4",
+   "Storage": "512GB SSD",
+   "Display": "14\" FHD",
+   "Battery health": "New (100%)",
+   "OS": "Windows 11 Pro"
+  },
+  "fits": [],
+  "warranty": true,
+  "model": "ExpertBook B1402",
+  "featured": false,
+  "description": "The Asus ExpertBook B1402 with Intel Core i7-1255U (12th gen), 16GB DDR4 and 512GB SSD. Brand new and sealed with the full manufacturer warranty. Comes with a charger and our standard warranty.",
+  "image": "p32.jpg"
+ },
+ {
+  "key": "p33",
+  "name": "Acer Aspire 5 A515 Core i5 / 8GB / 512GB",
+  "sku": "TH-ACASPIRE5A51",
+  "type": "laptop",
+  "cats": [
+   "new-laptops"
+  ],
+  "brand": "Acer",
+  "cpu": "Core i5",
+  "ram": "8GB",
+  "storage": "512GB",
+  "cond": "new",
+  "regular": 64000,
+  "sale": 59500,
+  "stock": 6,
+  "sold": 14,
+  "specs": {
+   "Processor": "Intel Core i5-1235U (12th gen)",
+   "RAM": "8GB DDR4",
+   "Storage": "512GB SSD",
+   "Display": "15.6\" FHD IPS",
+   "Battery health": "New (100%)",
+   "OS": "Windows 11 Home"
+  },
+  "fits": [],
+  "warranty": true,
+  "model": "Aspire 5 A515",
+  "featured": false,
+  "description": "The Acer Aspire 5 A515 with Intel Core i5-1235U (12th gen), 8GB DDR4 and 512GB SSD. Brand new and sealed with the full manufacturer warranty. Comes with a charger and our standard warranty.",
+  "image": "p33.jpg"
+ },
+ {
+  "key": "p34",
+  "name": "Acer Nitro V 15 (RTX 3050) Core i5 / 16GB / 512GB",
+  "sku": "TH-ACNITROV15RT",
+  "type": "laptop",
+  "cats": [
+   "new-laptops"
+  ],
+  "brand": "Acer",
+  "cpu": "Core i5",
+  "ram": "16GB",
+  "storage": "512GB",
+  "cond": "new",
+  "regular": 118000,
+  "sale": 0,
+  "stock": 2,
+  "sold": 9,
+  "specs": {
+   "Processor": "Intel Core i5-13420H + RTX 3050",
+   "RAM": "16GB DDR4",
+   "Storage": "512GB SSD",
+   "Display": "15.6\" FHD 144Hz",
+   "Battery health": "New (100%)",
+   "OS": "Windows 11 Home"
+  },
+  "fits": [],
+  "warranty": true,
+  "model": "Nitro V 15 (RTX 3050)",
+  "featured": false,
+  "description": "The Acer Nitro V 15 (RTX 3050) with Intel Core i5-13420H + RTX 3050, 16GB DDR4 and 512GB SSD. Brand new and sealed with the full manufacturer warranty. Comes with a charger and our standard warranty.",
+  "image": "p34.jpg"
+ },
+ {
+  "key": "p35",
+  "name": "Microsoft Surface Laptop 3 Core i5 / 8GB / 256GB",
+  "sku": "TH-MISURFACELAP",
+  "type": "laptop",
+  "cats": [
+   "ex-uk-laptops"
+  ],
+  "brand": "Microsoft",
+  "cpu": "Core i5",
+  "ram": "8GB",
+  "storage": "256GB",
+  "cond": "ex-uk-a",
+  "regular": 52500,
+  "sale": 0,
+  "stock": 0,
+  "sold": 11,
+  "specs": {
+   "Processor": "Intel Core i5-1035G7 (10th gen)",
+   "RAM": "8GB DDR4",
+   "Storage": "256GB SSD",
+   "Display": "13.5\" PixelSense touch",
+   "Battery health": "83%",
+   "OS": "Windows 11 Pro"
+  },
+  "fits": [],
+  "warranty": true,
+  "model": "Surface Laptop 3",
+  "featured": false,
+  "description": "The Microsoft Surface Laptop 3 with Intel Core i5-1035G7 (10th gen), 8GB DDR4 and 256GB SSD. Imported from the UK, fully tested by our technicians and graded A (minimal signs of use). Comes with a charger and our standard warranty.",
+  "image": "p35.jpg"
+ },
+ {
+  "key": "p36",
+  "name": "Lenovo ThinkPad T480 Battery 24Wh (01AV421)",
+  "sku": "01AV421",
+  "type": "part",
+  "cats": [
+   "batteries"
+  ],
+  "brand": "Lenovo",
+  "cpu": "",
+  "ram": "",
+  "storage": "",
+  "cond": "new",
+  "regular": 4800,
+  "sale": 0,
+  "stock": 6,
+  "sold": 22,
+  "specs": {
+   "Capacity": "24Wh / 11.4V",
+   "Cells": "3-cell Li-ion",
+   "Part number": "01AV421",
+   "Warranty": "6 months"
+  },
+  "fits": [
+   "ThinkPad T470",
+   "ThinkPad T480",
+   "ThinkPad A475",
+   "ThinkPad A485"
+  ],
+  "warranty": false,
+  "model": "",
+  "featured": false,
+  "description": "Genuine-quality batterie replacement for ThinkPad T470, ThinkPad T480, ThinkPad A475. Check the Compatible with list, or send us your model or part number on WhatsApp before you buy. Free fitting when you book a repair with us.",
+  "image": "p36.jpg"
+ },
+ {
+  "key": "p37",
+  "name": "HP ProBook 450 G5 Battery 48Wh (RR03XL)",
+  "sku": "RR03XL",
+  "type": "part",
+  "cats": [
+   "batteries"
+  ],
+  "brand": "HP",
+  "cpu": "",
+  "ram": "",
+  "storage": "",
+  "cond": "new",
+  "regular": 5200,
+  "sale": 0,
+  "stock": 4,
+  "sold": 17,
+  "specs": {
+   "Capacity": "48Wh / 11.4V",
+   "Cells": "3-cell Li-ion",
+   "Part number": "RR03XL",
+   "Warranty": "6 months"
+  },
+  "fits": [
+   "ProBook 430 G4",
+   "ProBook 440 G5",
+   "ProBook 450 G5",
+   "ProBook 470 G5"
+  ],
+  "warranty": false,
+  "model": "",
+  "featured": false,
+  "description": "Genuine-quality batterie replacement for ProBook 430 G4, ProBook 440 G5, ProBook 450 G5. Check the Compatible with list, or send us your model or part number on WhatsApp before you buy. Free fitting when you book a repair with us.",
+  "image": "p37.jpg"
+ },
+ {
+  "key": "p38",
+  "name": "MacBook Air 13\" Battery A1466 (A1496)",
+  "sku": "A1496",
+  "type": "part",
+  "cats": [
+   "batteries"
+  ],
+  "brand": "Apple",
+  "cpu": "",
+  "ram": "",
+  "storage": "",
+  "cond": "new",
+  "regular": 7800,
+  "sale": 0,
+  "stock": 2,
+  "sold": 13,
+  "specs": {
+   "Capacity": "54Wh / 7.6V",
+   "Part number": "A1496",
+   "Install": "Free fitting in store",
+   "Warranty": "6 months"
+  },
+  "fits": [
+   "MacBook Air 13\" 2013\u20132017 (A1466)"
+  ],
+  "warranty": false,
+  "model": "",
+  "featured": false,
+  "description": "Genuine-quality batterie replacement for MacBook Air 13\" 2013\u20132017 (A1466). Check the Compatible with list, or send us your model or part number on WhatsApp before you buy. Free fitting when you book a repair with us.",
+  "image": "p38.jpg"
+ },
+ {
+  "key": "p39",
+  "name": "13.3\" FHD IPS 30-Pin Laptop Screen",
+  "sku": "NV133FHM-N52",
+  "type": "part",
+  "cats": [
+   "screens"
+  ],
+  "brand": "BOE",
+  "cpu": "",
+  "ram": "",
+  "storage": "",
+  "cond": "new",
+  "regular": 7500,
+  "sale": 0,
+  "stock": 4,
+  "sold": 14,
+  "specs": {
+   "Size": "13.3\"",
+   "Resolution": "1920\u00d71080",
+   "Panel": "IPS, matte",
+   "Connector": "30-pin eDP",
+   "Part number": "NV133FHM-N52"
+  },
+  "fits": [
+   "HP EliteBook 830 G5",
+   "HP EliteBook 830 G7",
+   "Lenovo ThinkPad X390",
+   "Dell Latitude 7390"
+  ],
+  "warranty": false,
+  "model": "",
+  "featured": false,
+  "description": "Genuine-quality screen replacement for HP EliteBook 830 G5, HP EliteBook 830 G7, Lenovo ThinkPad X390. Check the Compatible with list, or send us your model or part number on WhatsApp before you buy. Free fitting when you book a repair with us.",
+  "image": "p39.jpg"
+ },
+ {
+  "key": "p40",
+  "name": "14\" HD 30-Pin Slim Laptop Screen",
+  "sku": "LP140WHU-TPA1",
+  "type": "part",
+  "cats": [
+   "screens"
+  ],
+  "brand": "LG",
+  "cpu": "",
+  "ram": "",
+  "storage": "",
+  "cond": "new",
+  "regular": 6000,
+  "sale": 5200,
+  "stock": 9,
+  "sold": 31,
+  "specs": {
+   "Size": "14\"",
+   "Resolution": "1366\u00d7768",
+   "Panel": "TN, matte",
+   "Connector": "30-pin eDP",
+   "Part number": "LP140WHU-TPA1"
+  },
+  "fits": [
+   "Dell Latitude 5490 (HD)",
+   "HP ProBook 440 G5",
+   "Lenovo ThinkPad L480",
+   "Lenovo IdeaPad 320-14"
+  ],
+  "warranty": false,
+  "model": "",
+  "featured": false,
+  "description": "Genuine-quality screen replacement for Dell Latitude 5490 (HD), HP ProBook 440 G5, Lenovo ThinkPad L480. Check the Compatible with list, or send us your model or part number on WhatsApp before you buy. Free fitting when you book a repair with us.",
+  "image": "p40.jpg"
+ },
+ {
+  "key": "p41",
+  "name": "HP EliteBook 840 G5 / G6 Keyboard (US, backlit)",
+  "sku": "KB-HP840G5-US",
+  "type": "part",
+  "cats": [
+   "keyboards"
+  ],
+  "brand": "HP",
+  "cpu": "",
+  "ram": "",
+  "storage": "",
+  "cond": "new",
+  "regular": 4200,
+  "sale": 0,
+  "stock": 3,
+  "sold": 12,
+  "specs": {
+   "Layout": "US English",
+   "Backlight": "Yes",
+   "Pointing": "With pointing stick"
+  },
+  "fits": [
+   "EliteBook 840 G5",
+   "EliteBook 840 G6",
+   "EliteBook 745 G5"
+  ],
+  "warranty": false,
+  "model": "",
+  "featured": false,
+  "description": "Genuine-quality keyboard replacement for EliteBook 840 G5, EliteBook 840 G6, EliteBook 745 G5. Check the Compatible with list, or send us your model or part number on WhatsApp before you buy. Free fitting when you book a repair with us.",
+  "image": "p41.jpg"
+ },
+ {
+  "key": "p42",
+  "name": "Lenovo ThinkPad T480 Keyboard (US)",
+  "sku": "KB-LT480-US",
+  "type": "part",
+  "cats": [
+   "keyboards"
+  ],
+  "brand": "Lenovo",
+  "cpu": "",
+  "ram": "",
+  "storage": "",
+  "cond": "new",
+  "regular": 3900,
+  "sale": 0,
+  "stock": 5,
+  "sold": 15,
+  "specs": {
+   "Layout": "US English",
+   "Backlight": "No",
+   "Part number": "01AX569"
+  },
+  "fits": [
+   "ThinkPad T470",
+   "ThinkPad T480",
+   "ThinkPad A475"
+  ],
+  "warranty": false,
+  "model": "",
+  "featured": false,
+  "description": "Genuine-quality keyboard replacement for ThinkPad T470, ThinkPad T480, ThinkPad A475. Check the Compatible with list, or send us your model or part number on WhatsApp before you buy. Free fitting when you book a repair with us.",
+  "image": "p42.jpg"
+ },
+ {
+  "key": "p43",
+  "name": "Kingston A400 480GB 2.5\" SATA SSD",
+  "sku": "SA400S37-480G",
+  "type": "part",
+  "cats": [
+   "storage"
+  ],
+  "brand": "Kingston",
+  "cpu": "",
+  "ram": "",
+  "storage": "",
+  "cond": "new",
+  "regular": 6200,
+  "sale": 5400,
+  "stock": 15,
+  "sold": 49,
+  "specs": {
+   "Capacity": "480GB",
+   "Interface": "SATA III",
+   "Read speed": "Up to 500 MB/s",
+   "Warranty": "12 months"
+  },
+  "fits": [
+   "Any 2.5\" SATA bay"
+  ],
+  "warranty": false,
+  "model": "",
+  "featured": false,
+  "description": "Genuine-quality storage replacement for Any 2.5\" SATA bay. Check the Compatible with list, or send us your model or part number on WhatsApp before you buy. Free fitting when you book a repair with us.",
+  "image": "p43.jpg"
+ },
+ {
+  "key": "p44",
+  "name": "WD Blue SN580 500GB NVMe M.2 SSD",
+  "sku": "WDS500G3B0E",
+  "type": "part",
+  "cats": [
+   "storage"
+  ],
+  "brand": "WD",
+  "cpu": "",
+  "ram": "",
+  "storage": "",
+  "cond": "new",
+  "regular": 7200,
+  "sale": 0,
+  "stock": 10,
+  "sold": 26,
+  "specs": {
+   "Capacity": "500GB",
+   "Interface": "PCIe 4.0 x4 NVMe",
+   "Read speed": "Up to 4,000 MB/s",
+   "Warranty": "12 months"
+  },
+  "fits": [
+   "Any M.2 2280 NVMe slot"
+  ],
+  "warranty": false,
+  "model": "",
+  "featured": false,
+  "description": "Genuine-quality storage replacement for Any M.2 2280 NVMe slot. Check the Compatible with list, or send us your model or part number on WhatsApp before you buy. Free fitting when you book a repair with us.",
+  "image": "p44.jpg"
+ },
+ {
+  "key": "p45",
+  "name": "16GB DDR4 3200MHz Laptop RAM (SODIMM)",
+  "sku": "RAM-16-D4-3200",
+  "type": "part",
+  "cats": [
+   "memory"
+  ],
+  "brand": "Kingston",
+  "cpu": "",
+  "ram": "",
+  "storage": "",
+  "cond": "new",
+  "regular": 6800,
+  "sale": 0,
+  "stock": 7,
+  "sold": 34,
+  "specs": {
+   "Capacity": "16GB",
+   "Speed": "3200MHz",
+   "Type": "DDR4 SODIMM",
+   "Warranty": "12 months"
+  },
+  "fits": [
+   "DDR4 SODIMM laptops"
+  ],
+  "warranty": false,
+  "model": "",
+  "featured": false,
+  "description": "Genuine-quality memory replacement for DDR4 SODIMM laptops. Check the Compatible with list, or send us your model or part number on WhatsApp before you buy. Free fitting when you book a repair with us.",
+  "image": "p45.jpg"
+ },
+ {
+  "key": "p46",
+  "name": "8GB DDR3L 1600MHz Laptop RAM (SODIMM)",
+  "sku": "RAM-8-D3L",
+  "type": "part",
+  "cats": [
+   "memory"
+  ],
+  "brand": "Samsung",
+  "cpu": "",
+  "ram": "",
+  "storage": "",
+  "cond": "new",
+  "regular": 2600,
+  "sale": 0,
+  "stock": 11,
+  "sold": 21,
+  "specs": {
+   "Capacity": "8GB",
+   "Speed": "1600MHz",
+   "Type": "DDR3L SODIMM",
+   "Warranty": "6 months"
+  },
+  "fits": [
+   "Older DDR3L laptops (2013\u20132016)"
+  ],
+  "warranty": false,
+  "model": "",
+  "featured": false,
+  "description": "Genuine-quality memory replacement for Older DDR3L laptops (2013\u20132016). Check the Compatible with list, or send us your model or part number on WhatsApp before you buy. Free fitting when you book a repair with us.",
+  "image": "p46.jpg"
+ },
+ {
+  "key": "p47",
+  "name": "Dell Latitude 5490 CPU Cooling Fan",
+  "sku": "FAN-DL5490",
+  "type": "part",
+  "cats": [
+   "cooling"
+  ],
+  "brand": "Dell",
+  "cpu": "",
+  "ram": "",
+  "storage": "",
+  "cond": "new",
+  "regular": 2400,
+  "sale": 0,
+  "stock": 6,
+  "sold": 11,
+  "specs": {
+   "Type": "CPU fan + heatsink",
+   "Connector": "4-pin",
+   "Warranty": "3 months"
+  },
+  "fits": [
+   "Latitude 5480",
+   "Latitude 5490",
+   "Latitude 5491"
+  ],
+  "warranty": false,
+  "model": "",
+  "featured": false,
+  "description": "Genuine-quality cooling replacement for Latitude 5480, Latitude 5490, Latitude 5491. Check the Compatible with list, or send us your model or part number on WhatsApp before you buy. Free fitting when you book a repair with us.",
+  "image": "p47.jpg"
+ },
+ {
+  "key": "p48",
+  "name": "HP EliteBook 840 G5 Cooling Fan",
+  "sku": "FAN-HP840G5",
+  "type": "part",
+  "cats": [
+   "cooling"
+  ],
+  "brand": "HP",
+  "cpu": "",
+  "ram": "",
+  "storage": "",
+  "cond": "new",
+  "regular": 2600,
+  "sale": 0,
+  "stock": 1,
+  "sold": 8,
+  "specs": {
+   "Type": "CPU fan",
+   "Connector": "4-pin",
+   "Warranty": "3 months"
+  },
+  "fits": [
+   "EliteBook 840 G5",
+   "EliteBook 840 G6"
+  ],
+  "warranty": false,
+  "model": "",
+  "featured": false,
+  "description": "Genuine-quality cooling replacement for EliteBook 840 G5, EliteBook 840 G6. Check the Compatible with list, or send us your model or part number on WhatsApp before you buy. Free fitting when you book a repair with us.",
+  "image": "p48.jpg"
+ },
+ {
+  "key": "p49",
+  "name": "HP 65W Smart Pin Charger (4.5mm blue tip)",
+  "sku": "CH-HP65-BT",
+  "type": "acc",
+  "cats": [
+   "chargers"
+  ],
+  "brand": "HP",
+  "cpu": "",
+  "ram": "",
+  "storage": "",
+  "cond": "new",
+  "regular": 2500,
+  "sale": 0,
+  "stock": 18,
+  "sold": 64,
+  "specs": {
+   "Output": "19.5V 3.33A, 65W",
+   "Tip": "4.5 \u00d7 3.0 mm",
+   "Warranty": "6 months"
+  },
+  "fits": [
+   "HP ProBook 4xx G2\u2013G7",
+   "HP EliteBook 8xx G1\u2013G4",
+   "HP 250 / 255 series"
+  ],
+  "warranty": false,
+  "model": "",
+  "featured": false,
+  "description": "HP 65W Smart Pin Charger (4.5mm blue tip). Output: 19.5V 3.33A, 65W. Tip: 4.5 \u00d7 3.0 mm. Warranty: 6 months.",
+  "image": "p49.jpg"
+ },
+ {
+  "key": "p50",
+  "name": "Lenovo 65W Slim Tip Charger",
+  "sku": "CH-LN65-ST",
+  "type": "acc",
+  "cats": [
+   "chargers"
+  ],
+  "brand": "Lenovo",
+  "cpu": "",
+  "ram": "",
+  "storage": "",
+  "cond": "new",
+  "regular": 2700,
+  "sale": 0,
+  "stock": 12,
+  "sold": 45,
+  "specs": {
+   "Output": "20V 3.25A, 65W",
+   "Tip": "Rectangular slim tip",
+   "Warranty": "6 months"
+  },
+  "fits": [
+   "ThinkPad T440\u2013T480",
+   "ThinkPad L-series",
+   "IdeaPad 3xx/5xx"
+  ],
+  "warranty": false,
+  "model": "",
+  "featured": false,
+  "description": "Lenovo 65W Slim Tip Charger. Output: 20V 3.25A, 65W. Tip: Rectangular slim tip. Warranty: 6 months.",
+  "image": "p50.jpg"
+ },
+ {
+  "key": "p51",
+  "name": "USB-C 7-in-1 Hub (HDMI 4K, 3\u00d7USB, SD, PD 100W)",
+  "sku": "UG-HUB7",
+  "type": "acc",
+  "cats": [
+   "docks-hubs"
+  ],
+  "brand": "Ugreen",
+  "cpu": "",
+  "ram": "",
+  "storage": "",
+  "cond": "new",
+  "regular": 5200,
+  "sale": 4500,
+  "stock": 9,
+  "sold": 23,
+  "specs": {
+   "Ports": "HDMI 4K, 3\u00d7 USB-A, SD, microSD, USB-C PD",
+   "Pass-through": "100W",
+   "Warranty": "12 months"
+  },
+  "fits": [
+   "Any USB-C laptop"
+  ],
+  "warranty": false,
+  "model": "",
+  "featured": false,
+  "description": "USB-C 7-in-1 Hub (HDMI 4K, 3\u00d7USB, SD, PD 100W). Ports: HDMI 4K, 3\u00d7 USB-A, SD, microSD, USB-C PD. Pass-through: 100W. Warranty: 12 months.",
+  "image": "p51.jpg"
+ },
+ {
+  "key": "p52",
+  "name": "Dell WD19S USB-C Docking Station",
+  "sku": "WD19S",
+  "type": "acc",
+  "cats": [
+   "docks-hubs"
+  ],
+  "brand": "Dell",
+  "cpu": "",
+  "ram": "",
+  "storage": "",
+  "cond": "ex-uk-a",
+  "regular": 18500,
+  "sale": 0,
+  "stock": 3,
+  "sold": 7,
+  "specs": {
+   "Ports": "2\u00d7 DP, HDMI, 4\u00d7 USB, Ethernet",
+   "Power": "130W",
+   "Warranty": "12 months"
+  },
+  "fits": [
+   "Any USB-C laptop (best with Dell Latitude)"
+  ],
+  "warranty": false,
+  "model": "",
+  "featured": false,
+  "description": "Dell WD19S USB-C Docking Station. Ports: 2\u00d7 DP, HDMI, 4\u00d7 USB, Ethernet. Power: 130W. Warranty: 12 months.",
+  "image": "p52.jpg"
+ },
+ {
+  "key": "p53",
+  "name": "15.6\" Water-resistant Laptop Backpack",
+  "sku": "BAG-BP156",
+  "type": "acc",
+  "cats": [
+   "bags"
+  ],
+  "brand": "TechHaven",
+  "cpu": "",
+  "ram": "",
+  "storage": "",
+  "cond": "new",
+  "regular": 3500,
+  "sale": 0,
+  "stock": 14,
+  "sold": 39,
+  "specs": {
+   "Fits": "Up to 15.6\"",
+   "Material": "Water-resistant polyester",
+   "Extras": "USB charging port, anti-theft pocket"
+  },
+  "fits": [
+   "Laptops up to 15.6\""
+  ],
+  "warranty": false,
+  "model": "",
+  "featured": false,
+  "description": "15.6\" Water-resistant Laptop Backpack. Fits: Up to 15.6\". Material: Water-resistant polyester. Extras: USB charging port, anti-theft pocket.",
+  "image": "p53.jpg"
+ },
+ {
+  "key": "p54",
+  "name": "14\" Laptop Sleeve (padded)",
+  "sku": "BAG-SL14",
+  "type": "acc",
+  "cats": [
+   "bags"
+  ],
+  "brand": "TechHaven",
+  "cpu": "",
+  "ram": "",
+  "storage": "",
+  "cond": "new",
+  "regular": 1500,
+  "sale": 0,
+  "stock": 20,
+  "sold": 28,
+  "specs": {
+   "Fits": "Up to 14\"",
+   "Material": "Neoprene, padded"
+  },
+  "fits": [
+   "Laptops up to 14\""
+  ],
+  "warranty": false,
+  "model": "",
+  "featured": false,
+  "description": "14\" Laptop Sleeve (padded). Fits: Up to 14\". Material: Neoprene, padded.",
+  "image": "p54.jpg"
+ },
+ {
+  "key": "p55",
+  "name": "Logitech H390 USB Headset with Mic",
+  "sku": "LG-H390",
+  "type": "acc",
+  "cats": [
+   "audio"
+  ],
+  "brand": "Logitech",
+  "cpu": "",
+  "ram": "",
+  "storage": "",
+  "cond": "new",
+  "regular": 4200,
+  "sale": 0,
+  "stock": 8,
+  "sold": 19,
+  "specs": {
+   "Connection": "USB-A",
+   "Mic": "Noise-cancelling boom",
+   "Warranty": "12 months"
+  },
+  "fits": [
+   "Any USB laptop or PC"
+  ],
+  "warranty": false,
+  "model": "",
+  "featured": false,
+  "description": "Logitech H390 USB Headset with Mic. Connection: USB-A. Mic: Noise-cancelling boom. Warranty: 12 months.",
+  "image": "p55.jpg"
+ },
+ {
+  "key": "p56",
+  "name": "Logitech MX Anywhere 3S Wireless Mouse",
+  "sku": "LG-MXA3S",
+  "type": "acc",
+  "cats": [
+   "mice"
+  ],
+  "brand": "Logitech",
+  "cpu": "",
+  "ram": "",
+  "storage": "",
+  "cond": "new",
+  "regular": 9800,
+  "sale": 0,
+  "stock": 4,
+  "sold": 9,
+  "specs": {
+   "Connection": "Bluetooth + Logi Bolt",
+   "Battery": "Rechargeable, 70 days",
+   "Warranty": "12 months"
+  },
+  "fits": [
+   "Windows, macOS, Linux"
+  ],
+  "warranty": false,
+  "model": "",
+  "featured": false,
+  "description": "Logitech MX Anywhere 3S Wireless Mouse. Connection: Bluetooth + Logi Bolt. Battery: Rechargeable, 70 days. Warranty: 12 months.",
+  "image": "p56.jpg"
+ },
+ {
+  "key": "p57",
+  "name": "Laptop Cooling Pad (5 fans, adjustable)",
+  "sku": "ACC-COOL5",
+  "type": "acc",
+  "cats": [
+   "cooling-accessories"
+  ],
+  "brand": "TechHaven",
+  "cpu": "",
+  "ram": "",
+  "storage": "",
+  "cond": "new",
+  "regular": 3200,
+  "sale": 2800,
+  "stock": 10,
+  "sold": 24,
+  "specs": {
+   "Fans": "5, LED",
+   "Power": "USB",
+   "Angles": "6 heights"
+  },
+  "fits": [
+   "Laptops up to 17\""
+  ],
+  "warranty": false,
+  "model": "",
+  "featured": false,
+  "description": "Laptop Cooling Pad (5 fans, adjustable). Fans: 5, LED. Power: USB. Angles: 6 heights.",
+  "image": "p57.jpg"
+ }
+]

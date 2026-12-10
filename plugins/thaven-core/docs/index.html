@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>THAVEN Documentation</title>
+<style>
+:root{--p:#1E6FE0;--b:#1F2A3A;--ink:#1a2230;--mut:#5d6878;--line:#e3e7ed;--soft:#f5f7fa}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.6 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:#fff}
+header{background:var(--b);color:#fff;padding:36px 24px}
+header .in,main,nav .in{max-width:1080px;margin:0 auto}
+header h1{margin:0;font:700 clamp(30px,4vw,42px)/1.1 "Roboto Condensed",Inter,sans-serif}
+header p{margin:10px 0 0;color:#d5dbe4;max-width:720px}
+nav{position:sticky;top:0;background:#fff;border-bottom:1px solid var(--line);z-index:5}
+nav .in{display:flex;gap:4px;overflow-x:auto;padding:8px 24px}
+nav a{flex:none;padding:6px 10px;border-radius:6px;color:var(--ink);text-decoration:none;font-size:14px}
+nav a:hover{background:var(--soft)}
+main{padding:12px 24px 60px}
+h2{font:600 28px/1.15 "Roboto Condensed",Inter,sans-serif;margin:44px 0 10px;padding-top:8px;border-top:1px solid var(--line)}
+h3{margin:24px 0 6px;font-size:18px}
+a{color:var(--p)}
+code{background:var(--soft);padding:1px 6px;border-radius:4px;font-size:.92em;overflow-wrap:anywhere}
+pre{background:#0f1720;color:#e6edf3;padding:14px;border-radius:8px;overflow-x:auto;font-size:13.5px}
+pre code{background:none;padding:0;color:inherit}
+table{width:100%;border-collapse:collapse;font-size:14.5px;margin:10px 0}
+th,td{border-bottom:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}
+th{background:var(--soft);font-weight:600}
+.scroll{overflow-x:auto}
+.tip{background:#eef5ff;border-left:4px solid var(--p);padding:10px 14px;border-radius:0 8px 8px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.card{border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+.card b{display:block;margin-bottom:4px}
+footer{border-top:1px solid var(--line);color:var(--mut);padding:20px 24px;text-align:center;font-size:14px}
+ol li,ul li{margin:4px 0}
+</style>
+</head>
+<body>
+<header><div class="in">
+	<h1>THAVEN documentation</h1>
+	<p>The WooCommerce template for electronics stores (laptops, spare parts, accessories and repairs) by <a href="https://ascensiondynamics.co/" style="color:#fff">Ascension Dynamics</a>. Version 1.0.0.</p>
+</div></header>
+<nav aria-label="Sections"><div class="in">
+	<a href="#start">Getting started</a><a href="#setup">Setup wizard</a><a href="#look">Look & feel</a><a href="#products">Products</a><a href="#selling">Selling</a><a href="#repairs">Repairs</a><a href="#elementor">Elementor</a><a href="#shortcodes">Shortcodes</a><a href="#dev">Developers</a><a href="#faq">Troubleshooting</a>
+</div></nav>
+<main>
+
+<h2 id="start">Getting started</h2>
+<div class="grid">
+	<div class="card"><b>THAVEN theme</b>Header with model and part-number search, footer, shop and product layouts, colours and logo. Elementor compatible.</div>
+	<div class="card"><b>THAVEN Core plugin</b>Store features: specs, condition grades, compatibility, WhatsApp, compare, wishlist, warranty, delivery countdown, order tracking, repairs, dashboard, Elementor widgets, Help Center.</div>
+	<div class="card"><b>Requires</b>WordPress 6.6+, PHP 7.4+, WooCommerce 8.0+. Optional: Elementor or Elementor Pro.</div>
+</div>
+<h3>Install</h3>
+<ol>
+	<li>Install and activate <strong>WooCommerce</strong>.</li>
+	<li>Appearance › Themes › Add New › Upload Theme › <code>thaven.zip</code> › Activate.</li>
+	<li>Plugins › Add New › Upload Plugin › <code>thaven-core.zip</code> › Activate. The setup wizard opens.</li>
+	<li>Optional: install <strong>Elementor</strong> from Plugins › Add New.</li>
+	<li>Settings › Permalinks: choose <em>Post name</em> and save.</li>
+</ol>
+<p class="tip">Inside WordPress, <strong>THAVEN › Help</strong> has short step-by-step guides for every screen, and the <strong>Help</strong> tab at the top right of THAVEN screens shows tips for that screen.</p>
+
+<h2 id="setup">Setup wizard and demo content</h2>
+<p><strong>THAVEN › Setup wizard</strong> walks through six steps and can be run again at any time:</p>
+<ol>
+	<li><b>Store details</b>: name, address, country, WhatsApp number.</li>
+	<li><b>Currency & tax</b>: KES, UGX, TZS, RWF, NGN, GHS, ZAR, USD, GBP or EUR; whether prices include VAT.</li>
+	<li><b>Payments</b>: shows enabled methods, turns on Cash on pickup or Bank transfer, links to M-Pesa, card and PayPal plugins. Makes the phone field required at checkout.</li>
+	<li><b>Delivery zones</b>: creates or updates WooCommerce shipping zones: Same-day (your city/county), Countrywide courier and Pickup in store, with your fees and the same-day cut-off.</li>
+	<li><b>Demo content</b>: imports the TechHaven sample store.</li>
+	<li><b>Done</b>: next steps, and an option to launch the store (turn off WooCommerce "Coming soon").</li>
+</ol>
+<h3>Demo content</h3>
+<p><strong>THAVEN › Demo content</strong> imports 57 products (26 laptops, 20 spare parts, 11 accessories) with pictures, specifications, condition grades and compatible models; the Laptops, Spare Parts and Accessories categories; the Brand, Processor, RAM and Storage attributes; Home, Repair Services, Deals, Compare, Wishlist and Help & FAQ pages; the main and footer menus; and three sample repair jobs. With Elementor active, the Home page is built with THAVEN widgets. <em>Remove demo content</em> deletes only what the importer created.</p>
+
+<h2 id="look">Look & feel</h2>
+<p><strong>Appearance › Customize › THAVEN Theme Options</strong> (live preview):</p>
+<div class="scroll"><table>
+	<tr><th>Section</th><th>Options</th></tr>
+	<tr><td>Colours</td><td>Style preset (TechHaven Light, Midnight Tech, Retail Red, Teal Market) and individual colours: primary, header band, WhatsApp, accent. A colour you pick overrides the preset; clear it to return to the preset.</td></tr>
+	<tr><td>Header</td><td>Top bar message, account/cart/WhatsApp icons, sticky header. Logo: <em>Site Identity</em>.</td></tr>
+	<tr><td>Footer</td><td>Trust badges strip, about text, address, opening hours, copyright line (<code>{year}</code>, <code>{site}</code>). Footer columns can be replaced with widgets (Footer column 1–3).</td></tr>
+	<tr><td>Layout & fonts</td><td>Content width, products per row, filters sidebar on shop pages, Google Fonts on/off.</td></tr>
+</table></div>
+<p>Menus: <em>Main menu</em> (under the search bar), <em>Footer menu</em>, <em>Top bar links</em>. Page template <strong>THAVEN Full Width</strong> removes the content container for home pages and Elementor designs.</p>
+
+<h2 id="products">Products</h2>
+<h3>The THAVEN product tab</h3>
+<div class="scroll"><table>
+	<tr><th>Field</th><th>What it does</th></tr>
+	<tr><td>Condition grade</td><td>New, Ex-UK Grade A, Ex-UK Grade B or Refurbished. Badge on cards, explanation on the product page, Condition filter. Add grades with the <code>thaven_conditions</code> filter.</td></tr>
+	<tr><td>Model</td><td>For laptops, e.g. <code>Latitude 5490</code>. The product page lists spare parts whose "Compatible with" contains it. Also enables the Compare tick box.</td></tr>
+	<tr><td>Offer extended warranty</td><td>Shows +6 / +12 month options priced in THAVEN › Settings › Warranty.</td></tr>
+	<tr><td>Specifications</td><td><code>Label: value</code> per line. Specifications tab and Compare table.</td></tr>
+	<tr><td>Compatible with</td><td>One model per line for parts. Searching a model finds the part.</td></tr>
+</table></div>
+<p>Set the <strong>SKU</strong> (part number, searchable) and turn on <strong>Manage stock</strong> for "Only 2 left" and "Out of stock" badges (threshold in Settings).</p>
+<h3>Filters</h3>
+<p>The shop sidebar and the filter bar use the product attributes <code>pa_brand</code>, <code>pa_processor</code>, <code>pa_ram</code>, <code>pa_storage</code> and the condition grade. Query arguments: <code>th_brand</code>, <code>th_cpu</code>, <code>th_ram</code>, <code>th_storage</code>, <code>th_cond</code> (comma-separated slugs) and WooCommerce's <code>max_price</code>. Example: <code>/product-category/laptops/?th_brand=hp,dell&amp;th_ram=16gb</code>. Options list only values present in the current category, with counts.</p>
+<h3>Search</h3>
+<p>Product searches also match SKUs, compatible models and spec values. The header search shows live suggestions after two characters (REST: <code>GET /wp-json/thaven/v1/suggest?q=</code>).</p>
+
+<h2 id="selling">Selling</h2>
+<h3>WhatsApp</h3>
+<p>THAVEN › Settings › WhatsApp: number (international format), buttons on products, floating button, message greeting (<code>{store}</code>). Clicks are counted and shown on the dashboard.</p>
+<h3>Payments</h3>
+<p>THAVEN works with any WooCommerce gateway. Recommended: an M-Pesa STK Push (Safaricom Daraja) gateway, WooPayments or Stripe for cards, PayPal Payments for international buyers, and Cash on delivery renamed "Cash on pickup".</p>
+<h3>Delivery estimate</h3>
+<p>Settings › Delivery estimate: cut-off time, area and countrywide delivery time. Before the cut-off (Mon–Sat) product pages show "Order within 2h 10m for same-day delivery in Nairobi"; after it, next-day.</p>
+<h3>Order tracking</h3>
+<p>Two extra order statuses, <strong>Packed</strong> and <strong>Out for delivery</strong> (counted as paid). A <em>Delivery rider</em> box on the order screen. Changing to these statuses adds a customer note (emailed). Customers see a timeline (Placed → Paid → Packed → Out for delivery → Delivered) on the thank-you page and in My account.</p>
+<h3>Compare and wishlist</h3>
+<p>Compare (cookie <code>thaven_compare</code>, up to 4 by default) with a sticky bar and a page containing <code>[thaven_compare]</code>. Wishlist in user meta for customers (My account › Wishlist) and a cookie for guests, merged on sign-in.</p>
+<h3>Dashboard</h3>
+<p>THAVEN › Dashboard: sales today vs yesterday, orders to fulfil, low stock, open repairs, 14-day sales chart, payment methods this month, recent orders and WhatsApp enquiries.</p>
+
+<h2 id="repairs">Repairs</h2>
+<ol>
+	<li>Customers book on a page with <code>[thaven_repair_form]</code> (device, brand, model, fault, drop-off or pickup, date, contact).</li>
+	<li>If a diagnosis deposit is set, a hidden virtual product is added to the cart and paid at checkout. Paying the order marks the deposit paid on the job.</li>
+	<li>Staff get an email; jobs appear in THAVEN › Repair jobs and on the Repair board (Received → Diagnosing → Repairing → Ready for collection → Collected).</li>
+	<li>Setting a quote emails the customer, who approves it in My account › Repairs. "Ready for collection" emails the customer.</li>
+</ol>
+
+<h2 id="elementor">Elementor</h2>
+<p>The <strong>THAVEN</strong> category in the Elementor panel has one widget per shortcode: Hero, Category Tiles, Spec Filter Bar, Products, Trust Badges, Brands, Repair Services, Repair Booking Form, Compare, Wishlist, Help & FAQ, WhatsApp Button and Product Search. Widget output equals the shortcode output.</p>
+<ul>
+	<li>Elementor Pro Theme Builder: header, footer, single and archive locations are registered; your templates replace THAVEN's automatically.</li>
+	<li>On theme activation THAVEN tells Elementor to use the theme's colours and fonts, and enables Elementor for pages, posts and products.</li>
+	<li>Elementor's boxed width follows the THAVEN content width.</li>
+</ul>
+
+<h2 id="shortcodes">Shortcode reference</h2>
+<div class="scroll"><table>
+	<tr><th>Shortcode</th><th>Attributes</th></tr>
+	<tr><td><code>[thaven_hero]</code></td><td>title, subtitle, button_text, button_url, button2_text, button2_url, whatsapp (button text, empty hides), image (ID or URL)</td></tr>
+	<tr><td><code>[thaven_category_tiles]</code></td><td>categories (slugs, comma separated; empty = top level), columns</td></tr>
+	<tr><td><code>[thaven_filter_bar]</code></td><td>category (default laptops), fields (th_brand,th_cpu,th_ram,th_storage,th_cond), button</td></tr>
+	<tr><td><code>[thaven_products]</code></td><td>type (featured, sale, best_selling, top_rated, recent, category, ids), category, ids, limit, columns, title, link_text, link_url</td></tr>
+	<tr><td><code>[thaven_trust]</code></td><td>items: <code>Text|icon;Text|icon</code> (icons: phone, truck, shield, check, wrench, card, clock, pin)</td></tr>
+	<tr><td><code>[thaven_brands]</code></td><td>category, title, limit</td></tr>
+	<tr><td><code>[thaven_repair_cta]</code></td><td>title, services (<code>Title|text;…</code>), button, url</td></tr>
+	<tr><td><code>[thaven_repair_form]</code></td><td>none</td></tr>
+	<tr><td><code>[thaven_compare]</code>, <code>[thaven_wishlist]</code></td><td>none</td></tr>
+	<tr><td><code>[thaven_help]</code></td><td>search (yes/no), title</td></tr>
+	<tr><td><code>[thaven_whatsapp]</code></td><td>text, message</td></tr>
+	<tr><td><code>[thaven_search]</code></td><td>placeholder</td></tr>
+	<tr><td><code>[thaven_shop_filters]</code></td><td>none (filter panel for the current category)</td></tr>
+</table></div>
+
+<h2 id="dev">Developers</h2>
+<h3>Template overrides</h3>
+<p>Copy any file from <code>thaven-core/templates/</code> to <code>your-theme/thaven-core/</code>: <code>order-tracking.php</code>, <code>account-repairs.php</code>, <code>repair-form.php</code>. WooCommerce templates are not overridden by the theme; it uses hooks and CSS, so WooCommerce updates are safe.</p>
+<h3>Filters</h3>
+<div class="scroll"><table>
+	<tr><th>Hook</th><th>Use</th></tr>
+	<tr><td><code>thaven_conditions</code></td><td>Condition grades (slug => label, badge, class, description).</td></tr>
+	<tr><td><code>thaven_shop_filters</code></td><td>Shop filters (query arg => label, attribute taxonomy).</td></tr>
+	<tr><td><code>thaven_price_steps</code></td><td>"Max price" steps in the filter panel.</td></tr>
+	<tr><td><code>thaven_product_specs</code></td><td>Specifications shown for a product.</td></tr>
+	<tr><td><code>thaven_show_compare</code></td><td>Whether a card shows the Compare tick box.</td></tr>
+	<tr><td><code>thaven_whatsapp_product_message</code></td><td>Pre-filled WhatsApp message for a product.</td></tr>
+	<tr><td><code>thaven_warranty_fee</code></td><td>Extended-warranty price.</td></tr>
+	<tr><td><code>thaven_repair_faults</code></td><td>Faults in the booking form.</td></tr>
+	<tr><td><code>thaven_help_articles</code></td><td>Help Center (context <code>admin</code>) and customer FAQ (context <code>faq</code>) articles.</td></tr>
+	<tr><td><code>thaven_elementor_widgets</code></td><td>Elementor widget classes.</td></tr>
+	<tr><td><code>thaven_core_colors</code></td><td>Colours used when another theme is active.</td></tr>
+	<tr><td><code>thaven_presets</code> (theme)</td><td>Customizer style presets.</td></tr>
+</table></div>
+<h3>Actions</h3>
+<p><code>thaven_repair_created( $id, $data )</code>, <code>thaven_repair_status_changed( $id, $new, $old )</code>.</p>
+<h3>Data</h3>
+<p>Product meta: <code>_th_condition</code>, <code>_th_model</code>, <code>_th_specs</code> (array), <code>_th_fits</code> (array), <code>_th_warranty</code>, <code>_th_search</code>, <code>_th_wa_clicks</code>. Repairs: post type <code>thaven_repair</code> with <code>_th_r_*</code> meta. Options: <code>thaven_settings</code>, <code>thaven_wa_stats</code>, <code>thaven_zones</code>. Order statuses: <code>wc-packed</code>, <code>wc-out-for-delivery</code>. HPOS compatible.</p>
+<h3>REST API (namespace <code>thaven/v1</code>)</h3>
+<pre><code>GET  /suggest?q=5490        live search suggestions
+POST /wishlist  {"id": 12}  toggle wishlist
+POST /compare   {"id": 12}  toggle compare  ({"clear": true} to empty)
+POST /wa-click  {"id": 12}  count a WhatsApp click</code></pre>
+
+<h2 id="faq">Troubleshooting</h2>
+<ul>
+	<li><b>My account › Repairs or Wishlist is "Page not found"</b>: Settings › Permalinks › Save.</li>
+	<li><b>Store pages say "Coming soon"</b>: WooCommerce › Settings › Site visibility › Live (or tick "Launch the store" in the setup wizard).</li>
+	<li><b>Filters show no options</b>: add the Brand/Processor/RAM/Storage attributes to products.</li>
+	<li><b>Compare or wishlist does not stick</b>: exclude the <code>thaven_compare</code> and <code>thaven_wishlist</code> cookies from page caching.</li>
+	<li><b>WhatsApp buttons missing</b>: set the number in THAVEN › Settings.</li>
+</ul>
+<p>Support: <a href="https://ascensiondynamics.co/">ascensiondynamics.co</a></p>
+</main>
+<footer>THAVEN © 2026 Ascension Dynamics · GPL-2.0-or-later</footer>
+</body>
+</html>

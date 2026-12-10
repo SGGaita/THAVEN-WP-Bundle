@@ -1,0 +1,299 @@
+/**
+ * THAVEN Core storefront script: live search suggestions, wishlist and compare toggles,
+ * WhatsApp click counts, shop filter auto-submit and the Help & FAQ search.
+ * Plain JavaScript, no dependencies.
+ */
+( function () {
+	'use strict';
+
+	var cfg = window.thavenCore || { rest: '/wp-json/thaven/v1/', nonce: '', i18n: {} };
+	var t = cfg.i18n || {};
+
+	function api( path, opts ) {
+		opts = opts || {};
+		var init = {
+			method: opts.method || 'GET',
+			credentials: 'same-origin',
+			headers: { 'X-WP-Nonce': cfg.nonce }
+		};
+		if ( opts.body ) {
+			init.headers[ 'Content-Type' ] = 'application/json';
+			init.body = JSON.stringify( opts.body );
+		}
+		return fetch( cfg.rest + path, init ).then( function ( r ) {
+			if ( ! r.ok ) {
+				throw new Error( 'HTTP ' + r.status );
+			}
+			return r.json();
+		} );
+	}
+
+	function esc( s ) {
+		return String( s == null ? '' : s ).replace( /[&<>"']/g, function ( c ) {
+			return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ c ];
+		} );
+	}
+
+	/* Toast ------------------------------------------------------------- */
+	var toastEl, toastTimer;
+	function toast( msg ) {
+		if ( ! toastEl ) {
+			toastEl = document.createElement( 'div' );
+			toastEl.className = 'th-toast';
+			toastEl.setAttribute( 'role', 'status' );
+			toastEl.setAttribute( 'aria-live', 'polite' );
+			document.body.appendChild( toastEl );
+		}
+		toastEl.textContent = msg;
+		toastEl.classList.add( 'is-on' );
+		clearTimeout( toastTimer );
+		toastTimer = setTimeout( function () {
+			toastEl.classList.remove( 'is-on' );
+		}, 2600 );
+	}
+
+	/* Live search -------------------------------------------------------- */
+	function initSearch( form ) {
+		var input = form.querySelector( 'input[type="search"]' );
+		var box = form.querySelector( '[data-th-suggest]' );
+		if ( ! input || ! box ) {
+			return;
+		}
+		var timer, last = '', active = -1;
+		input.setAttribute( 'role', 'combobox' );
+		input.setAttribute( 'aria-autocomplete', 'list' );
+		input.setAttribute( 'aria-expanded', 'false' );
+
+		function close() {
+			box.hidden = true;
+			box.innerHTML = '';
+			active = -1;
+			input.setAttribute( 'aria-expanded', 'false' );
+		}
+		function render( items, q ) {
+			if ( ! items.length ) {
+				box.innerHTML = '<div class="th-suggest__none">' + esc( t.noResults ) + '</div>';
+			} else {
+				box.innerHTML = items.map( function ( it ) {
+					return '<a href="' + esc( it.url ) + '" role="option"><img src="' + esc( it.image ) + '" alt="" loading="lazy"><span>' + esc( it.name ) +
+						( it.fits ? ' <span class="th-suggest__fits">· ' + esc( t.fits ) + ' ' + esc( it.fits ) + '</span>' : '' ) +
+						'</span><span class="th-suggest__price">' + esc( it.price ) + '</span></a>';
+				} ).join( '' );
+			}
+			box.hidden = false;
+			input.setAttribute( 'aria-expanded', 'true' );
+		}
+		input.addEventListener( 'input', function () {
+			var q = input.value.trim();
+			clearTimeout( timer );
+			if ( q.length < 2 ) {
+				close();
+				return;
+			}
+			timer = setTimeout( function () {
+				last = q;
+				api( 'suggest?q=' + encodeURIComponent( q ) ).then( function ( res ) {
+					if ( q === last ) {
+						render( res.items || [], q );
+					}
+				} ).catch( close );
+			}, 180 );
+		} );
+		input.addEventListener( 'keydown', function ( e ) {
+			var links = box.querySelectorAll( 'a' );
+			if ( e.key === 'Escape' ) {
+				close();
+			} else if ( ( e.key === 'ArrowDown' || e.key === 'ArrowUp' ) && links.length ) {
+				e.preventDefault();
+				active = ( active + ( e.key === 'ArrowDown' ? 1 : -1 ) + links.length ) % links.length;
+				links.forEach( function ( a, i ) {
+					a.classList.toggle( 'is-active', i === active );
+				} );
+				links[ active ].focus();
+			}
+		} );
+		box.addEventListener( 'keydown', function ( e ) {
+			if ( e.key === 'Escape' ) {
+				close();
+				input.focus();
+			}
+		} );
+		document.addEventListener( 'click', function ( e ) {
+			if ( ! form.contains( e.target ) ) {
+				close();
+			}
+		} );
+	}
+
+	/* Wishlist -------------------------------------------------------------- */
+	function setWish( id, on ) {
+		document.querySelectorAll( '[data-th-wish="' + id + '"]' ).forEach( function ( b ) {
+			b.setAttribute( 'aria-pressed', on ? 'true' : 'false' );
+			var l = b.querySelector( '[data-th-wish-label]' );
+			if ( l ) {
+				l.textContent = on ? ( t.savedLabel || 'Saved' ) : ( t.saveLabel || 'Save' );
+			}
+		} );
+	}
+
+	/* Compare --------------------------------------------------------------- */
+	function setCompare( ids ) {
+		document.querySelectorAll( '[data-th-compare]' ).forEach( function ( el ) {
+			var on = ids.indexOf( parseInt( el.getAttribute( 'data-th-compare' ), 10 ) ) > -1;
+			if ( el.tagName === 'INPUT' ) {
+				el.checked = on;
+			} else if ( ! el.hasAttribute( 'data-th-compare-remove' ) ) {
+				el.setAttribute( 'aria-pressed', on ? 'true' : 'false' );
+			}
+		} );
+		document.body.classList.toggle( 'th-has-compare', ids.length > 0 );
+	}
+	function compareRequest( body ) {
+		return api( 'compare', { method: 'POST', body: body } ).then( function ( res ) {
+			var bar = document.querySelector( '[data-th-compare-bar]' );
+			if ( bar ) {
+				bar.innerHTML = res.bar || '';
+			}
+			setCompare( res.ids || [] );
+			if ( res.full ) {
+				toast( ( t.compareFull || '' ).replace( '%d', cfg.compareMax ) );
+			}
+			if ( document.querySelector( '[data-th-compare-page]' ) && ( body.clear || ! res.added ) ) {
+				window.location.reload();
+			}
+			return res;
+		} );
+	}
+
+	/* Delegated clicks -------------------------------------------------------- */
+	document.addEventListener( 'click', function ( e ) {
+		var wish = e.target.closest( '[data-th-wish]' );
+		if ( wish ) {
+			e.preventDefault();
+			var id = parseInt( wish.getAttribute( 'data-th-wish' ), 10 );
+			api( 'wishlist', { method: 'POST', body: { id: id } } ).then( function ( res ) {
+				setWish( id, res.added );
+				toast( res.added ? t.saved : t.removed );
+				var list = document.querySelector( '[data-th-wishlist]' );
+				if ( list && ! res.added ) {
+					var li = wish.closest( 'li.product' );
+					if ( li ) {
+						li.remove();
+					}
+				}
+			} ).catch( function () {
+				toast( t.error );
+			} );
+			return;
+		}
+		var cmp = e.target.closest( 'button[data-th-compare]' );
+		if ( cmp ) {
+			e.preventDefault();
+			compareRequest( { id: parseInt( cmp.getAttribute( 'data-th-compare' ), 10 ) } );
+			return;
+		}
+		if ( e.target.closest( '[data-th-compare-clear]' ) ) {
+			e.preventDefault();
+			compareRequest( { clear: true } );
+			return;
+		}
+		var wa = e.target.closest( '[data-th-wa]' );
+		if ( wa ) {
+			var pid = parseInt( wa.getAttribute( 'data-th-wa' ), 10 ) || 0;
+			try {
+				var data = JSON.stringify( { id: pid } );
+				if ( navigator.sendBeacon ) {
+					navigator.sendBeacon( cfg.rest + 'wa-click?_wpnonce=' + encodeURIComponent( cfg.nonce ), new Blob( [ data ], { type: 'application/json' } ) );
+				} else {
+					api( 'wa-click', { method: 'POST', body: { id: pid } } );
+				}
+			} catch ( err ) {}
+		}
+	} );
+
+	document.addEventListener( 'change', function ( e ) {
+		var box = e.target.closest( 'input[data-th-compare]' );
+		if ( box ) {
+			compareRequest( { id: parseInt( box.getAttribute( 'data-th-compare' ), 10 ) } );
+		}
+		var f = e.target.closest( '[data-th-filters]' );
+		if ( f && window.matchMedia( '(min-width: 900px)' ).matches ) {
+			submitFilters( f );
+		}
+	} );
+
+	/* Shop filters: turn arrays into comma lists for short, shareable URLs. */
+	function submitFilters( form ) {
+		var url = new URL( form.action, window.location.href );
+		var data = new FormData( form );
+		var multi = {};
+		data.forEach( function ( v, k ) {
+			if ( k.slice( -2 ) === '[]' ) {
+				var key = k.slice( 0, -2 );
+				( multi[ key ] = multi[ key ] || [] ).push( v );
+			} else if ( v !== '' ) {
+				url.searchParams.set( k, v );
+			}
+		} );
+		Object.keys( multi ).forEach( function ( k ) {
+			url.searchParams.set( k, multi[ k ].join( ',' ) );
+		} );
+		window.location.href = url.toString();
+	}
+	document.addEventListener( 'submit', function ( e ) {
+		var f = e.target.closest( '[data-th-filters]' );
+		if ( f ) {
+			e.preventDefault();
+			submitFilters( f );
+		}
+	} );
+
+	/* Help & FAQ search ---------------------------------------------------------- */
+	function initFaq( root ) {
+		var input = root.querySelector( '[data-th-faq-search]' );
+		if ( ! input ) {
+			return;
+		}
+		input.addEventListener( 'input', function () {
+			var q = input.value.trim().toLowerCase();
+			var shown = 0;
+			root.querySelectorAll( '.th-faq__item' ).forEach( function ( d ) {
+				var hit = ! q || d.getAttribute( 'data-search' ).indexOf( q ) > -1;
+				d.hidden = ! hit;
+				if ( hit ) {
+					shown++;
+				}
+				if ( q && hit ) {
+					d.open = true;
+				}
+			} );
+			root.querySelectorAll( '[data-th-faq-group]' ).forEach( function ( g ) {
+				g.hidden = ! g.querySelector( '.th-faq__item:not([hidden])' );
+			} );
+			var empty = root.querySelector( '[data-th-faq-empty]' );
+			if ( empty ) {
+				empty.hidden = shown > 0;
+			}
+		} );
+	}
+
+	function boot() {
+		document.querySelectorAll( '[data-th-search]' ).forEach( initSearch );
+		document.querySelectorAll( '[data-th-faq]' ).forEach( initFaq );
+		if ( document.querySelector( '.th-compare-bar__in' ) ) {
+			document.body.classList.add( 'th-has-compare' );
+		}
+		if ( location.hash && location.hash.indexOf( '#th-faq-' ) === 0 ) {
+			var d = document.querySelector( location.hash );
+			if ( d && d.tagName === 'DETAILS' ) {
+				d.open = true;
+			}
+		}
+	}
+	if ( document.readyState === 'loading' ) {
+		document.addEventListener( 'DOMContentLoaded', boot );
+	} else {
+		boot();
+	}
+	window.thavenToast = toast;
+}() );
