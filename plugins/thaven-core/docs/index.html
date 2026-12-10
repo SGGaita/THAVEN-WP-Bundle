@@ -123,8 +123,17 @@ ol li,ul li{margin:4px 0}
 	<li>Setting a quote emails the customer, who approves it in My account › Repairs. "Ready for collection" emails the customer.</li>
 </ol>
 
+<h2 id="hero">Hero slides</h2>
+<p><strong>THAVEN › Hero slides</strong> edits the banner at the top of the home page. One slide is a still banner; more become a slideshow (swipe, arrows, dots, pause; autoplay pauses on hover, focus and touch and is off for reduced-motion users).</p>
+<ul>
+	<li>Height: Compact 340px, Medium 440px, Tall 560px, Full screen (viewport minus header), or Custom (240–1000px); separate phone height (empty = fit content).</li>
+	<li>Per slide: layout (picture right, or picture as background with a darkened text side), label, title, text, offer line, two buttons, WhatsApp button, picture, background colour, show/hide.</li>
+	<li>Links accept a URL, a path, or <code>{cat:slug}</code>.</li>
+	<li>Stored in the <code>thaven_hero</code> option; read with <code>Thaven_Hero::get()</code>, print with <code>Thaven_Hero::render()</code>.</li>
+</ul>
+
 <h2 id="elementor">Elementor</h2>
-<p>The <strong>THAVEN</strong> category in the Elementor panel has one widget per shortcode: Hero, Category Tiles, Spec Filter Bar, Products, Trust Badges, Brands, Repair Services, Repair Booking Form, Compare, Wishlist, Help & FAQ, WhatsApp Button and Product Search. Widget output equals the shortcode output.</p>
+<p>The <strong>THAVEN</strong> category in the Elementor panel has one widget per shortcode: Hero, Category Tiles, Category Grid, Product Tabs, Category Rows, Spec Filter Bar, Products, Trust Badges, Brands, Repair Services, Repair Booking Form, Compare, Wishlist, Help & FAQ, WhatsApp Button and Product Search. Widget output equals the shortcode output. The Hero widget shows the slides from THAVEN › Hero slides unless its <em>Content</em> is set to <em>Single banner</em>.</p>
 <ul>
 	<li>Elementor Pro Theme Builder: header, footer, single and archive locations are registered; your templates replace THAVEN's automatically.</li>
 	<li>On theme activation THAVEN tells Elementor to use the theme's colours and fonts, and enables Elementor for pages, posts and products.</li>
@@ -134,7 +143,10 @@ ol li,ul li{margin:4px 0}
 <h2 id="shortcodes">Shortcode reference</h2>
 <div class="scroll"><table>
 	<tr><th>Shortcode</th><th>Attributes</th></tr>
-	<tr><td><code>[thaven_hero]</code></td><td>title, subtitle, button_text, button_url, button2_text, button2_url, whatsapp (button text, empty hides), image (ID or URL)</td></tr>
+	<tr><td><code>[thaven_hero]</code></td><td>No attributes: the slides from THAVEN › Hero slides. <code>source="single"</code> or a <code>title</code> shows one banner instead: title, subtitle, button_text, button_url, button2_text, button2_url, whatsapp (button text, empty hides), image (ID or URL)</td></tr>
+	<tr><td><code>[thaven_category_grid]</code></td><td>categories (slugs; empty = busiest sub-categories), limit, columns, title, link_text, link_url</td></tr>
+	<tr><td><code>[thaven_product_tabs]</code></td><td>categories (one tab each, up to 6 when empty), type (best_selling, recent, sale), limit, columns, title</td></tr>
+	<tr><td><code>[thaven_category_rows]</code></td><td>categories (one row each), type, limit, columns</td></tr>
 	<tr><td><code>[thaven_category_tiles]</code></td><td>categories (slugs, comma separated; empty = top level), columns</td></tr>
 	<tr><td><code>[thaven_filter_bar]</code></td><td>category (default laptops), fields (th_brand,th_cpu,th_ram,th_storage,th_cond), button</td></tr>
 	<tr><td><code>[thaven_products]</code></td><td>type (featured, sale, best_selling, top_rated, recent, category, ids), category, ids, limit, columns, title, link_text, link_url</td></tr>

@@ -29,7 +29,8 @@ test( 'product editor has the THAVEN tab and a contextual help tab', async ( { p
 
 test( 'moving a repair job on the board', async ( { page } ) => {
 	await page.goto( '/wp-admin/admin.php?page=thaven-repair-board' );
-	const first = page.locator( '.th-board__col' ).nth( 1 ).locator( '.th-job' ).first();
+	// The first job that can still move forward (earlier runs may have emptied a column).
+	const first = page.locator( '.th-job:has(.th-job__fwd button)' ).first();
 	const ref = await first.locator( 'header b' ).innerText();
 	await first.locator( '.th-job__fwd button' ).click();
 	await expect( page.locator( '.notice-success' ) ).toContainText( ref );

@@ -123,6 +123,7 @@ class Thaven_Help {
 			'settings'   => admin_url( 'admin.php?page=thaven-settings' ),
 			'setup'      => admin_url( 'admin.php?page=thaven-setup' ),
 			'demo'       => admin_url( 'admin.php?page=thaven-demo' ),
+			'hero'       => admin_url( 'admin.php?page=thaven-hero' ),
 			'board'      => admin_url( 'admin.php?page=thaven-repair-board' ),
 			'repairs'    => admin_url( 'edit.php?post_type=thaven_repair' ),
 			'products'   => admin_url( 'edit.php?post_type=product' ),

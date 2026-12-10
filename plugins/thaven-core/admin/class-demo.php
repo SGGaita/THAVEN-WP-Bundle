@@ -15,6 +15,10 @@ defined( 'ABSPATH' ) || exit;
  */
 class Thaven_Demo {
 
+	const HOME_GRID = 'spare-parts,chargers,batteries,screens,keyboards,memory,storage,accessories';
+	const HOME_TABS = 'screens,keyboards,memory,storage,cooling';
+	const HOME_ROWS = 'chargers,batteries';
+
 	/**
 	 * Hook in.
 	 */
@@ -96,6 +100,7 @@ class Thaven_Demo {
 								?>
 							</p>
 							<button class="button" name="do" value="import"><?php esc_html_e( 'Re-import (fills in anything missing)', 'thaven-core' ); ?></button>
+							<button class="button" name="do" value="home" data-th-confirm="<?php esc_attr_e( 'Replace the demo Home page layout with the latest one? Changes you made to that page are lost.', 'thaven-core' ); ?>"><?php esc_html_e( 'Update demo Home page', 'thaven-core' ); ?></button>
 							<button class="button button-link-delete" name="do" value="remove" data-th-confirm="<?php esc_attr_e( 'Remove all demo products, demo pages and demo repair jobs?', 'thaven-core' ); ?>"><?php esc_html_e( 'Remove demo content', 'thaven-core' ); ?></button>
 						<?php else : ?>
 							<button class="button button-primary button-hero" name="do" value="import"><?php esc_html_e( 'Import demo content', 'thaven-core' ); ?></button>
@@ -121,7 +126,9 @@ class Thaven_Demo {
 			wp_die( esc_html__( 'You are not allowed to do that.', 'thaven-core' ) );
 		}
 		$do = isset( $_POST['do'] ) ? sanitize_key( $_POST['do'] ) : '';
-		if ( 'remove' === $do ) {
+		if ( 'home' === $do ) {
+			set_transient( 'thaven_demo_msg', self::refresh_home() ? __( 'Home page updated to the latest demo layout.', 'thaven-core' ) : __( 'The Home page is not a demo page, so it was left alone.', 'thaven-core' ), 60 );
+		} elseif ( 'remove' === $do ) {
 			$n = self::remove();
 			/* translators: %d: items removed */
 			set_transient( 'thaven_demo_msg', sprintf( __( 'Demo content removed (%d items).', 'thaven-core' ), $n ), 60 );
@@ -163,6 +170,8 @@ class Thaven_Demo {
 		}
 		wp_defer_term_counting( false );
 		self::galleries( $data );
+		self::hero();
+		self::category_thumbs();
 		$pages = self::pages();
 		self::menus( $pages );
 		self::clear_footer_widgets();
@@ -401,6 +410,132 @@ class Thaven_Demo {
 	}
 
 	/**
+	 * Three demo hero slides (only when no slides were saved yet, unless forced).
+	 *
+	 * @param bool $force Replace saved slides.
+	 * @return bool Seeded.
+	 */
+	public static function hero( $force = false ) {
+		if ( ! $force && is_array( get_option( Thaven_Hero::OPTION, null ) ) ) {
+			return false;
+		}
+		$cache = (array) get_option( 'thaven_demo_gallery_images', array() );
+		foreach ( array( 'hero-repair-bg.jpg', 'hero-chargers.png' ) as $file ) {
+			if ( empty( $cache[ $file ] ) || ! get_post( (int) $cache[ $file ] ) ) {
+				$cache[ $file ] = self::image( THAVEN_CORE_DIR . 'demo/images/' . $file, 0, '' );
+			}
+		}
+		update_option( 'thaven_demo_gallery_images', $cache, false );
+		$repairs = get_page_by_path( 'repair-services' );
+		$slide   = Thaven_Hero::blank_slide();
+		$slides  = array(
+			array_merge(
+				$slide,
+				array(
+					'label'     => __( 'Ex-UK & brand new · 6-month warranty', 'thaven-core' ),
+					'title'     => __( 'Quality Laptops, Genuine Spare Parts & Fast Repairs in Nairobi', 'thaven-core' ),
+					'text'      => __( 'Every laptop is tested by our technicians before it reaches you. Pay with M-Pesa or card; same-day delivery in Nairobi.', 'thaven-core' ),
+					'btn1_text' => __( 'Shop Laptops', 'thaven-core' ),
+					'btn1_url'  => '{cat:laptops}',
+					'btn2_text' => __( 'Find a Spare Part', 'thaven-core' ),
+					'btn2_url'  => '{cat:spare-parts}',
+					'wa_text'   => __( 'WhatsApp a Technician', 'thaven-core' ),
+				)
+			),
+			array_merge(
+				$slide,
+				array(
+					'layout'    => 'background',
+					'label'     => __( 'Repairs', 'thaven-core' ),
+					'title'     => __( 'Cracked screen or tired battery? Fixed today.', 'thaven-core' ),
+					'text'      => __( 'Screens, batteries, keyboards and fans replaced with genuine parts. You get a quote before any work starts.', 'thaven-core' ),
+					'offer'     => __( '6-month warranty on every repair', 'thaven-core' ),
+					'btn1_text' => __( 'Book a repair', 'thaven-core' ),
+					'btn1_url'  => $repairs ? (string) get_permalink( $repairs ) : '',
+					'wa_text'   => __( 'Ask a technician', 'thaven-core' ),
+					'image'     => (int) $cache['hero-repair-bg.jpg'],
+					'bg'        => '#0f3a40',
+				)
+			),
+			array_merge(
+				$slide,
+				array(
+					'label'     => __( 'Chargers, batteries & RAM', 'thaven-core' ),
+					'title'     => __( 'Genuine chargers & batteries for every brand', 'thaven-core' ),
+					'text'      => __( 'Original and high-grade replacements for HP, Dell, Lenovo and Apple, checked for the right fit before we send them.', 'thaven-core' ),
+					'offer'     => __( 'From KSh 2,500', 'thaven-core' ),
+					'btn1_text' => __( 'Shop chargers', 'thaven-core' ),
+					'btn1_url'  => '{cat:chargers}',
+					'btn2_text' => __( 'Shop batteries', 'thaven-core' ),
+					'btn2_url'  => '{cat:batteries}',
+					'image'     => (int) $cache['hero-chargers.png'],
+					'bg'        => '#24324a',
+				)
+			),
+		);
+		update_option(
+			Thaven_Hero::OPTION,
+			Thaven_Hero::sanitize(
+				array(
+					'height'    => 'medium',
+					'height_px' => 480,
+					'autoplay'  => 1,
+					'interval'  => 6,
+					'slides'    => $slides,
+				)
+			),
+			false
+		);
+		update_option( 'thaven_demo_hero', 1, false ); // Cleared when someone saves the Hero slides screen.
+		return true;
+	}
+
+	/**
+	 * Pictures for the top-level demo categories (sub-categories use their best seller's picture).
+	 */
+	public static function category_thumbs() {
+		$map = array(
+			'spare-parts' => 'B140HAN04.0',
+			'accessories' => 'UG-HUB7',
+		);
+		foreach ( $map as $slug => $sku ) {
+			$t  = get_term_by( 'slug', $slug, 'product_cat' );
+			$id = wc_get_product_id_by_sku( $sku );
+			if ( $t && $id && ! get_term_meta( $t->term_id, 'thumbnail_id', true ) && get_post_thumbnail_id( $id ) ) {
+				update_term_meta( $t->term_id, 'thumbnail_id', (int) get_post_thumbnail_id( $id ) );
+			}
+		}
+	}
+
+	/**
+	 * Bring an existing demo Home page up to the latest layout (and add demo slides if none are saved).
+	 *
+	 * @return bool Updated.
+	 */
+	public static function refresh_home() {
+		$home = get_page_by_path( 'home' );
+		if ( ! $home || ! get_post_meta( $home->ID, '_th_demo', true ) ) {
+			return false;
+		}
+		self::hero();
+		self::category_thumbs();
+		wp_update_post(
+			array(
+				'ID'           => $home->ID,
+				'post_content' => self::home_shortcodes(),
+			)
+		);
+		if ( defined( 'ELEMENTOR_VERSION' ) && get_post_meta( $home->ID, '_elementor_data', true ) ) {
+			update_post_meta( $home->ID, '_elementor_version', ELEMENTOR_VERSION );
+			update_post_meta( $home->ID, '_elementor_data', wp_slash( wp_json_encode( self::home_elementor() ) ) );
+			delete_post_meta( $home->ID, '_elementor_css' );
+			delete_post_meta( $home->ID, '_elementor_element_cache' );
+			delete_post_meta( $home->ID, '_elementor_page_assets' );
+		}
+		return true;
+	}
+
+	/**
 	 * Copy a bundled image into the media library.
 	 *
 	 * @param string $path    File.
@@ -444,7 +579,9 @@ class Thaven_Demo {
 			'[thaven_category_tiles categories="ex-uk-laptops,new-laptops,batteries,screens,keyboards"]',
 			'[thaven_filter_bar category="laptops"]',
 			'[thaven_products type="featured" limit="4" columns="4" title="' . esc_attr__( 'Featured Deals', 'thaven-core' ) . '" link_text="' . esc_attr__( 'See all deals', 'thaven-core' ) . '"]',
-			'[thaven_products type="best_selling" category="spare-parts" limit="4" columns="4" title="' . esc_attr__( 'Popular spare parts', 'thaven-core' ) . '" link_text="' . esc_attr__( 'All spare parts', 'thaven-core' ) . '"]',
+			'[thaven_category_grid categories="' . self::HOME_GRID . '" columns="4" title="' . esc_attr__( 'Shop by category', 'thaven-core' ) . '"]',
+			'[thaven_product_tabs categories="' . self::HOME_TABS . '" limit="4" columns="4" title="' . esc_attr__( 'Spare parts', 'thaven-core' ) . '"]',
+			'[thaven_category_rows categories="' . self::HOME_ROWS . '" limit="4" columns="4"]',
 			'[thaven_brands title="' . esc_attr__( 'Shop by brand', 'thaven-core' ) . '"]',
 			'[thaven_repair_cta]',
 			'[thaven_products type="recent" category="laptops" limit="8" columns="4" title="' . esc_attr__( 'New arrivals', 'thaven-core' ) . '" link_text="' . esc_attr__( 'All laptops', 'thaven-core' ) . '"]',
@@ -477,18 +614,36 @@ class Thaven_Demo {
 				'boxed',
 			),
 			array(
-				'thaven-products',
+				'thaven-category-grid',
 				array(
-					'type'      => 'best_selling',
-					'category'  => 'spare-parts',
-					'limit'     => 4,
-					'title'     => __( 'Popular spare parts', 'thaven-core' ),
-					'link_text' => __( 'All spare parts', 'thaven-core' ),
+					'categories' => self::HOME_GRID,
+					'title'      => __( 'Shop by category', 'thaven-core' ),
 				),
 				'boxed',
 			),
+			array(
+				'thaven-product-tabs',
+				array(
+					'categories' => self::HOME_TABS,
+					'limit'      => 4,
+					'title'      => __( 'Spare parts', 'thaven-core' ),
+				),
+				'boxed',
+			),
+			array( 'thaven-category-rows', array( 'categories' => self::HOME_ROWS ), 'boxed' ),
 			array( 'thaven-brands', array( 'title' => __( 'Shop by brand', 'thaven-core' ) ), 'boxed' ),
 			array( 'thaven-repair-cta', array(), 'boxed' ),
+			array(
+				'thaven-products',
+				array(
+					'type'      => 'recent',
+					'category'  => 'laptops',
+					'limit'     => 8,
+					'title'     => __( 'New arrivals', 'thaven-core' ),
+					'link_text' => __( 'All laptops', 'thaven-core' ),
+				),
+				'boxed',
+			),
 		);
 		$out      = array();
 		foreach ( $sections as $s ) {
@@ -743,12 +898,21 @@ class Thaven_Demo {
 			wp_delete_post( $id, true );
 			++$n;
 		}
-		foreach ( (array) get_option( 'thaven_demo_gallery_images', array() ) as $att ) {
+		$demo_hero = (bool) get_option( 'thaven_demo_hero' );
+		foreach ( (array) get_option( 'thaven_demo_gallery_images', array() ) as $file => $att ) {
+			// Hero pictures stay when the store owner has edited the slides (they may still use them).
+			if ( ! $demo_hero && 0 === strpos( (string) $file, 'hero-' ) ) {
+				continue;
+			}
 			if ( $att && get_post_meta( (int) $att, '_th_demo', true ) ) {
 				wp_delete_attachment( (int) $att, true );
 			}
 		}
 		delete_option( 'thaven_demo_gallery_images' );
+		if ( $demo_hero ) {
+			delete_option( Thaven_Hero::OPTION );
+			delete_option( 'thaven_demo_hero' );
+		}
 		foreach ( array( 'page', Thaven_Repairs::CPT ) as $pt ) {
 			$ids = get_posts(
 				array(

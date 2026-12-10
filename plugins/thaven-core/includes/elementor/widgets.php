@@ -22,6 +22,16 @@ class Thaven_EW_Hero extends Thaven_Elementor_Widget {
 	}
 	protected function fields() { // phpcs:ignore Squiz.Commenting.FunctionComment.Missing
 		return array(
+			'source'       => array(
+				'select',
+				__( 'Content', 'thaven-core' ),
+				'slides',
+				array(
+					'slides' => __( 'Hero slides (THAVEN › Hero slides)', 'thaven-core' ),
+					'single' => __( 'Single banner (fields below)', 'thaven-core' ),
+				),
+				__( 'Slides, height and autoplay are edited under THAVEN › Hero slides.', 'thaven-core' ),
+			),
 			'title'        => array( 'textarea', __( 'Title', 'thaven-core' ), __( 'Quality Laptops, Genuine Spare Parts & Fast Repairs in Nairobi', 'thaven-core' ) ),
 			'subtitle'     => array( 'textarea', __( 'Subtitle', 'thaven-core' ), '' ),
 			'button_text'  => array( 'text', __( 'Button 1 text', 'thaven-core' ), __( 'Shop Laptops', 'thaven-core' ) ),
@@ -306,6 +316,96 @@ class Thaven_EW_Search extends Thaven_Elementor_Widget {
 	protected function fields() { // phpcs:ignore Squiz.Commenting.FunctionComment.Missing
 		return array(
 			'placeholder' => array( 'text', __( 'Placeholder', 'thaven-core' ), __( 'Search by laptop model, part # or keyword...', 'thaven-core' ) ),
+		);
+	}
+}
+
+/**
+ * Category picture grid.
+ */
+class Thaven_EW_Category_Grid extends Thaven_Elementor_Widget {
+	protected function tag() { // phpcs:ignore Squiz.Commenting.FunctionComment.Missing
+		return 'thaven_category_grid';
+	}
+	public function get_title() { // phpcs:ignore Squiz.Commenting.FunctionComment.Missing
+		return __( 'THAVEN Category Grid', 'thaven-core' );
+	}
+	protected function icon() { // phpcs:ignore Squiz.Commenting.FunctionComment.Missing
+		return 'eicon-gallery-grid';
+	}
+	protected function fields() { // phpcs:ignore Squiz.Commenting.FunctionComment.Missing
+		return array(
+			'title'      => array( 'text', __( 'Heading', 'thaven-core' ), __( 'Shop by category', 'thaven-core' ) ),
+			'categories' => array( 'text', __( 'Category slugs (comma separated)', 'thaven-core' ), '', null, __( 'e.g. chargers,batteries,screens. Empty shows the busiest categories.', 'thaven-core' ) ),
+			'limit'      => array( 'number', __( 'Number of categories (when empty above)', 'thaven-core' ), 8 ),
+			'columns'    => array( 'number', __( 'Columns', 'thaven-core' ), 4 ),
+			'link_text'  => array( 'text', __( 'Link text', 'thaven-core' ), '' ),
+			'link_url'   => array( 'url', __( 'Link', 'thaven-core' ), '' ),
+		);
+	}
+}
+
+/**
+ * Product tabs, one per category.
+ */
+class Thaven_EW_Product_Tabs extends Thaven_Elementor_Widget {
+	protected function tag() { // phpcs:ignore Squiz.Commenting.FunctionComment.Missing
+		return 'thaven_product_tabs';
+	}
+	public function get_title() { // phpcs:ignore Squiz.Commenting.FunctionComment.Missing
+		return __( 'THAVEN Product Tabs', 'thaven-core' );
+	}
+	protected function icon() { // phpcs:ignore Squiz.Commenting.FunctionComment.Missing
+		return 'eicon-tabs';
+	}
+	protected function fields() { // phpcs:ignore Squiz.Commenting.FunctionComment.Missing
+		return array(
+			'title'      => array( 'text', __( 'Heading', 'thaven-core' ), __( 'Spare parts & accessories', 'thaven-core' ) ),
+			'categories' => array( 'text', __( 'Category slugs, one tab each', 'thaven-core' ), 'chargers,batteries,screens,keyboards,memory,storage', null, __( 'Up to 6 tabs when empty.', 'thaven-core' ) ),
+			'type'       => array(
+				'select',
+				__( 'Order', 'thaven-core' ),
+				'best_selling',
+				array(
+					'best_selling' => __( 'Best selling first', 'thaven-core' ),
+					'recent'       => __( 'Newest first', 'thaven-core' ),
+					'sale'         => __( 'On sale only', 'thaven-core' ),
+				),
+			),
+			'limit'      => array( 'number', __( 'Products per tab', 'thaven-core' ), 8 ),
+			'columns'    => array( 'number', __( 'Columns', 'thaven-core' ), 4 ),
+		);
+	}
+}
+
+/**
+ * A product row per category.
+ */
+class Thaven_EW_Category_Rows extends Thaven_Elementor_Widget {
+	protected function tag() { // phpcs:ignore Squiz.Commenting.FunctionComment.Missing
+		return 'thaven_category_rows';
+	}
+	public function get_title() { // phpcs:ignore Squiz.Commenting.FunctionComment.Missing
+		return __( 'THAVEN Category Rows', 'thaven-core' );
+	}
+	protected function icon() { // phpcs:ignore Squiz.Commenting.FunctionComment.Missing
+		return 'eicon-posts-grid';
+	}
+	protected function fields() { // phpcs:ignore Squiz.Commenting.FunctionComment.Missing
+		return array(
+			'categories' => array( 'text', __( 'Category slugs, one row each', 'thaven-core' ), 'chargers,batteries', null, __( 'Each row gets the category name as its heading and an "All …" link.', 'thaven-core' ) ),
+			'type'       => array(
+				'select',
+				__( 'Order', 'thaven-core' ),
+				'best_selling',
+				array(
+					'best_selling' => __( 'Best selling first', 'thaven-core' ),
+					'recent'       => __( 'Newest first', 'thaven-core' ),
+					'sale'         => __( 'On sale only', 'thaven-core' ),
+				),
+			),
+			'limit'      => array( 'number', __( 'Products per row', 'thaven-core' ), 4 ),
+			'columns'    => array( 'number', __( 'Columns', 'thaven-core' ), 4 ),
 		);
 	}
 }

@@ -3,10 +3,26 @@ const { test, expect } = require( '@playwright/test' );
 
 test( 'home page shows hero, tiles, filter bar and products', async ( { page } ) => {
 	await page.goto( '/' );
-	await expect( page.locator( '.th-hero__title' ) ).toBeVisible();
+	await expect( page.locator( '.th-hero__title' ).first() ).toBeVisible();
 	await expect( page.locator( '.th-tile' ) ).toHaveCount( 5 );
 	await expect( page.locator( '.th-filterbar select' ).first() ).toBeVisible();
 	expect( await page.locator( 'ul.products li.product' ).count() ).toBeGreaterThan( 4 );
+} );
+
+test( 'hero slideshow moves with the arrows and category tabs switch', async ( { page } ) => {
+	await page.goto( '/' );
+	const hero = page.locator( '[data-th-hero]' );
+	await expect( hero ).toBeVisible();
+	await hero.locator( '[data-th-hero-pause]' ).click();
+	await hero.locator( '[data-th-hero-go="1"]' ).click();
+	await expect( hero.locator( '[data-th-hero-to="1"]' ) ).toHaveAttribute( 'aria-current', 'true' );
+	await expect( hero.locator( '.th-hero__slide' ).nth( 1 ) ).not.toHaveAttribute( 'aria-hidden', 'true' );
+
+	const tabs = page.locator( '[data-th-tabs] [role="tab"]' );
+	await tabs.nth( 1 ).click();
+	await expect( tabs.nth( 1 ) ).toHaveAttribute( 'aria-selected', 'true' );
+	await expect( page.locator( '.th-ptabs__panel:not([hidden])' ) ).toHaveCount( 1 );
+	await expect( page.locator( '.th-catcard' ).first() ).toBeVisible();
 } );
 
 test( 'searching a model finds compatible parts, with live suggestions', async ( { page } ) => {

@@ -44,6 +44,7 @@ tests_add_filter(
 		require_once THAVEN_TESTS_ROOT . '/plugins/thaven-core/admin/class-repair-board.php';
 		require_once THAVEN_TESTS_ROOT . '/plugins/thaven-core/admin/class-setup.php';
 		require_once THAVEN_TESTS_ROOT . '/plugins/thaven-core/admin/class-demo.php';
+		require_once THAVEN_TESTS_ROOT . '/plugins/thaven-core/admin/class-hero-admin.php';
 	}
 );
 tests_add_filter(

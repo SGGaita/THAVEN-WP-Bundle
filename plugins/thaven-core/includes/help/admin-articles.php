@@ -293,19 +293,43 @@ return array(
 		),
 	),
 	array(
+		'id'       => 'hero-slides',
+		'group'    => $g_design,
+		'title'    => __( 'Hero slides: the home page banner', 'thaven-core' ),
+		'summary'  => __( 'Add slides, choose a layout and picture, set the height and the slideshow speed.', 'thaven-core' ),
+		'screens'  => array( 'thaven_page_thaven-hero' ),
+		'keywords' => 'hero banner slider slideshow carousel slide height autoplay background picture promo offer label',
+		'body'     => __(
+			'<p>Go to <a href="{url:hero}">THAVEN › Hero slides</a>. One slide shows as a still banner; two or more become a slideshow that visitors can swipe, with arrows, dots and a pause button.</p>
+<ul>
+<li><strong>Height</strong>: Compact (340px), Medium (440px), Tall (560px), Full screen, or Custom. Phones get their own height; leave it empty to fit the text.</li>
+<li><strong>Autoplay</strong>: moves on every few seconds, pauses while a visitor points at or taps the banner, and never runs for visitors who ask their device for reduced motion.</li>
+<li><strong>Layout</strong>: <em>Text left, picture right</em> suits product cut-outs or illustrations (a transparent PNG about 900 × 500 px). <em>Picture fills the background</em> suits a wide photo (at least 1920 × 800 px); the text side is darkened so the words stay readable.</li>
+<li><strong>Promo extras</strong>: a small label above the title, an offer line (for example "From KSh 2,500") and a background colour per slide.</li>
+<li><strong>Links</strong>: a full address, a path such as <code>/deals/</code>, or <code>{cat:chargers}</code> for a product category.</li>
+<li>Use the arrows to reorder slides, <em>Duplicate</em> to start from a copy, and untick <em>Show this slide</em> to hide one without deleting it.</li>
+</ul>
+<p>The <code>[thaven_hero]</code> shortcode and the THAVEN Hero Elementor widget show these slides. To show a one-off banner instead, set the widget\'s <em>Content</em> to <em>Single banner</em>, or give the shortcode a <code>title</code>.</p>',
+			'thaven-core'
+		),
+	),
+	array(
 		'id'       => 'home',
 		'group'    => $g_design,
 		'title'    => __( 'Building the home page with shortcodes', 'thaven-core' ),
 		'summary'  => __( 'Every home page section is a shortcode you can place on any page.', 'thaven-core' ),
 		'screens'  => array( 'page', 'edit-page' ),
-		'keywords' => 'home page shortcode hero tiles filter bar products trust brands repair',
+		'keywords' => 'home page shortcode hero tiles filter bar products trust brands repair category grid tabs rows chargers',
 		'body'     => __(
 			'<p>Add these in a <em>Shortcode</em> block (or the Elementor widgets of the same name, see {help:elementor}):</p>
 <ul>
-<li><code>[thaven_hero title="…" button_text="…" button_url="…"]</code>: the dark banner.</li>
+<li><code>[thaven_hero]</code>: the banner or slideshow from {help:hero-slides}.</li>
 <li><code>[thaven_category_tiles categories="ex-uk-laptops,new-laptops,batteries,screens,keyboards"]</code></li>
 <li><code>[thaven_filter_bar category="laptops"]</code>: Brand, Processor, RAM and Condition.</li>
 <li><code>[thaven_products type="sale" limit="4" title="Featured Deals" link_text="See all"]</code>. Types: featured, sale, best_selling, top_rated, recent, category (with <code>category="slug"</code>), ids.</li>
+<li><code>[thaven_category_grid categories="chargers,batteries,screens"]</code>: picture cards for categories (the category image, or its best seller\'s picture).</li>
+<li><code>[thaven_product_tabs categories="screens,keyboards,memory"]</code>: one section with a tab per category.</li>
+<li><code>[thaven_category_rows categories="chargers,batteries"]</code>: a product row per category, each with an "All …" link.</li>
 <li><code>[thaven_trust]</code>, <code>[thaven_brands]</code>, <code>[thaven_repair_cta]</code></li>
 <li><code>[thaven_repair_form]</code>, <code>[thaven_compare]</code>, <code>[thaven_wishlist]</code>, <code>[thaven_help]</code>, <code>[thaven_whatsapp]</code>, <code>[thaven_search]</code>, <code>[thaven_shop_filters]</code></li>
 </ul>
@@ -323,7 +347,7 @@ return array(
 		'body'     => __(
 			'<p>THAVEN works with Elementor (free or Pro). Install it from <a href="{url:plugins}">Plugins › Add New</a>.</p>
 <ul>
-<li>In the Elementor panel, the <strong>THAVEN</strong> category has a widget for each section: Hero, Category Tiles, Spec Filter Bar, Products, Trust Badges, Brands, Repair Services, Repair Booking Form, Compare, Wishlist, Help & FAQ, WhatsApp Button and Product Search.</li>
+<li>In the Elementor panel, the <strong>THAVEN</strong> category has a widget for each section: Hero, Category Tiles, Category Grid, Product Tabs, Category Rows, Spec Filter Bar, Products, Trust Badges, Brands, Repair Services, Repair Booking Form, Compare, Wishlist, Help & FAQ, WhatsApp Button and Product Search.</li>
 <li>For edge-to-edge designs, set the page template to <strong>THAVEN Full Width</strong> (keeps the header and footer) or <strong>Elementor Canvas</strong> (blank).</li>
 <li>With Elementor Pro, Theme Builder headers, footers, product and archive templates replace THAVEN\'s automatically.</li>
 <li>Colours from the Customizer apply inside widgets too, so the store stays consistent.</li>

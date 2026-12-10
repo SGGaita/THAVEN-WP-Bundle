@@ -40,6 +40,7 @@ require_once THAVEN_CORE_DIR . 'includes/class-delivery.php';
 require_once THAVEN_CORE_DIR . 'includes/class-orders.php';
 require_once THAVEN_CORE_DIR . 'includes/class-repairs.php';
 require_once THAVEN_CORE_DIR . 'includes/class-account.php';
+require_once THAVEN_CORE_DIR . 'includes/class-hero.php';
 require_once THAVEN_CORE_DIR . 'includes/class-shortcodes.php';
 require_once THAVEN_CORE_DIR . 'includes/class-rest.php';
 require_once THAVEN_CORE_DIR . 'includes/class-help.php';
@@ -51,6 +52,7 @@ if ( is_admin() ) {
 	require_once THAVEN_CORE_DIR . 'admin/class-repair-board.php';
 	require_once THAVEN_CORE_DIR . 'admin/class-setup.php';
 	require_once THAVEN_CORE_DIR . 'admin/class-demo.php';
+	require_once THAVEN_CORE_DIR . 'admin/class-hero-admin.php';
 }
 
 /**
@@ -71,6 +73,7 @@ function thaven_core_boot() {
 		Thaven_Repair_Board::init();
 		Thaven_Setup::init();
 		Thaven_Demo::init();
+		Thaven_Hero_Admin::init();
 	}
 
 	if ( ! thaven_wc_active() ) {

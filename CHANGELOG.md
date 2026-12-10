@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- Hero slides: new THAVEN › Hero slides screen. Any number of slides, each with a picture-on-the-right or full-background layout, label, offer line, two buttons, WhatsApp button and colour; height presets (Compact, Medium, Tall, Full screen) or custom, separate phone height; swipe, arrows, dots, autoplay with pause (off for reduced motion).
+- Home sections: [thaven_category_grid] picture cards, [thaven_product_tabs] one tab per category, [thaven_category_rows] a product row per category; matching Elementor widgets.
+- Demo: three hero slides, new Home layout with the category sections, and an "Update demo Home page" button for existing installs.
 - Product cards: picture slider (swipe, arrows on hover, dots) when a product has gallery pictures; demo laptops get keyboard and lid views (Demo content › Re-import adds them to an existing demo).
 - Product cards: buttons stay side by side after adding to cart, with a tick on the button and a full-width "View cart" link below.
 - My account: fixed the two-column layout (WooCommerce's clearfix took a grid cell), added a profile card, menu icons and a new dashboard with welcome actions, totals, latest order tracking, repairs progress, recent orders and a help strip.

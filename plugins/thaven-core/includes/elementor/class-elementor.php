@@ -67,6 +67,9 @@ class Thaven_Elementor {
 				'Thaven_EW_Help',
 				'Thaven_EW_WhatsApp',
 				'Thaven_EW_Search',
+				'Thaven_EW_Category_Grid',
+				'Thaven_EW_Product_Tabs',
+				'Thaven_EW_Category_Rows',
 			)
 		);
 	}
