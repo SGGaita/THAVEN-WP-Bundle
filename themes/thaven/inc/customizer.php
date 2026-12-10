@@ -61,7 +61,7 @@ function thaven_theme_colors() {
  */
 function thaven_css_vars() {
 	$c    = thaven_theme_colors();
-	$wrap = max( 960, min( 1920, (int) get_theme_mod( 'thaven_container', 1440 ) ) );
+	$wrap = max( 960, min( 1920, (int) get_theme_mod( 'thaven_container', 1600 ) ) );
 	return sprintf(
 		':root{--th-primary:%1$s;--th-band:%2$s;--th-wa:%3$s;--th-accent:%4$s;--th-wrap:%5$dpx}',
 		esc_attr( $c['primary'] ),
@@ -247,7 +247,7 @@ function thaven_customize( $wp ) {
 	$wp->add_setting(
 		'thaven_container',
 		array(
-			'default'           => 1440,
+			'default'           => 1600,
 			'sanitize_callback' => 'absint',
 			'transport'         => 'postMessage',
 		)
@@ -260,7 +260,7 @@ function thaven_customize( $wp ) {
 			'type'        => 'number',
 			'input_attrs' => array(
 				'min'  => 960,
-				'max'  => 1600,
+				'max'  => 1920,
 				'step' => 10,
 			),
 		)

@@ -51,7 +51,12 @@ function thaven_elementor_container_width() {
 	if ( ! did_action( 'elementor/loaded' ) ) {
 		return;
 	}
-	$w = (int) get_theme_mod( 'thaven_container', 1440 );
-	wp_add_inline_style( 'thaven', '.elementor-section.elementor-section-boxed>.elementor-container{max-width:' . $w . 'px}.e-con{--container-max-width:' . $w . 'px}' );
+	$w = max( 960, min( 1920, (int) get_theme_mod( 'thaven_container', 1600 ) ) );
+	// "body" outranks the Elementor Site Settings rule (.e-con{--container-max-width:1140px}), which loads later.
+	// Each container still shrinks to the screen because Elementor uses min(100%, width).
+	$css = 'body .elementor-section.elementor-section-boxed>.elementor-container{max-width:' . $w . 'px}body .e-con{--container-max-width:' . $w . 'px}';
+	wp_register_style( 'thaven-elementor-width', false, array(), THAVEN_THEME_VERSION );
+	wp_enqueue_style( 'thaven-elementor-width' );
+	wp_add_inline_style( 'thaven-elementor-width', $css );
 }
 add_action( 'wp_enqueue_scripts', 'thaven_elementor_container_width', 20 );
