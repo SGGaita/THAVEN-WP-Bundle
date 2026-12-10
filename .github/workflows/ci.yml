@@ -99,7 +99,8 @@ jobs:
       - name: Page markup (on failure)
         if: failure()
         run: |
-          npx wp-env run cli wp theme list --status=active || true
+          npx wp-env run cli wp theme list || true
+          npx wp-env run cli wp option get stylesheet || true
           curl -s http://localhost:8888/ | grep -o '<header[^>]*>\|<input type="search"[^>]*>\|th-search[^"]*' | head -20 || true
           curl -s 'http://localhost:8888/product-category/laptops/?th_cond=new' | grep -o 'class="th-chip[^<]*<\|<title>[^<]*\|woocommerce-info[^<]*<' | head -20 || true
       - name: Debug log

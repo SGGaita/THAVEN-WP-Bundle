@@ -31,5 +31,14 @@ Thaven_Setup::ensure_zones(
 $cod            = (array) get_option( 'woocommerce_cod_settings', array() );
 $cod['enabled'] = 'yes';
 update_option( 'woocommerce_cod_settings', $cod );
+$thaven_theme = wp_get_theme( 'thaven' );
+if ( ! $thaven_theme->exists() || $thaven_theme->errors() ) {
+	echo 'THAVEN theme problem: ' . ( $thaven_theme->errors() ? esc_html( $thaven_theme->errors()->get_error_message() ) : 'not found' ) . "\n";
+	exit( 1 );
+}
+if ( 'thaven' !== get_stylesheet() ) {
+	switch_theme( 'thaven' );
+}
+echo 'Active theme: ' . esc_html( get_stylesheet() ) . "\n";
 flush_rewrite_rules();
 echo "THAVEN E2E setup done\n";
