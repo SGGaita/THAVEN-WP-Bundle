@@ -10,6 +10,37 @@
  */
 class Test_Thaven_Store extends Thaven_TestCase {
 
+	public function test_account_dashboard_and_profile() {
+		$uid = self::factory()->user->create(
+			array(
+				'role'       => 'customer',
+				'first_name' => 'Amina',
+				'last_name'  => 'Otieno',
+			)
+		);
+		wp_set_current_user( $uid );
+		$order = wc_create_order( array( 'customer_id' => $uid ) );
+		$order->add_product( $this->product(), 1 );
+		$order->calculate_totals();
+		$order->update_status( 'packed' );
+
+		ob_start();
+		Thaven_Account::profile_card();
+		$profile = ob_get_clean();
+		$this->assertStringContainsString( '>AO<', $profile );
+		$this->assertStringContainsString( 'Amina Otieno', $profile );
+
+		ob_start();
+		Thaven_Account::dashboard_cards();
+		$html = ob_get_clean();
+		$this->assertStringContainsString( 'Hi, Amina', $html );
+		$this->assertStringContainsString( 'Order #' . $order->get_order_number(), $html );
+		$this->assertStringContainsString( 'th-timeline', $html );
+		$this->assertStringContainsString( 'th-pill--info', $html );
+		$this->assertStringContainsString( 'No repairs in progress', $html );
+		$this->assertSame( 'bad', Thaven_Account::order_tone( 'failed' ) );
+	}
+
 	public function test_search_finds_parts_by_model_and_sku() {
 		$part = $this->product(
 			array(
