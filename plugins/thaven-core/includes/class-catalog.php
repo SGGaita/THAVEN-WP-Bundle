@@ -21,6 +21,9 @@ class Thaven_Catalog {
 	 */
 	public static function init() {
 		add_action( 'woocommerce_before_shop_loop_item_title', array( __CLASS__, 'loop_badges' ), 9 );
+		add_action( 'woocommerce_before_shop_loop_item', array( __CLASS__, 'loop_slider' ), 8 );
+		remove_action( 'woocommerce_before_shop_loop_item_title', 'woocommerce_template_loop_product_thumbnail', 10 );
+		add_action( 'woocommerce_before_shop_loop_item_title', array( __CLASS__, 'loop_thumbnail' ), 10 );
 		remove_action( 'woocommerce_before_shop_loop_item_title', 'woocommerce_show_product_loop_sale_flash', 10 );
 		add_filter( 'woocommerce_sale_flash', array( __CLASS__, 'sale_flash' ), 10, 3 );
 		add_action( 'woocommerce_after_shop_loop_item_title', array( __CLASS__, 'loop_meta' ), 4 );
@@ -29,6 +32,73 @@ class Thaven_Catalog {
 		add_action( 'woocommerce_after_single_product_summary', array( __CLASS__, 'parts_for_this' ), 12 );
 		add_action( 'woocommerce_product_query', array( __CLASS__, 'apply_filters_to_query' ) );
 		add_filter( 'woocommerce_get_availability_text', array( __CLASS__, 'availability_text' ), 10, 2 );
+	}
+
+	/**
+	 * Products whose card shows the slider (badges and picture are printed with it).
+	 *
+	 * @var array
+	 */
+	private static $slid = array();
+
+	/**
+	 * Picture IDs for a product card: main picture, then gallery.
+	 *
+	 * @param WC_Product $product Product.
+	 * @return int[]
+	 */
+	public static function card_images( $product ) {
+		$ids = array_filter( array_merge( array( (int) $product->get_image_id() ), array_map( 'intval', $product->get_gallery_image_ids() ) ) );
+		$max = (int) apply_filters( 'thaven_card_slider_max', 5, $product );
+		return array_slice( array_values( array_unique( $ids ) ), 0, max( 1, $max ) );
+	}
+
+	/**
+	 * Card picture slider, printed before the product link so its buttons are not inside a link.
+	 */
+	public static function loop_slider() {
+		global $product;
+		if ( ! $product instanceof WC_Product || ! apply_filters( 'thaven_card_slider', true, $product ) ) {
+			return;
+		}
+		$ids = self::card_images( $product );
+		if ( count( $ids ) < 2 ) {
+			return;
+		}
+		self::$slid[ $product->get_id() ] = true;
+		$url  = $product->get_permalink();
+		$name = $product->get_name();
+		$n    = count( $ids );
+		echo self::badges( $product, true, true ); // phpcs:ignore WordPress.Security.EscapeOutput -- escaped in badges().
+		echo '<div class="th-slides" data-th-slides>';
+		echo '<div class="th-slides__track" tabindex="-1">';
+		foreach ( $ids as $i => $att ) {
+			$attr = array(
+				/* translators: 1: product name, 2: picture number, 3: number of pictures */
+				'alt'     => sprintf( __( '%1$s, picture %2$d of %3$d', 'thaven-core' ), $name, $i + 1, $n ),
+				'loading' => $i ? 'lazy' : 'eager',
+			);
+			echo '<a class="th-slides__slide" href="' . esc_url( $url ) . '"' . ( $i ? ' tabindex="-1" aria-hidden="true"' : '' ) . '>' . wp_get_attachment_image( $att, 'woocommerce_thumbnail', false, $attr ) . '</a>';
+		}
+		echo '</div>';
+		echo '<button type="button" class="th-slides__nav th-slides__nav--prev" data-th-slide="-1" aria-label="' . esc_attr__( 'Previous picture', 'thaven-core' ) . '" disabled><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>';
+		echo '<button type="button" class="th-slides__nav th-slides__nav--next" data-th-slide="1" aria-label="' . esc_attr__( 'Next picture', 'thaven-core' ) . '"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>';
+		echo '<div class="th-slides__dots" aria-hidden="true">';
+		for ( $i = 0; $i < $n; $i++ ) {
+			echo '<span' . ( $i ? '' : ' class="is-active"' ) . '></span>';
+		}
+		echo '</div></div>';
+	}
+
+	/**
+	 * Card picture (skipped when the slider already showed it).
+	 */
+	public static function loop_thumbnail() {
+		global $product;
+		if ( $product instanceof WC_Product && isset( self::$slid[ $product->get_id() ] ) ) {
+			return;
+		}
+		woocommerce_template_loop_product_thumbnail();
 	}
 
 	/**
@@ -120,7 +190,7 @@ class Thaven_Catalog {
 	 */
 	public static function loop_badges() {
 		global $product;
-		if ( ! $product instanceof WC_Product ) {
+		if ( ! $product instanceof WC_Product || isset( self::$slid[ $product->get_id() ] ) ) {
 			return;
 		}
 		echo self::badges( $product, true, true ); // phpcs:ignore WordPress.Security.EscapeOutput -- escaped in badges().

@@ -162,6 +162,7 @@ class Thaven_Demo {
 			}
 		}
 		wp_defer_term_counting( false );
+		self::galleries( $data );
 		$pages = self::pages();
 		self::menus( $pages );
 		self::clear_footer_widgets();
@@ -355,6 +356,48 @@ class Thaven_Demo {
 		}
 		Thaven_Product_Data::refresh_index( $id );
 		return (int) $id;
+	}
+
+	/**
+	 * Add the extra pictures (product gallery) to demo products that have none yet.
+	 * Shared pictures are imported once and reused.
+	 *
+	 * @param array $data Rows from products.json.
+	 * @return int Products updated.
+	 */
+	public static function galleries( $data ) {
+		$cache = (array) get_option( 'thaven_demo_gallery_images', array() );
+		$n     = 0;
+		foreach ( $data as $row ) {
+			if ( empty( $row['gallery'] ) ) {
+				continue;
+			}
+			$id = wc_get_product_id_by_sku( $row['sku'] );
+			if ( ! $id || ! get_post_meta( $id, '_th_demo', true ) ) {
+				continue;
+			}
+			$product = wc_get_product( $id );
+			if ( ! $product || $product->get_gallery_image_ids() ) {
+				continue;
+			}
+			$ids = array();
+			foreach ( (array) $row['gallery'] as $file ) {
+				$file = basename( $file );
+				if ( empty( $cache[ $file ] ) || ! get_post( (int) $cache[ $file ] ) ) {
+					$cache[ $file ] = self::image( THAVEN_CORE_DIR . 'demo/images/' . $file, 0, $row['name'] );
+				}
+				if ( $cache[ $file ] ) {
+					$ids[] = (int) $cache[ $file ];
+				}
+			}
+			if ( $ids ) {
+				$product->set_gallery_image_ids( $ids );
+				$product->save();
+				++$n;
+			}
+		}
+		update_option( 'thaven_demo_gallery_images', $cache, false );
+		return $n;
 	}
 
 	/**
@@ -700,6 +743,12 @@ class Thaven_Demo {
 			wp_delete_post( $id, true );
 			++$n;
 		}
+		foreach ( (array) get_option( 'thaven_demo_gallery_images', array() ) as $att ) {
+			if ( $att && get_post_meta( (int) $att, '_th_demo', true ) ) {
+				wp_delete_attachment( (int) $att, true );
+			}
+		}
+		delete_option( 'thaven_demo_gallery_images' );
 		foreach ( array( 'page', Thaven_Repairs::CPT ) as $pt ) {
 			$ids = get_posts(
 				array(

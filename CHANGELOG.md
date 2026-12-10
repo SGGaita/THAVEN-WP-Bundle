@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Product cards: picture slider (swipe, arrows on hover, dots) when a product has gallery pictures; demo laptops get keyboard and lid views (Demo content › Re-import adds them to an existing demo).
+- Product cards: buttons stay side by side after adding to cart, with a tick on the button and a full-width "View cart" link below.
 - My account: fixed the two-column layout (WooCommerce's clearfix took a grid cell), added a profile card, menu icons and a new dashboard with welcome actions, totals, latest order tracking, repairs progress, recent orders and a help strip.
 - Wider layout: the default content width is now 1600px (Customizer › THAVEN › Layout, 960–1920px). Elementor containers now follow it even when Elementor Site Settings set their own width.
 - Addresses page: fixed the two-column layout and styled each address as a card.

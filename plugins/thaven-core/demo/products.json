@@ -29,7 +29,11 @@
   "model": "EliteBook 840 G6",
   "featured": true,
   "description": "The HP EliteBook 840 G6 with Intel Core i7-8665U (8th gen), 16GB DDR4 and 512GB NVMe SSD. Imported from the UK, fully tested by our technicians and graded A (minimal signs of use). Comes with a charger and our standard warranty.",
-  "image": "p1.jpg"
+  "image": "p1.jpg",
+  "gallery": [
+   "g-kb-silver.jpg",
+   "g-lid-silver.jpg"
+  ]
  },
  {
   "key": "p2",
@@ -61,7 +65,11 @@
   "model": "Latitude 5490",
   "featured": false,
   "description": "The Dell Latitude 5490 with Intel Core i5-8350U (8th gen), 8GB DDR4 and 256GB SSD. Imported from the UK, fully tested by our technicians and graded A (minimal signs of use). Comes with a charger and our standard warranty.",
-  "image": "p2.jpg"
+  "image": "p2.jpg",
+  "gallery": [
+   "g-kb-dark.jpg",
+   "g-lid-dark.jpg"
+  ]
  },
  {
   "key": "p3",
@@ -93,7 +101,11 @@
   "model": "ThinkPad T480",
   "featured": false,
   "description": "The Lenovo ThinkPad T480 with Intel Core i5-8250U (8th gen), 16GB DDR4 and 512GB SSD. Imported from the UK, fully tested by our technicians and graded B (visible cosmetic marks, works perfectly). Comes with a charger and our standard warranty.",
-  "image": "p3.jpg"
+  "image": "p3.jpg",
+  "gallery": [
+   "g-kb-dark.jpg",
+   "g-lid-dark.jpg"
+  ]
  },
  {
   "key": "p4",
@@ -125,7 +137,11 @@
   "model": "ProBook 450 G10",
   "featured": false,
   "description": "The HP ProBook 450 G10 with Intel Core i7-1355U (13th gen), 16GB DDR4 and 512GB NVMe SSD. Brand new and sealed with the full manufacturer warranty. Comes with a charger and our standard warranty.",
-  "image": "p4.jpg"
+  "image": "p4.jpg",
+  "gallery": [
+   "g-kb-silver.jpg",
+   "g-lid-silver.jpg"
+  ]
  },
  {
   "key": "p5",
@@ -157,7 +173,11 @@
   "model": "Latitude 7420",
   "featured": false,
   "description": "The Dell Latitude 7420 with Intel Core i7-1185G7 (11th gen), 16GB LPDDR4x and 512GB NVMe SSD. Imported from the UK, fully tested by our technicians and graded A (minimal signs of use). Comes with a charger and our standard warranty.",
-  "image": "p5.jpg"
+  "image": "p5.jpg",
+  "gallery": [
+   "g-kb-silver.jpg",
+   "g-lid-silver.jpg"
+  ]
  },
  {
   "key": "p6",
@@ -189,7 +209,11 @@
   "model": "IdeaPad Slim 3",
   "featured": false,
   "description": "The Lenovo IdeaPad Slim 3 with AMD Ryzen 5 7520U, 8GB LPDDR5 and 512GB NVMe SSD. Brand new and sealed with the full manufacturer warranty. Comes with a charger and our standard warranty.",
-  "image": "p6.jpg"
+  "image": "p6.jpg",
+  "gallery": [
+   "g-kb-silver.jpg",
+   "g-lid-silver.jpg"
+  ]
  },
  {
   "key": "p7",
@@ -221,7 +245,11 @@
   "model": "MacBook Air M1",
   "featured": false,
   "description": "The MacBook Air M1 with Apple M1 (8-core), 8GB unified and 256GB SSD. Imported from the UK, fully tested by our technicians and graded A (minimal signs of use). Comes with a charger and our standard warranty.",
-  "image": "p7.jpg"
+  "image": "p7.jpg",
+  "gallery": [
+   "g-kb-silver.jpg",
+   "g-lid-silver.jpg"
+  ]
  },
  {
   "key": "p8",
@@ -277,7 +305,7 @@
   "sold": 36,
   "specs": {
    "Size": "15.6\"",
-   "Resolution": "1920\u00d71080",
+   "Resolution": "1920×1080",
    "Panel": "IPS, matte",
    "Connector": "30-pin eDP",
    "Part number": "NV156FHM-N61"
@@ -314,7 +342,7 @@
   "sold": 29,
   "specs": {
    "Size": "14\"",
-   "Resolution": "1920\u00d71080",
+   "Resolution": "1920×1080",
    "Panel": "IPS, matte",
    "Connector": "30-pin eDP",
    "Part number": "B140HAN04.0"
@@ -517,13 +545,13 @@
   "sold": 33,
   "specs": {
    "Connection": "2.4GHz USB receiver",
-   "Battery": "1\u00d7AA, 12 months"
+   "Battery": "1×AA, 12 months"
   },
   "fits": [],
   "warranty": false,
   "model": "",
   "featured": false,
-  "description": "Logitech M185 Wireless Mouse. Connection: 2.4GHz USB receiver. Battery: 1\u00d7AA, 12 months.",
+  "description": "Logitech M185 Wireless Mouse. Connection: 2.4GHz USB receiver. Battery: 1×AA, 12 months.",
   "image": "p16.jpg"
  },
  {
@@ -556,7 +584,11 @@
   "model": "EliteBook 830 G7",
   "featured": false,
   "description": "The HP EliteBook 830 G7 with Intel Core i5-10310U (10th gen), 8GB DDR4 and 256GB SSD. Imported from the UK, fully tested by our technicians and graded A (minimal signs of use). Comes with a charger and our standard warranty.",
-  "image": "p17.jpg"
+  "image": "p17.jpg",
+  "gallery": [
+   "g-kb-silver.jpg",
+   "g-lid-silver.jpg"
+  ]
  },
  {
   "key": "p18",
@@ -579,7 +611,7 @@
    "Processor": "Intel Core i7-8650U (8th gen)",
    "RAM": "16GB DDR4",
    "Storage": "512GB SSD",
-   "Display": "13.3\" FHD touch, 360\u00b0",
+   "Display": "13.3\" FHD touch, 360°",
    "Battery health": "82%",
    "OS": "Windows 11 Pro"
   },
@@ -588,7 +620,11 @@
   "model": "EliteBook x360 1030 G3",
   "featured": false,
   "description": "The HP EliteBook x360 1030 G3 with Intel Core i7-8650U (8th gen), 16GB DDR4 and 512GB SSD. Imported from the UK, fully tested by our technicians and graded A (minimal signs of use). Comes with a charger and our standard warranty.",
-  "image": "p18.jpg"
+  "image": "p18.jpg",
+  "gallery": [
+   "g-kb-silver.jpg",
+   "g-lid-silver.jpg"
+  ]
  },
  {
   "key": "p19",
@@ -620,7 +656,11 @@
   "model": "250 G9",
   "featured": false,
   "description": "The HP 250 G9 with Intel Core i3-1215U (12th gen), 8GB DDR4 and 256GB SSD. Brand new and sealed with the full manufacturer warranty. Comes with a charger and our standard warranty.",
-  "image": "p19.jpg"
+  "image": "p19.jpg",
+  "gallery": [
+   "g-kb-dark.jpg",
+   "g-lid-dark.jpg"
+  ]
  },
  {
   "key": "p20",
@@ -652,7 +692,11 @@
   "model": "ZBook Firefly 14 G7",
   "featured": false,
   "description": "The HP ZBook Firefly 14 G7 with Intel Core i7-10610U (10th gen), 16GB DDR4 and 512GB SSD. Imported from the UK, fully tested by our technicians and graded B (visible cosmetic marks, works perfectly). Comes with a charger and our standard warranty.",
-  "image": "p20.jpg"
+  "image": "p20.jpg",
+  "gallery": [
+   "g-kb-silver.jpg",
+   "g-lid-silver.jpg"
+  ]
  },
  {
   "key": "p21",
@@ -684,7 +728,11 @@
   "model": "Latitude 7490",
   "featured": false,
   "description": "The Dell Latitude 7490 with Intel Core i7-8650U (8th gen), 16GB DDR4 and 512GB SSD. Imported from the UK, fully tested by our technicians and graded A (minimal signs of use). Comes with a charger and our standard warranty.",
-  "image": "p21.jpg"
+  "image": "p21.jpg",
+  "gallery": [
+   "g-kb-dark.jpg",
+   "g-lid-dark.jpg"
+  ]
  },
  {
   "key": "p22",
@@ -716,7 +764,11 @@
   "model": "Latitude 5420",
   "featured": false,
   "description": "The Dell Latitude 5420 with Intel Core i5-1145G7 (11th gen), 16GB DDR4 and 256GB SSD. Imported from the UK, fully tested by our technicians and graded A (minimal signs of use). Comes with a charger and our standard warranty.",
-  "image": "p22.jpg"
+  "image": "p22.jpg",
+  "gallery": [
+   "g-kb-dark.jpg",
+   "g-lid-dark.jpg"
+  ]
  },
  {
   "key": "p23",
@@ -748,7 +800,11 @@
   "model": "Vostro 3520",
   "featured": false,
   "description": "The Dell Vostro 3520 with Intel Core i5-1235U (12th gen), 8GB DDR4 and 512GB SSD. Brand new and sealed with the full manufacturer warranty. Comes with a charger and our standard warranty.",
-  "image": "p23.jpg"
+  "image": "p23.jpg",
+  "gallery": [
+   "g-kb-dark.jpg",
+   "g-lid-dark.jpg"
+  ]
  },
  {
   "key": "p24",
@@ -780,7 +836,11 @@
   "model": "XPS 13 9310",
   "featured": false,
   "description": "The Dell XPS 13 9310 with Intel Core i7-1185G7 (11th gen), 16GB DDR4 and 512GB SSD. Imported from the UK, fully tested by our technicians and graded A (minimal signs of use). Comes with a charger and our standard warranty.",
-  "image": "p24.jpg"
+  "image": "p24.jpg",
+  "gallery": [
+   "g-kb-silver.jpg",
+   "g-lid-silver.jpg"
+  ]
  },
  {
   "key": "p25",
@@ -812,7 +872,11 @@
   "model": "ThinkPad X1 Carbon Gen 7",
   "featured": false,
   "description": "The Lenovo ThinkPad X1 Carbon Gen 7 with Intel Core i7-8665U (8th gen), 16GB DDR4 and 512GB SSD. Imported from the UK, fully tested by our technicians and graded A (minimal signs of use). Comes with a charger and our standard warranty.",
-  "image": "p25.jpg"
+  "image": "p25.jpg",
+  "gallery": [
+   "g-kb-dark.jpg",
+   "g-lid-dark.jpg"
+  ]
  },
  {
   "key": "p26",
@@ -844,7 +908,11 @@
   "model": "ThinkPad T14 Gen 2",
   "featured": false,
   "description": "The Lenovo ThinkPad T14 Gen 2 with Intel Core i5-1135G7 (11th gen), 16GB DDR4 and 512GB SSD. Imported from the UK, fully tested by our technicians and graded A (minimal signs of use). Comes with a charger and our standard warranty.",
-  "image": "p26.jpg"
+  "image": "p26.jpg",
+  "gallery": [
+   "g-kb-dark.jpg",
+   "g-lid-dark.jpg"
+  ]
  },
  {
   "key": "p27",
@@ -876,7 +944,11 @@
   "model": "ThinkPad L480",
   "featured": false,
   "description": "The Lenovo ThinkPad L480 with Intel Core i5-8250U (8th gen), 8GB DDR4 and 256GB SSD. Imported from the UK, fully tested by our technicians and graded B (visible cosmetic marks, works perfectly). Comes with a charger and our standard warranty.",
-  "image": "p27.jpg"
+  "image": "p27.jpg",
+  "gallery": [
+   "g-kb-dark.jpg",
+   "g-lid-dark.jpg"
+  ]
  },
  {
   "key": "p28",
@@ -908,7 +980,11 @@
   "model": "V15 G4",
   "featured": false,
   "description": "The Lenovo V15 G4 with AMD Ryzen 5 7520U, 8GB DDR4 and 512GB SSD. Brand new and sealed with the full manufacturer warranty. Comes with a charger and our standard warranty.",
-  "image": "p28.jpg"
+  "image": "p28.jpg",
+  "gallery": [
+   "g-kb-silver.jpg",
+   "g-lid-silver.jpg"
+  ]
  },
  {
   "key": "p29",
@@ -940,7 +1016,11 @@
   "model": "MacBook Pro 13\" 2020",
   "featured": false,
   "description": "The Apple MacBook Pro 13\" 2020 with Intel Core i5 quad-core (10th gen), 16GB DDR4 and 512GB SSD. Imported from the UK, fully tested by our technicians and graded A (minimal signs of use). Comes with a charger and our standard warranty.",
-  "image": "p29.jpg"
+  "image": "p29.jpg",
+  "gallery": [
+   "g-kb-silver.jpg",
+   "g-lid-silver.jpg"
+  ]
  },
  {
   "key": "p30",
@@ -972,7 +1052,11 @@
   "model": "MacBook Air M2",
   "featured": false,
   "description": "The Apple MacBook Air M2 with Apple M2 (8-core), 8GB DDR4 and 256GB SSD. Imported from the UK, fully tested by our technicians and graded A (minimal signs of use). Comes with a charger and our standard warranty.",
-  "image": "p30.jpg"
+  "image": "p30.jpg",
+  "gallery": [
+   "g-kb-silver.jpg",
+   "g-lid-silver.jpg"
+  ]
  },
  {
   "key": "p31",
@@ -1004,7 +1088,11 @@
   "model": "VivoBook 15 X1504",
   "featured": false,
   "description": "The Asus VivoBook 15 X1504 with Intel Core i5-1235U (12th gen), 8GB DDR4 and 512GB SSD. Brand new and sealed with the full manufacturer warranty. Comes with a charger and our standard warranty.",
-  "image": "p31.jpg"
+  "image": "p31.jpg",
+  "gallery": [
+   "g-kb-dark.jpg",
+   "g-lid-dark.jpg"
+  ]
  },
  {
   "key": "p32",
@@ -1036,7 +1124,11 @@
   "model": "ExpertBook B1402",
   "featured": false,
   "description": "The Asus ExpertBook B1402 with Intel Core i7-1255U (12th gen), 16GB DDR4 and 512GB SSD. Brand new and sealed with the full manufacturer warranty. Comes with a charger and our standard warranty.",
-  "image": "p32.jpg"
+  "image": "p32.jpg",
+  "gallery": [
+   "g-kb-dark.jpg",
+   "g-lid-dark.jpg"
+  ]
  },
  {
   "key": "p33",
@@ -1068,7 +1160,11 @@
   "model": "Aspire 5 A515",
   "featured": false,
   "description": "The Acer Aspire 5 A515 with Intel Core i5-1235U (12th gen), 8GB DDR4 and 512GB SSD. Brand new and sealed with the full manufacturer warranty. Comes with a charger and our standard warranty.",
-  "image": "p33.jpg"
+  "image": "p33.jpg",
+  "gallery": [
+   "g-kb-silver.jpg",
+   "g-lid-silver.jpg"
+  ]
  },
  {
   "key": "p34",
@@ -1100,7 +1196,11 @@
   "model": "Nitro V 15 (RTX 3050)",
   "featured": false,
   "description": "The Acer Nitro V 15 (RTX 3050) with Intel Core i5-13420H + RTX 3050, 16GB DDR4 and 512GB SSD. Brand new and sealed with the full manufacturer warranty. Comes with a charger and our standard warranty.",
-  "image": "p34.jpg"
+  "image": "p34.jpg",
+  "gallery": [
+   "g-kb-dark.jpg",
+   "g-lid-dark.jpg"
+  ]
  },
  {
   "key": "p35",
@@ -1132,7 +1232,11 @@
   "model": "Surface Laptop 3",
   "featured": false,
   "description": "The Microsoft Surface Laptop 3 with Intel Core i5-1035G7 (10th gen), 8GB DDR4 and 256GB SSD. Imported from the UK, fully tested by our technicians and graded A (minimal signs of use). Comes with a charger and our standard warranty.",
-  "image": "p35.jpg"
+  "image": "p35.jpg",
+  "gallery": [
+   "g-kb-silver.jpg",
+   "g-lid-silver.jpg"
+  ]
  },
  {
   "key": "p36",
@@ -1228,12 +1332,12 @@
    "Warranty": "6 months"
   },
   "fits": [
-   "MacBook Air 13\" 2013\u20132017 (A1466)"
+   "MacBook Air 13\" 2013–2017 (A1466)"
   ],
   "warranty": false,
   "model": "",
   "featured": false,
-  "description": "Genuine-quality batterie replacement for MacBook Air 13\" 2013\u20132017 (A1466). Check the Compatible with list, or send us your model or part number on WhatsApp before you buy. Free fitting when you book a repair with us.",
+  "description": "Genuine-quality batterie replacement for MacBook Air 13\" 2013–2017 (A1466). Check the Compatible with list, or send us your model or part number on WhatsApp before you buy. Free fitting when you book a repair with us.",
   "image": "p38.jpg"
  },
  {
@@ -1255,7 +1359,7 @@
   "sold": 14,
   "specs": {
    "Size": "13.3\"",
-   "Resolution": "1920\u00d71080",
+   "Resolution": "1920×1080",
    "Panel": "IPS, matte",
    "Connector": "30-pin eDP",
    "Part number": "NV133FHM-N52"
@@ -1291,7 +1395,7 @@
   "sold": 31,
   "specs": {
    "Size": "14\"",
-   "Resolution": "1366\u00d7768",
+   "Resolution": "1366×768",
    "Panel": "TN, matte",
    "Connector": "30-pin eDP",
    "Part number": "LP140WHU-TPA1"
@@ -1494,12 +1598,12 @@
    "Warranty": "6 months"
   },
   "fits": [
-   "Older DDR3L laptops (2013\u20132016)"
+   "Older DDR3L laptops (2013–2016)"
   ],
   "warranty": false,
   "model": "",
   "featured": false,
-  "description": "Genuine-quality memory replacement for Older DDR3L laptops (2013\u20132016). Check the Compatible with list, or send us your model or part number on WhatsApp before you buy. Free fitting when you book a repair with us.",
+  "description": "Genuine-quality memory replacement for Older DDR3L laptops (2013–2016). Check the Compatible with list, or send us your model or part number on WhatsApp before you buy. Free fitting when you book a repair with us.",
   "image": "p46.jpg"
  },
  {
@@ -1586,18 +1690,18 @@
   "sold": 64,
   "specs": {
    "Output": "19.5V 3.33A, 65W",
-   "Tip": "4.5 \u00d7 3.0 mm",
+   "Tip": "4.5 × 3.0 mm",
    "Warranty": "6 months"
   },
   "fits": [
-   "HP ProBook 4xx G2\u2013G7",
-   "HP EliteBook 8xx G1\u2013G4",
+   "HP ProBook 4xx G2–G7",
+   "HP EliteBook 8xx G1–G4",
    "HP 250 / 255 series"
   ],
   "warranty": false,
   "model": "",
   "featured": false,
-  "description": "HP 65W Smart Pin Charger (4.5mm blue tip). Output: 19.5V 3.33A, 65W. Tip: 4.5 \u00d7 3.0 mm. Warranty: 6 months.",
+  "description": "HP 65W Smart Pin Charger (4.5mm blue tip). Output: 19.5V 3.33A, 65W. Tip: 4.5 × 3.0 mm. Warranty: 6 months.",
   "image": "p49.jpg"
  },
  {
@@ -1623,7 +1727,7 @@
    "Warranty": "6 months"
   },
   "fits": [
-   "ThinkPad T440\u2013T480",
+   "ThinkPad T440–T480",
    "ThinkPad L-series",
    "IdeaPad 3xx/5xx"
   ],
@@ -1635,7 +1739,7 @@
  },
  {
   "key": "p51",
-  "name": "USB-C 7-in-1 Hub (HDMI 4K, 3\u00d7USB, SD, PD 100W)",
+  "name": "USB-C 7-in-1 Hub (HDMI 4K, 3×USB, SD, PD 100W)",
   "sku": "UG-HUB7",
   "type": "acc",
   "cats": [
@@ -1651,7 +1755,7 @@
   "stock": 9,
   "sold": 23,
   "specs": {
-   "Ports": "HDMI 4K, 3\u00d7 USB-A, SD, microSD, USB-C PD",
+   "Ports": "HDMI 4K, 3× USB-A, SD, microSD, USB-C PD",
    "Pass-through": "100W",
    "Warranty": "12 months"
   },
@@ -1661,7 +1765,7 @@
   "warranty": false,
   "model": "",
   "featured": false,
-  "description": "USB-C 7-in-1 Hub (HDMI 4K, 3\u00d7USB, SD, PD 100W). Ports: HDMI 4K, 3\u00d7 USB-A, SD, microSD, USB-C PD. Pass-through: 100W. Warranty: 12 months.",
+  "description": "USB-C 7-in-1 Hub (HDMI 4K, 3×USB, SD, PD 100W). Ports: HDMI 4K, 3× USB-A, SD, microSD, USB-C PD. Pass-through: 100W. Warranty: 12 months.",
   "image": "p51.jpg"
  },
  {
@@ -1682,7 +1786,7 @@
   "stock": 3,
   "sold": 7,
   "specs": {
-   "Ports": "2\u00d7 DP, HDMI, 4\u00d7 USB, Ethernet",
+   "Ports": "2× DP, HDMI, 4× USB, Ethernet",
    "Power": "130W",
    "Warranty": "12 months"
   },
@@ -1692,7 +1796,7 @@
   "warranty": false,
   "model": "",
   "featured": false,
-  "description": "Dell WD19S USB-C Docking Station. Ports: 2\u00d7 DP, HDMI, 4\u00d7 USB, Ethernet. Power: 130W. Warranty: 12 months.",
+  "description": "Dell WD19S USB-C Docking Station. Ports: 2× DP, HDMI, 4× USB, Ethernet. Power: 130W. Warranty: 12 months.",
   "image": "p52.jpg"
  },
  {

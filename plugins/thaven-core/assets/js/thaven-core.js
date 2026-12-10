@@ -277,6 +277,55 @@
 		} );
 	}
 
+	// Card picture slider: native scroll-snap swiping, plus arrows and dots.
+	function slideState( track ) {
+		var box = track.closest( '[data-th-slides]' );
+		var w = track.clientWidth || 1;
+		var n = track.children.length;
+		var at = Math.max( 0, Math.min( n - 1, Math.round( track.scrollLeft / w ) ) );
+		if ( box.getAttribute( 'data-at' ) === String( at ) ) {
+			return at;
+		}
+		box.setAttribute( 'data-at', String( at ) );
+		box.querySelectorAll( '.th-slides__dots span' ).forEach( function ( d, i ) {
+			d.classList.toggle( 'is-active', i === at );
+		} );
+		Array.prototype.forEach.call( track.children, function ( s, i ) {
+			if ( i === at ) {
+				s.removeAttribute( 'tabindex' );
+				s.removeAttribute( 'aria-hidden' );
+			} else {
+				s.setAttribute( 'tabindex', '-1' );
+				s.setAttribute( 'aria-hidden', 'true' );
+			}
+		} );
+		var prev = box.querySelector( '[data-th-slide="-1"]' );
+		var next = box.querySelector( '[data-th-slide="1"]' );
+		if ( prev ) {
+			prev.disabled = at === 0;
+		}
+		if ( next ) {
+			next.disabled = at === n - 1;
+		}
+		return at;
+	}
+	document.addEventListener( 'click', function ( e ) {
+		var btn = e.target.closest( '[data-th-slide]' );
+		if ( ! btn ) {
+			return;
+		}
+		e.preventDefault();
+		var track = btn.closest( '[data-th-slides]' ).querySelector( '.th-slides__track' );
+		var to = slideState( track ) + parseInt( btn.getAttribute( 'data-th-slide' ), 10 );
+		track.scrollTo( { left: to * track.clientWidth, behavior: window.matchMedia( '(prefers-reduced-motion: reduce)' ).matches ? 'auto' : 'smooth' } );
+	} );
+	document.addEventListener( 'scroll', function ( e ) {
+		var t = e.target;
+		if ( t && t.classList && t.classList.contains( 'th-slides__track' ) ) {
+			slideState( t );
+		}
+	}, true );
+
 	function boot() {
 		document.querySelectorAll( '[data-th-search]' ).forEach( initSearch );
 		document.querySelectorAll( '[data-th-faq]' ).forEach( initFaq );

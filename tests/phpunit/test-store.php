@@ -10,6 +10,38 @@
  */
 class Test_Thaven_Store extends Thaven_TestCase {
 
+	public function test_card_slider_only_with_several_pictures() {
+		global $product;
+		$att = array();
+		for ( $i = 0; $i < 3; $i++ ) {
+			$att[] = self::factory()->attachment->create_object(
+				array(
+					'file'           => 'pic' . $i . '.jpg',
+					'post_mime_type' => 'image/jpeg',
+				)
+			);
+		}
+		$product = $this->product();
+		$product->set_image_id( $att[0] );
+		$product->save();
+		ob_start();
+		Thaven_Catalog::loop_slider();
+		$this->assertSame( '', ob_get_clean(), 'One picture: no slider.' );
+
+		$product->set_gallery_image_ids( array( $att[1], $att[2], $att[1] ) );
+		$product->save();
+		$this->assertSame( $att, Thaven_Catalog::card_images( $product ) );
+		ob_start();
+		Thaven_Catalog::loop_slider();
+		Thaven_Catalog::loop_thumbnail();
+		Thaven_Catalog::loop_badges();
+		$html = ob_get_clean();
+		$this->assertSame( 3, substr_count( $html, 'class="th-slides__slide"' ) );
+		$this->assertSame( 1, substr_count( $html, 'th-badges' ), 'Badges print once, with the slider.' );
+		$this->assertStringContainsString( 'data-th-slide="1"', $html );
+		$this->assertStringNotContainsString( '<a href="' . esc_url( $product->get_permalink() ) . '"><button', $html );
+	}
+
 	public function test_account_dashboard_and_profile() {
 		$uid = self::factory()->user->create(
 			array(
