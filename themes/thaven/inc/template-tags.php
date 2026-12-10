@@ -7,32 +7,47 @@
 
 defined( 'ABSPATH' ) || exit;
 
-if ( ! function_exists( 'thaven_icon' ) ) {
-	/**
-	 * Icons when THAVEN Core is not active (the plugin provides the full set).
-	 *
-	 * @param string $name Icon.
-	 * @param int    $size Size.
-	 * @return string
-	 */
-	function thaven_icon( $name, $size = 20 ) {
-		$paths = array(
-			'search' => '<circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/>',
-			'cart'   => '<path d="M3 4h2l2.4 11h11l2-8H7"/><circle cx="9" cy="19.5" r="1.5"/><circle cx="17" cy="19.5" r="1.5"/>',
-			'user'   => '<circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/>',
-			'menu'   => '<path d="M4 7h16M4 12h16M4 17h16"/>',
-			'x'      => '<path d="M6 6l12 12M18 6L6 18"/>',
-			'phone'  => '<rect x="7" y="2.5" width="10" height="19" rx="2"/><path d="M11 18.5h2"/>',
-			'truck'  => '<path d="M2 6h11v10H2zM13 10h4l3 3v3h-7"/><circle cx="6" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/>',
-			'shield' => '<path d="M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/>',
-			'pin'    => '<path d="M12 21s7-6.3 7-12a7 7 0 0 0-14 0c0 5.7 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/>',
-			'clock'  => '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
-		);
-		if ( ! isset( $paths[ $name ] ) ) {
-			return '';
-		}
-		return '<svg class="th-icon" width="' . (int) $size . '" height="' . (int) $size . '" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">' . $paths[ $name ] . '</svg>';
+/**
+ * An icon: THAVEN Core's full set when the plugin is active, else a small built-in set.
+ *
+ * The theme never declares thaven_icon() itself, so activating THAVEN Core while the theme
+ * is active cannot clash.
+ *
+ * @param string $name Icon.
+ * @param int    $size Size.
+ * @return string
+ */
+function thaven_theme_icon( $name, $size = 20 ) {
+	if ( function_exists( 'thaven_icon' ) ) {
+		return thaven_icon( $name, $size );
 	}
+	return thaven_theme_icon_fallback( $name, $size );
+}
+
+/**
+ * Icons when THAVEN Core is not active.
+ *
+ * @param string $name Icon.
+ * @param int    $size Size.
+ * @return string
+ */
+function thaven_theme_icon_fallback( $name, $size = 20 ) {
+	$paths = array(
+		'search' => '<circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/>',
+		'cart'   => '<path d="M3 4h2l2.4 11h11l2-8H7"/><circle cx="9" cy="19.5" r="1.5"/><circle cx="17" cy="19.5" r="1.5"/>',
+		'user'   => '<circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/>',
+		'menu'   => '<path d="M4 7h16M4 12h16M4 17h16"/>',
+		'x'      => '<path d="M6 6l12 12M18 6L6 18"/>',
+		'phone'  => '<rect x="7" y="2.5" width="10" height="19" rx="2"/><path d="M11 18.5h2"/>',
+		'truck'  => '<path d="M2 6h11v10H2zM13 10h4l3 3v3h-7"/><circle cx="6" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/>',
+		'shield' => '<path d="M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/>',
+		'pin'    => '<path d="M12 21s7-6.3 7-12a7 7 0 0 0-14 0c0 5.7 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/>',
+		'clock'  => '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
+	);
+	if ( ! isset( $paths[ $name ] ) ) {
+		return '';
+	}
+	return '<svg class="th-icon" width="' . (int) $size . '" height="' . (int) $size . '" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">' . $paths[ $name ] . '</svg>';
 }
 
 /**
@@ -60,7 +75,7 @@ function thaven_theme_kses_svg() {
  * @param int    $size Size.
  */
 function thaven_the_icon( $name, $size = 20 ) {
-	echo wp_kses( thaven_icon( $name, $size ), thaven_theme_kses_svg() );
+	echo wp_kses( thaven_theme_icon( $name, $size ), thaven_theme_kses_svg() );
 }
 
 /**
@@ -134,7 +149,7 @@ function thaven_header_icons() {
 	if ( get_theme_mod( 'thaven_header_whatsapp', true ) && function_exists( 'thaven_wa_url' ) && thaven_wa_url() ) {
 		$url = thaven_wa_url( class_exists( 'Thaven_WhatsApp' ) ? Thaven_WhatsApp::greeting() . __( 'I have a question.', 'thaven' ) : '' );
 		echo '<a class="th-icon-btn th-icon-btn--wa" href="' . esc_url( $url ) . '" target="_blank" rel="noopener" data-th-wa="0" aria-label="' . esc_attr__( 'Chat on WhatsApp', 'thaven' ) . '">';
-		echo wp_kses( thaven_icon( 'whatsapp', 24 ), thaven_theme_kses_svg() );
+		echo wp_kses( thaven_theme_icon( 'whatsapp', 24 ), thaven_theme_kses_svg() );
 		echo '</a>';
 	}
 }
