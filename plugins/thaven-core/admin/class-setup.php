@@ -94,6 +94,12 @@ class Thaven_Setup {
 					}
 					update_option( 'woocommerce_' . $gw . '_settings', $opt );
 				}
+				$mp            = (array) get_option( 'woocommerce_thaven_mpesa_settings', array() );
+				$mp['enabled'] = empty( $p['gw_mpesa'] ) ? 'no' : 'yes';
+				if ( empty( $mp['environment'] ) ) {
+					$mp['environment'] = 'demo';
+				}
+				update_option( 'woocommerce_thaven_mpesa_settings', $mp );
 				break;
 			case 3:
 				$area = sanitize_text_field( isset( $p['area'] ) ? $p['area'] : __( 'Nairobi', 'thaven-core' ) );
@@ -298,11 +304,12 @@ class Thaven_Setup {
 				echo '</ul><h3>' . esc_html__( 'Quick options', 'thaven-core' ) . '</h3>';
 				$cod  = (array) get_option( 'woocommerce_cod_settings', array() );
 				$bacs = (array) get_option( 'woocommerce_bacs_settings', array() );
+				$mp = Thaven_Mpesa::settings();
+				echo '<p><label><input type="checkbox" name="gw_mpesa" value="1"' . checked( 'yes', $mp['enabled'], false ) . '> ' . esc_html__( 'M-Pesa (built in)', 'thaven-core' ) . '</label> <span class="description">' . esc_html__( 'Starts in demo mode. Add your Daraja keys and switch to Sandbox or Live in the M-Pesa settings.', 'thaven-core' ) . ' <a href="' . esc_url( admin_url( 'admin.php?page=wc-settings&tab=checkout&section=thaven_mpesa' ) ) . '">' . esc_html__( 'M-Pesa settings', 'thaven-core' ) . '</a></span></p>';
 				echo '<p><label><input type="checkbox" name="gw_cod" value="1"' . checked( 'yes', isset( $cod['enabled'] ) ? $cod['enabled'] : 'no', false ) . '> ' . esc_html__( 'Cash on pickup / delivery', 'thaven-core' ) . '</label></p>';
 				echo '<p><label><input type="checkbox" name="gw_bacs" value="1"' . checked( 'yes', isset( $bacs['enabled'] ) ? $bacs['enabled'] : 'no', false ) . '> ' . esc_html__( 'Bank transfer', 'thaven-core' ) . '</label></p>';
 				echo '<h3>' . esc_html__( 'Recommended payment plugins', 'thaven-core' ) . '</h3><ul class="th-recs">';
 				$recs = array(
-					array( __( 'M-Pesa (STK Push)', 'thaven-core' ), __( 'A Safaricom Daraja STK Push gateway. Test in sandbox, then apply for go-live.', 'thaven-core' ), 'mpesa' ),
 					array( __( 'Card payments', 'thaven-core' ), __( 'WooPayments or Stripe. Hosted card fields and 3-D Secure.', 'thaven-core' ), 'woopayments stripe' ),
 					array( __( 'PayPal', 'thaven-core' ), __( 'PayPal Payments for international buyers.', 'thaven-core' ), 'paypal payments' ),
 				);

@@ -42,6 +42,8 @@ require_once THAVEN_CORE_DIR . 'includes/class-repairs.php';
 require_once THAVEN_CORE_DIR . 'includes/class-account.php';
 require_once THAVEN_CORE_DIR . 'includes/class-hero.php';
 require_once THAVEN_CORE_DIR . 'includes/class-checkout.php';
+require_once THAVEN_CORE_DIR . 'includes/payments/class-mpesa-api.php';
+require_once THAVEN_CORE_DIR . 'includes/payments/class-mpesa.php';
 require_once THAVEN_CORE_DIR . 'includes/class-shortcodes.php';
 require_once THAVEN_CORE_DIR . 'includes/class-rest.php';
 require_once THAVEN_CORE_DIR . 'includes/class-help.php';
@@ -91,11 +93,40 @@ function thaven_core_boot() {
 	Thaven_Warranty::init();
 	Thaven_Delivery::init();
 	Thaven_Checkout::init();
+	Thaven_Mpesa::init();
 	Thaven_Orders::init();
 	Thaven_Account::init();
 	Thaven_Shortcodes::init();
 }
 add_action( 'init', 'thaven_core_boot', 1 );
+
+/**
+ * Register the M-Pesa gateway (loaded only when WooCommerce asks for gateways).
+ *
+ * @param array $gateways Gateway classes.
+ * @return array
+ */
+function thaven_core_gateways( $gateways ) {
+	if ( class_exists( 'WC_Payment_Gateway' ) ) {
+		require_once THAVEN_CORE_DIR . 'includes/payments/class-gateway-mpesa.php';
+		$gateways[] = 'Thaven_Gateway_Mpesa';
+	}
+	return $gateways;
+}
+add_filter( 'woocommerce_payment_gateways', 'thaven_core_gateways' );
+
+/**
+ * M-Pesa in the block checkout.
+ *
+ * @param object $registry Payment method registry.
+ */
+function thaven_core_blocks_payments( $registry ) {
+	if ( class_exists( 'Automattic\WooCommerce\Blocks\Payments\Integrations\AbstractPaymentMethodType' ) ) {
+		require_once THAVEN_CORE_DIR . 'includes/payments/class-mpesa-blocks.php';
+		$registry->register( new Thaven_Mpesa_Blocks() );
+	}
+}
+add_action( 'woocommerce_blocks_payment_method_type_registration', 'thaven_core_blocks_payments' );
 
 /**
  * WooCommerce is required.

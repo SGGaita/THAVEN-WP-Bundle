@@ -174,14 +174,34 @@ return array(
 		'screens'  => array( 'woocommerce_page_wc-settings' ),
 		'keywords' => 'payment mpesa m-pesa stk daraja card stripe paypal gateway cash',
 		'body'     => __(
-			'<p>THAVEN works with any WooCommerce payment plugin and styles them to match. Turn methods on in <a href="{url:payments}">WooCommerce › Settings › Payments</a>.</p>
+			'<p>THAVEN has M-Pesa built in and works with any other WooCommerce payment plugin, styled to match. Turn methods on in <a href="{url:payments}">WooCommerce › Settings › Payments</a>.</p>
 <ul>
-<li><strong>M-Pesa (STK Push)</strong>: install an M-Pesa gateway plugin that uses Safaricom Daraja STK Push, and enter your Paybill or Till, consumer key and secret. Test in sandbox first. Apply for Daraja go-live early; approval can take a while.</li>
+<li><strong>M-Pesa (built in)</strong>: in <a href="{url:payments}">Payments</a>, open <em>M-Pesa (THAVEN)</em>. The shopper gets a prompt on their phone, enters their PIN, and the order moves to <em>Processing</em> with the M-Pesa receipt code saved. See {help:mpesa-setup}.</li>
 <li><strong>Card</strong>: WooPayments or Stripe. Card details are entered in fields hosted by the payment provider, so they never touch your server.</li>
 <li><strong>PayPal</strong>: the official PayPal Payments plugin, useful for international buyers.</li>
 <li><strong>Cash on pickup</strong>: WooCommerce\'s "Cash on delivery" method, renamed.</li>
 </ul>
 <p>A diagnosis deposit for repairs is paid the same way, through normal checkout.</p>',
+			'thaven-core'
+		),
+	),
+	array(
+		'id'       => 'mpesa-setup',
+		'group'    => $g_sell,
+		'title'    => __( 'Setting up M-Pesa (STK Push)', 'thaven-core' ),
+		'summary'  => __( 'Demo, sandbox and live modes, Daraja keys, and what shoppers see.', 'thaven-core' ),
+		'screens'  => array(),
+		'keywords' => 'mpesa m-pesa stk push daraja paybill till shortcode passkey consumer key secret sandbox live demo callback receipt',
+		'body'     => __(
+			'<p>Go to <a href="{url:payments}">WooCommerce › Settings › Payments › M-Pesa (THAVEN)</a>.</p>
+<ol>
+<li><strong>Demo</strong> needs nothing: no money moves and the payment is approved after a few seconds. On a live site only store managers see it at checkout, so customers never get a pretend payment.</li>
+<li><strong>Sandbox</strong>: create an app on <a href="https://developer.safaricom.co.ke/" target="_blank" rel="noopener">developer.safaricom.co.ke</a> with "Lipa na M-Pesa Sandbox", then paste its consumer key and secret. Short code 174379 and the sandbox passkey are filled in. Prompts go to your phone, but no real money moves.</li>
+<li><strong>Live</strong>: after Safaricom approves your app ("Go Live"), enter your Paybill (or store number and Till for Buy Goods), the live consumer key and secret, and the passkey Safaricom emails you.</li>
+</ol>
+<p><strong>What shoppers see</strong>: after <em>Place order</em>, a "Check your phone" screen with a countdown (60 seconds by default). When M-Pesa confirms, the order moves to <em>Processing</em>, the receipt code is saved and shown, and stock is reduced. If time runs out or the payment is cancelled, they can send the prompt again (up to 5 times) or pay another way; the order is kept.</p>
+<p><strong>Confirmation</strong>: M-Pesa calls the callback address shown in the settings. When it cannot reach your site (for example a site on your own computer), the waiting screen asks M-Pesa for the result instead; the order is still confirmed, and the receipt code is added if the callback arrives later.</p>
+<p>The phone number must be a Kenyan mobile (07XX, 01XX or +254), and the store currency must be Kenyan shilling.</p>',
 			'thaven-core'
 		),
 	),

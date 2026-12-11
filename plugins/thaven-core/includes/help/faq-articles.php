@@ -51,7 +51,7 @@ return array(
 		'group'    => $g_pay,
 		'title'    => __( 'How do I pay with M-Pesa?', 'thaven-core' ),
 		'keywords' => 'mpesa m-pesa stk pin pay phone',
-		'body'     => __( '<p>Choose <strong>M-Pesa</strong> at checkout and enter your M-Pesa phone number. When you place the order, a payment request pops up on your phone: enter your M-Pesa PIN to pay. Keep your phone unlocked and nearby. Your order is confirmed as soon as the payment arrives, and the M-Pesa receipt number is saved on your order.</p>', 'thaven-core' ),
+		'body'     => __( '<p>Choose <strong>M-Pesa</strong> at checkout and enter your M-Pesa phone number. When you place the order, a payment request pops up on your phone: enter your M-Pesa PIN to pay. Keep your phone unlocked and nearby. Your order is confirmed as soon as the payment arrives, and the M-Pesa receipt number is saved on your order. No prompt? Tap <strong>Send the prompt again</strong>, or choose <strong>Pay another way</strong>: your order is kept.</p>', 'thaven-core' ),
 	),
 	array(
 		'id'       => 'card',

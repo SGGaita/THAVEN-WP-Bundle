@@ -411,3 +411,33 @@ body.th-has-compare .th-toast { bottom: 84px; }
 @media (prefers-reduced-motion: reduce) {
 	.th-btn, .th-tile { transition: none; }
 }
+
+/* M-Pesa: checkout label and "Check your phone" panel */
+.th-mpesa-label { display: inline-flex; align-items: center; gap: 8px; font-weight: 600; }
+.th-mpesa-label__mark { display: inline-grid; place-items: center; width: 22px; height: 22px; border-radius: 6px; background: #43b02a; color: #fff; font-size: 13px; font-weight: 800; }
+.th-mpesa-checkout p { margin: 0 0 6px; }
+.th-mpesa-checkout__note { color: var(--th-muted); font-size: 13.5px; }
+.th-mpesa-checkout__demo, .th-mpesa__demo { display: inline-block; padding: 3px 9px; border-radius: 6px; background: #fdf1dc; color: #8a5a00; font-size: 13px; font-weight: 600; }
+.th-mpesa { margin: 0 0 28px; padding: 22px 24px; border: 1px solid var(--th-line); border-radius: 14px; background: #fff; box-shadow: 0 6px 20px rgba(16, 24, 40, .05); }
+.th-mpesa > div:not([hidden]) { display: flex; align-items: center; gap: 20px; }
+.th-mpesa h2 { margin: 0 0 6px; font-size: 22px; }
+.th-mpesa h2:focus { outline: none; }
+.th-mpesa p { margin: 0 0 6px; }
+.th-mpesa__small { color: var(--th-muted); font-size: 13.5px; }
+.th-mpesa__ring { position: relative; flex: none; width: 84px; height: 84px; }
+.th-mpesa__ring svg { width: 100%; height: 100%; transform: rotate(-90deg); }
+.th-mpesa__track, .th-mpesa__arc { fill: none; stroke-width: 6; }
+.th-mpesa__track { stroke: var(--th-line); }
+.th-mpesa__arc { stroke: #43b02a; stroke-linecap: round; transition: stroke-dashoffset 1s linear; }
+.th-mpesa__ring b { position: absolute; inset: 0; display: grid; place-items: center; font-size: 22px; font-variant-numeric: tabular-nums; }
+.th-mpesa__icon { flex: none; width: 56px; height: 56px; border-radius: 50%; display: grid; place-items: center; font-size: 28px; font-weight: 800; }
+.th-mpesa__icon--ok { background: #e6f4ec; color: var(--th-ok); }
+.th-mpesa__icon--warn { background: #fdf1dc; color: var(--th-warn); }
+.th-mpesa__actions { display: flex; flex-wrap: wrap; gap: 10px; margin: 12px 0 6px; }
+@media (max-width: 600px) {
+	.th-mpesa { padding: 18px; }
+	.th-mpesa > div:not([hidden]) { flex-direction: column; align-items: flex-start; gap: 12px; }
+}
+@media (prefers-reduced-motion: reduce) {
+	.th-mpesa__arc { transition: none; }
+}
