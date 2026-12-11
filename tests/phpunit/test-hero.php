@@ -118,7 +118,9 @@ class Test_Thaven_Hero extends Thaven_TestCase {
 
 	public function test_saving_the_screen_clears_the_demo_flag() {
 		update_option( 'thaven_demo_hero', 1 );
-		wp_set_current_user( self::factory()->user->create( array( 'role' => 'administrator' ) ) );
+		$admin = self::factory()->user->create_and_get( array( 'role' => 'administrator' ) );
+		$admin->add_cap( 'manage_woocommerce' ); // WooCommerce roles are not always installed in the test database.
+		wp_set_current_user( $admin->ID );
 		$nonce                = wp_create_nonce( 'thaven_hero' );
 		$_POST['_wpnonce']    = $nonce;
 		$_REQUEST['_wpnonce'] = $nonce;

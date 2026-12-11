@@ -41,6 +41,7 @@ require_once THAVEN_CORE_DIR . 'includes/class-orders.php';
 require_once THAVEN_CORE_DIR . 'includes/class-repairs.php';
 require_once THAVEN_CORE_DIR . 'includes/class-account.php';
 require_once THAVEN_CORE_DIR . 'includes/class-hero.php';
+require_once THAVEN_CORE_DIR . 'includes/class-checkout.php';
 require_once THAVEN_CORE_DIR . 'includes/class-shortcodes.php';
 require_once THAVEN_CORE_DIR . 'includes/class-rest.php';
 require_once THAVEN_CORE_DIR . 'includes/class-help.php';
@@ -89,6 +90,7 @@ function thaven_core_boot() {
 	Thaven_Shortlist::init();
 	Thaven_Warranty::init();
 	Thaven_Delivery::init();
+	Thaven_Checkout::init();
 	Thaven_Orders::init();
 	Thaven_Account::init();
 	Thaven_Shortcodes::init();

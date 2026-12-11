@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Checkout (#26): when M-Pesa is chosen the phone must be a Kenyan mobile (07XX, 01XX, +254), in both block and classic checkout; the number is kept on the order as 2547… for the STK push. Kenyan addresses say County and Town, postcode optional, phone hint under the field.
 - Hero slides: new THAVEN › Hero slides screen. Any number of slides, each with a picture-on-the-right or full-background layout, label, offer line, two buttons, WhatsApp button and colour; height presets (Compact, Medium, Tall, Full screen) or custom, separate phone height; swipe, arrows, dots, autoplay with pause (off for reduced motion).
 - Home sections: [thaven_category_grid] picture cards, [thaven_product_tabs] one tab per category, [thaven_category_rows] a product row per category; matching Elementor widgets.
 - Demo: three hero slides, new Home layout with the category sections, and an "Update demo Home page" button for existing installs.
