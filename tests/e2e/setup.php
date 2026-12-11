@@ -18,6 +18,13 @@ require_once WP_PLUGIN_DIR . '/thaven-core/admin/class-setup.php';
 Thaven_Demo::import();
 Thaven_Settings::update( array( 'whatsapp_number' => '+254 712 000 000' ) );
 update_option( 'woocommerce_coming_soon', 'no' );
+update_option(
+	'woocommerce_thaven_mpesa_settings',
+	array(
+		'enabled'     => 'yes',
+		'environment' => 'demo',
+	)
+);
 update_option( 'woocommerce_default_country', 'KE:KE30' );
 Thaven_Setup::ensure_zones(
 	array(
